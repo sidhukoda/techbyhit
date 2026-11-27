@@ -43,5 +43,5 @@ npm run test:e2e
 ## Security & SEO Notes
 
 - Legacy admin routes (`/admin`, `/admin-login.html`, `/admin-dashboard.html`) return `410 Gone` via `src/middleware.ts`.
-- Legacy `.html` public routes permanently redirect (`301`) to their clean Next.js App Router equivalents in `next.config.ts`.
-- Security headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) are configured in `next.config.ts`.
+- Legacy `.html` public routes permanently redirect (`301`) to their clean Next.js App Router equivalents in `next.config.mjs`.
+- Security headers (CSP, HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) are configured in `next.config.mjs`.
