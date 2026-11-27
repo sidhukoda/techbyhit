@@ -1,0 +1,364 @@
+.saturnWrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.saturnStage {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  height: 444px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saturnPlane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+}
+
+.ringSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.ringBackSvg {
+  z-index: 5;
+}
+
+.ringFrontSvg {
+  z-index: 25;
+}
+
+/* Central TechbyHIT Pearl Planet matching reference satin spherical finish */
+.centralPlanet {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 20;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #f5f2fe 66%, #ebe4fd 100%);
+  border: 1px solid #e7e1fb;
+  box-shadow:
+    0 22px 46px rgba(98, 85, 216, 0.14),
+    inset 0 -8px 16px rgba(154, 141, 244, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.planetBezel {
+  position: absolute;
+  inset: 7px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  pointer-events: none;
+}
+
+.planetEquatorTickLeft,
+.planetEquatorTickRight {
+  position: absolute;
+  top: 50%;
+  width: 7px;
+  height: 1.5px;
+  background: #bab1fa;
+  pointer-events: none;
+}
+
+.planetEquatorTickLeft {
+  left: -4px;
+}
+
+.planetEquatorTickRight {
+  right: -4px;
+}
+
+.logoOpticalBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Counter transparent left/top whitespace inside /brand/logo.png & keep crisp clearance above front ring pass */
+  transform: translate(-8%, -9%);
+}
+
+/* Orbiting service nodes with soft curved borders & visible side labels */
+.orbitNode {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e7e2f8;
+  box-shadow: 0 10px 26px rgba(42, 36, 72, 0.08);
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+  will-change: transform, opacity;
+  text-decoration: none;
+  color: #222329;
+  outline-offset: 3px;
+}
+
+.orbitNodeCoral {
+  border-color: #f6cfc4;
+}
+
+.orbitNodePurple {
+  border-color: #e4def9;
+}
+
+.orbitNode::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 18px;
+}
+
+.orbitNodeSelected {
+  border-color: #6255d8;
+  box-shadow:
+    0 0 0 3px #efedff,
+    0 12px 28px rgba(98, 85, 216, 0.14);
+}
+
+.orbitNodeSelectedCoral {
+  border-color: #f16f4f;
+  box-shadow:
+    0 0 0 3px #fdece7,
+    0 12px 28px rgba(241, 111, 79, 0.14);
+}
+
+.orbitNode:hover,
+.orbitNode:focus-visible,
+.orbitNodeActive {
+  border-color: #6255d8;
+  background: #ffffff;
+  box-shadow:
+    0 0 0 4px #efedff,
+    0 14px 30px rgba(42, 36, 72, 0.14);
+}
+
+.orbitNodeActiveCoral {
+  border-color: #f16f4f;
+  box-shadow:
+    0 0 0 4px #fdece7,
+    0 14px 30px rgba(42, 36, 72, 0.14);
+}
+
+.nodeInlineLabel {
+  position: absolute;
+  left: calc(100% + 9px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: 96px;
+  font-family: var(--font-heading);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #222329;
+  pointer-events: none;
+  text-shadow: 0 1px 8px rgba(252, 251, 253, 0.96);
+}
+
+.orbitNode[data-label-side="left"] .nodeInlineLabel {
+  left: auto;
+  right: calc(100% + 9px);
+  text-align: right;
+}
+
+.nodeIconFrame {
+  width: 66%;
+  height: 66%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.nodeLabelPill {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #222329;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 6px 14px rgba(34, 35, 41, 0.16);
+}
+
+.orbitNode[data-pill-pos="below"] .nodeLabelPill {
+  bottom: auto;
+  top: calc(100% + 8px);
+}
+
+/* Editorial Spotlight & Control Bar below orbital system */
+.spotlightBar {
+  width: 100%;
+  max-width: 540px;
+  margin-top: 8px;
+  padding: 14px 4px 4px;
+  border-top: 1px solid #e6e7eb;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.spotlightInfo {
+  min-width: 0;
+  flex: 1;
+}
+
+.spotlightMeta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #62666e;
+}
+
+.accentDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.accentDotPurple {
+  background: #695ce6;
+}
+
+.accentDotCoral {
+  background: #f16f4f;
+}
+
+.accentDotCharcoal {
+  background: #222329;
+}
+
+.spotlightTitle {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  color: #222329;
+  line-height: 1.25;
+  margin-top: 2px;
+}
+
+.spotlightDesc {
+  font-size: 13px;
+  color: #5c6068;
+  line-height: 1.4;
+  margin-top: 1px;
+}
+
+.spotlightActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.exploreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: #222329;
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.exploreBtn:hover {
+  background: #695ce6;
+  transform: translateY(-1px);
+}
+
+.motionToggleBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid #d4d6dc;
+  background: #ffffff;
+  color: #222329;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: none;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.motionToggleBtn:hover {
+  border-color: #695ce6;
+  color: #695ce6;
+}
+
+@media (max-width: 1100px) {
+  .saturnStage {
+    height: 390px;
+  }
+}
+
+@media (max-width: 760px) {
+  .saturnStage {
+    height: 296px;
+  }
+
+  .orbitNode {
+    border-radius: 12px;
+  }
+
+  .spotlightBar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .spotlightActions {
+    justify-content: space-between;
+  }
+
+  .exploreBtn {
+    flex: 1;
+    justify-content: center;
+  }
+}

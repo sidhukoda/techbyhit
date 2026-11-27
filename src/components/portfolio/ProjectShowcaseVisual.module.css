@@ -1,0 +1,245 @@
+.coverRoot {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 310px;
+  background: linear-gradient(180deg, #fcfbff 0%, #f5f2fc 100%);
+  border: 1px solid #eae7f4;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px 20px 56px;
+}
+
+.coverInteractive {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:global(.group):hover .coverInteractive,
+.coverRoot:hover .coverInteractive {
+  transform: scale(1.022);
+}
+
+.hoverCta {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #222329;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 8px 15px;
+  border: 1px solid #222329;
+  border-radius: 999px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.24s ease,
+    transform 0.24s ease;
+}
+
+:global(.group):hover .hoverCta,
+:global(.group):focus-visible .hoverCta,
+.coverRoot:hover .hoverCta {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.typeCaption {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 12;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5b5e67;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 999px;
+  padding: 5px 11px;
+}
+
+/* Shared Realistic Device Chromes (No gradients, clean architectural borders) */
+.desktopMonitor {
+  position: relative;
+  width: 84%;
+  max-width: 540px;
+  background: #ffffff;
+  border: 1.5px solid #222329;
+  box-shadow: 0 18px 36px rgba(34, 35, 41, 0.11);
+  overflow: hidden;
+}
+
+.browserChrome {
+  height: 22px;
+  background: #f4f4f6;
+  border-bottom: 1px solid #e1e2e6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  font-size: 9px;
+  font-weight: 600;
+  color: #5c6068;
+}
+
+.chromeDots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.chromeDots i {
+  display: block;
+  width: 5px;
+  height: 5px;
+  background: #c7c9d1;
+}
+
+.chromeDots i:first-child {
+  background: #f16f4f;
+}
+
+.mobileCompanion {
+  position: absolute;
+  right: 4%;
+  bottom: 8%;
+  width: 24%;
+  min-width: 96px;
+  max-width: 142px;
+  background: #ffffff;
+  border: 2px solid #222329;
+  box-shadow: 0 16px 32px rgba(24, 25, 32, 0.16);
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 6;
+}
+
+:global(.group):hover .mobileCompanion,
+.coverRoot:hover .mobileCompanion {
+  transform: translateY(-4px);
+}
+
+.phoneNotch {
+  height: 12px;
+  background: #222329;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phoneNotch span {
+  width: 24px;
+  height: 3px;
+  background: #4e505a;
+}
+
+/* Detail Mode Switcher & Stage */
+.detailWrap {
+  border: 1px solid #d9dade;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.detailBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e3e4e8;
+  background: #f7f7f6;
+}
+
+.detailEyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6255d8;
+}
+
+.detailTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.detailTab {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 6px 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #62666e;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.detailTab:hover {
+  color: #222329;
+}
+
+.detailTabActive {
+  color: #222329;
+  border-bottom-color: #695ce6;
+}
+
+.detailCanvas {
+  padding: 28px;
+  background: #f7f7f6;
+}
+
+@media (max-width: 760px) {
+  .coverRoot {
+    aspect-ratio: auto;
+    min-height: 268px;
+    padding: 16px 12px 58px;
+  }
+
+  .desktopMonitor {
+    width: 92%;
+  }
+
+  .mobileCompanion {
+    width: 28%;
+    min-width: 84px;
+    right: 3%;
+    bottom: -2%;
+  }
+
+  .typeCaption {
+    left: 12px;
+    bottom: 13px;
+  }
+
+  .hoverCta {
+    opacity: 1;
+    transform: none;
+    right: 12px;
+    bottom: 11px;
+    padding: 6px 11px;
+    font-size: 11px;
+  }
+
+  .detailCanvas {
+    padding: 16px;
+  }
+}
