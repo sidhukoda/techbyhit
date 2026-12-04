@@ -264,8 +264,8 @@ export default async function ServiceDetailPage({
           </div>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            <div className="rounded-[22px] border border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe] p-7">
-              <span className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold text-[#0070f3]">
+            <div className="rounded-[22px] border border-[#e2e8f0] bg-white p-7 shadow-[0_8px_24px_rgba(15,23,42,0.03)]">
+              <span className="inline-flex rounded-full bg-[#eff6ff] px-3 py-1 text-xs font-semibold text-[#0066e6]">
                 01 · Who It Fits
               </span>
               <h3 className="mt-4 text-xl text-[#0f172a]">
@@ -278,8 +278,8 @@ export default async function ServiceDetailPage({
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2] p-7">
-              <span className="inline-flex rounded-full bg-[#ffedd5] px-3 py-1 text-xs font-semibold text-[#c2410c]">
+            <div className="rounded-[22px] border border-[#e2e8f0] bg-white p-7 shadow-[0_8px_24px_rgba(15,23,42,0.03)]">
+              <span className="inline-flex rounded-full bg-[#eff6ff] px-3 py-1 text-xs font-semibold text-[#0066e6]">
                 02 · Business Impact
               </span>
               <h3 className="mt-4 text-xl text-[#0f172a]">
@@ -291,8 +291,8 @@ export default async function ServiceDetailPage({
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe] p-7">
-              <span className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold text-[#0070f3]">
+            <div className="rounded-[22px] border border-[#e2e8f0] bg-white p-7 shadow-[0_8px_24px_rgba(15,23,42,0.03)]">
+              <span className="inline-flex rounded-full bg-[#eff6ff] px-3 py-1 text-xs font-semibold text-[#0066e6]">
                 03 · Ready to Begin
               </span>
               <h3 className="mt-4 text-xl text-[#0f172a]">

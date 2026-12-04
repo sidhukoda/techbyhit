@@ -150,7 +150,7 @@ function BrandKineticSculpture({
             <Edges color="#38BDF8" threshold={15} />
           </RoundedBox>
 
-          {/* Sweeping Trajectory Beam matching TechbyHIT Azure-Amber Ribbon */}
+          {/* Sweeping Trajectory Beam matching TechbyHIT Royal Azure accent */}
           <mesh
             ref={arcRef}
             position={[0.04, 0.55, 0.46]}
@@ -158,8 +158,8 @@ function BrandKineticSculpture({
             castShadow={!isMobile}
           >
             <boxGeometry args={[2.95, 0.14, 0.14]} />
-            <meshStandardMaterial color="#FF8C00" roughness={0.25} metalness={0.22} />
-            <Edges color="#FFB800" threshold={15} />
+            <meshStandardMaterial color="#0066E6" roughness={0.25} metalness={0.22} />
+            <Edges color="#60A5FA" threshold={15} />
           </mesh>
 
           {/* Subtle Precision Orbit Ring connecting the system */}

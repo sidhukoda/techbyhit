@@ -2,9 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 import { siteConfig } from "@/config/site";
 
 interface ServiceMenuGroup {
@@ -155,16 +155,7 @@ export function Header() {
           className="flex shrink-0 items-center"
           onClick={closeAllMenus}
         >
-          <Image
-            src="/brand/logo-lockup-light.png"
-            alt="TechbyHIT"
-            width={152}
-            height={44}
-            unoptimized
-            className="h-9 w-auto object-contain"
-            priority
-          />
-          <span className="sr-only">TechbyHIT</span>
+          <BrandLogo variant="light" size="md" />
         </Link>
 
         <nav
@@ -328,15 +319,7 @@ export function Header() {
               onClick={closeAllMenus}
               className="flex items-center"
             >
-              <Image
-                src="/brand/logo-lockup-light.png"
-                alt="TechbyHIT"
-                width={144}
-                height={42}
-                unoptimized
-                className="h-9 w-auto object-contain"
-              />
-              <span className="sr-only">TechbyHIT</span>
+              <BrandLogo variant="light" size="sm" />
             </Link>
 
             <button

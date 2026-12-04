@@ -42,22 +42,12 @@ export default function TechnologiesPage() {
 
       <section className="section-pad">
         <div className="container-site grid grid-cols-1 gap-8 md:grid-cols-2">
-          {technologies.map((tech, idx) => (
+          {technologies.map((tech) => (
             <div
               key={tech.name}
-              className={`rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.045)] ${
-                idx % 2 === 0
-                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f4f8ff]"
-                  : "border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2]"
-              }`}
+              className="rounded-[22px] border border-[#e2e8f0] bg-white p-8 shadow-[0_8px_24px_rgba(15,23,42,0.04)]"
             >
-              <p
-                className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ${
-                  idx % 2 === 0
-                    ? "bg-[#e0f2fe] text-[#0070f3]"
-                    : "bg-[#ffedd5] text-[#c2410c]"
-                }`}
-              >
+              <p className="inline-flex rounded-full bg-[#eff6ff] px-3 py-1 text-xs font-semibold text-[#0066e6]">
                 {tech.category}
               </p>
               <h2 className="mt-3 text-2xl text-[#0f172a]">{tech.name}</h2>

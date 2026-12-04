@@ -253,7 +253,7 @@ export function ProjectEstimator() {
           <p className="text-xs font-medium text-xs uppercase text-[var(--color-muted)]">
             Indicative Planning Range (INR)
           </p>
-          <p className="mt-3 font-[var(--font-heading)] text-3xl font-medium tracking-tight text-[var(--color-ink)] md:text-4xl">
+          <p className="mt-3 font-[var(--font-tech)] text-3xl font-semibold tracking-tight text-[var(--color-ink)] tabular-nums md:text-4xl">
             {formatInr(estimate.min)} – {formatInr(estimate.max)}
           </p>
           <p className="mt-2 text-xs text-[var(--color-muted)]">

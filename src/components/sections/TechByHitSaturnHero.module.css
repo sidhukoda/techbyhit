@@ -42,19 +42,24 @@
   z-index: 25;
 }
 
-/* Central TechbyHIT Pearl Planet framing the Azure-Amber hexagonal TH emblem */
+/* Central TechbyHIT Clean Pearl Sphere framing the TH logo cleanly */
 .centralPlanet {
   position: absolute;
   left: 50%;
   top: 50%;
   z-index: 20;
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 28%, #ffffff 0%, #f4f9ff 62%, #fff3e4 100%);
-  border: 1px solid #d5e6f8;
+  background: radial-gradient(
+    circle at 32% 28%,
+    #ffffff 0%,
+    #f3f8ff 64%,
+    #fff7ec 100%
+  );
+  border: 1px solid #d7e6f7;
   box-shadow:
-    0 22px 46px rgba(0, 112, 243, 0.14),
-    0 10px 24px rgba(234, 106, 0, 0.10),
-    inset 0 -8px 16px rgba(148, 163, 184, 0.14);
+    0 22px 46px rgba(0, 102, 230, 0.11),
+    0 0 64px rgba(255, 138, 0, 0.08),
+    inset 0 -6px 14px rgba(148, 163, 184, 0.14);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -118,11 +123,11 @@
 }
 
 .orbitNodeCoral {
-  border-color: #fed7aa;
+  border-color: #e2e8f0;
 }
 
 .orbitNodePurple {
-  border-color: #bae6fd;
+  border-color: #e2e8f0;
 }
 
 .orbitNode::after {
@@ -133,34 +138,34 @@
 }
 
 .orbitNodeSelected {
-  border-color: #0070f3;
+  border-color: #0066e6;
   box-shadow:
-    0 0 0 3px #e0f2fe,
-    0 12px 28px rgba(0, 112, 243, 0.16);
+    0 0 0 3px #eff6ff,
+    0 12px 28px rgba(0, 102, 230, 0.14);
 }
 
 .orbitNodeSelectedCoral {
-  border-color: #ea6a00;
+  border-color: #0066e6;
   box-shadow:
-    0 0 0 3px #ffedd5,
-    0 12px 28px rgba(234, 106, 0, 0.16);
+    0 0 0 3px #eff6ff,
+    0 12px 28px rgba(0, 102, 230, 0.14);
 }
 
 .orbitNode:hover,
 .orbitNode:focus-visible,
 .orbitNodeActive {
-  border-color: #0070f3;
+  border-color: #0066e6;
   background: #ffffff;
   box-shadow:
-    0 0 0 4px #e0f2fe,
-    0 14px 30px rgba(0, 112, 243, 0.15);
+    0 0 0 4px #eff6ff,
+    0 14px 30px rgba(0, 102, 230, 0.14);
 }
 
 .orbitNodeActiveCoral {
-  border-color: #ea6a00;
+  border-color: #0066e6;
   box-shadow:
-    0 0 0 4px #ffedd5,
-    0 14px 30px rgba(234, 106, 0, 0.15);
+    0 0 0 4px #eff6ff,
+    0 14px 30px rgba(0, 102, 230, 0.14);
 }
 
 .nodeInlineLabel {
@@ -170,7 +175,7 @@
   transform: translateY(-50%);
   width: max-content;
   max-width: 102px;
-  font-family: var(--font-heading);
+  font-family: var(--font-tech);
   font-size: 12px;
   font-weight: 600;
   line-height: 1.2;
@@ -253,11 +258,11 @@
 }
 
 .accentDotPurple {
-  background: #0070f3;
+  background: linear-gradient(135deg, #005ce6, #00b8ff);
 }
 
 .accentDotCoral {
-  background: #ea6a00;
+  background: linear-gradient(135deg, #ff7a00, #ffb300);
 }
 
 .accentDotCharcoal {

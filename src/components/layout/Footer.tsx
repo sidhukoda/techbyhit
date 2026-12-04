@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 import { siteConfig } from "@/config/site";
 
 export function Footer() {
@@ -11,17 +11,8 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Link href="/" className="inline-flex items-center">
-              <Image
-                src="/brand/logo-lockup-light.png"
-                alt="TechbyHIT"
-                width={156}
-                height={45}
-                unoptimized
-                loading="eager"
-                className="h-10 w-auto object-contain"
-              />
-              <span className="sr-only">TechbyHIT</span>
+            <Link href="/" aria-label="TechbyHIT Home" className="inline-flex items-center">
+              <BrandLogo variant="light" size="lg" />
             </Link>
             <p className="mt-4 font-[var(--font-heading)] text-base font-bold text-[#0f172a]">
               Everything Digital. Designed Around People.
@@ -266,13 +257,18 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Large Editorial Wordmark */}
+        {/* Large Fade-Type Brand Wordmark */}
         <div className="mt-10 overflow-hidden border-t border-[#d5e2f1] pt-6">
           <p
             aria-hidden="true"
-            className="select-none font-[var(--font-heading)] text-[clamp(3.25rem,13vw,10.5rem)] font-extrabold leading-none tracking-tighter text-[#0070f3]/[0.06]"
+            className="select-none font-[var(--font-heading)] text-[clamp(3.25rem,13vw,10.5rem)] font-extrabold leading-none tracking-tighter [mask-image:linear-gradient(180deg,#000_18%,transparent_96%)]"
           >
-            TechbyHIT
+            <span className="bg-gradient-to-r from-[#005CE6]/20 via-[#0099FF]/16 to-[#00D2FF]/15 bg-clip-text text-transparent">
+              Techby
+            </span>
+            <span className="bg-gradient-to-r from-[#FF7A00]/20 via-[#FF9900]/16 to-[#FFC107]/14 bg-clip-text text-transparent">
+              HIT
+            </span>
           </p>
         </div>
 

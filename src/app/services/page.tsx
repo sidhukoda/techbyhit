@@ -81,14 +81,10 @@ export default function ServicesPage() {
             </div>
 
             <div className="space-y-4">
-              {sec.items.map((service, itemIdx) => (
+              {sec.items.map((service) => (
                 <div
                   key={service.slug}
-                  className={`group grid grid-cols-1 gap-5 rounded-[22px] border p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition-all lg:grid-cols-12 lg:items-center ${
-                    itemIdx % 2 === 0
-                      ? "border-[#d5e6f8] bg-gradient-to-r from-[#ffffff] to-[#f4f8ff] hover:border-[#0070f3] hover:shadow-[0_14px_32px_rgba(0,112,243,0.09)]"
-                      : "border-[#fde6c8] bg-gradient-to-r from-[#ffffff] to-[#fff9f2] hover:border-[#ea6a00] hover:shadow-[0_14px_32px_rgba(234,106,0,0.09)]"
-                  }`}
+                  className="group grid grid-cols-1 gap-5 rounded-[22px] border border-[#e2e8f0] bg-white p-6 shadow-[0_8px_24px_rgba(15,23,42,0.035)] transition-all hover:border-[#0066e6] hover:shadow-[0_14px_32px_rgba(0,102,230,0.08)] lg:grid-cols-12 lg:items-center"
                 >
                   <div className="lg:col-span-4">
                     <h3 className="text-xl md:text-2xl text-[#0f172a]">

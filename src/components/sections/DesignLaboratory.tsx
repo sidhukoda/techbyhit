@@ -62,7 +62,7 @@ export function DesignLaboratory() {
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
             {viewMode === "wireframe"
               ? "[Body] Concise two-line explanation clarifying target audience, deliverable, and next step."
-              : "We verify clear spacing, modern Outfit + Plus Jakarta Sans typography, and readable contrast across screens before launch."}
+              : "We verify clear spacing, modern Plus Jakarta Sans + Space Grotesk + Instrument Serif typography, and readable contrast across screens before launch."}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <span
@@ -121,14 +121,20 @@ export function DesignLaboratory() {
             <p className="text-xs text-[var(--color-muted)]">Principal typefaces</p>
             <dl className="mt-3 space-y-2 text-sm">
               <div className="flex justify-between">
-                <dt className="text-[var(--color-muted)]">Primary System</dt>
+                <dt className="text-[var(--color-muted)]">Primary Display &amp; Body</dt>
                 <dd className="text-xs font-medium text-[var(--color-ink)]">
-                  Satoshi (400 / 500 / 700)
+                  Plus Jakarta Sans + Inter
+                </dd>
+              </div>
+              <div className="flex justify-between">
+                <dt className="text-[var(--color-muted)]">Metrics &amp; Architecture</dt>
+                <dd className="font-[var(--font-tech)] text-xs font-semibold text-[var(--color-accent)]">
+                  Space Grotesk
                 </dd>
               </div>
               <div className="flex justify-between">
                 <dt className="text-[var(--color-muted)]">Editorial Emphasis</dt>
-                <dd className="font-serif-editorial text-base italic text-[var(--color-ink)]">
+                <dd className="font-serif-editorial text-lg italic text-[var(--color-ink)]">
                   Instrument Serif
                 </dd>
               </div>

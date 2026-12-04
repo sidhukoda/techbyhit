@@ -15,15 +15,15 @@
 
   body {
     background:
-      radial-gradient(840px circle at 10% 0%, rgba(219, 234, 254, 0.62), transparent 56%),
-      radial-gradient(680px circle at 92% 10%, rgba(255, 237, 213, 0.48), transparent 52%),
+      radial-gradient(960px circle at 18% -6%, rgba(0, 148, 255, 0.085), transparent 58%),
+      radial-gradient(840px circle at 84% 2%, rgba(255, 138, 0, 0.055), transparent 54%),
       #ffffff;
     color: var(--color-ink);
     font-family: var(--font-body);
-    font-size: 17px;
+    font-size: 16.5px;
     font-weight: 400;
     line-height: 1.65;
-    letter-spacing: 0;
+    letter-spacing: -0.005em;
     overflow-x: clip;
     position: relative;
     -webkit-font-smoothing: antialiased;
@@ -35,28 +35,28 @@
   h4 {
     font-family: var(--font-heading);
     color: var(--color-ink);
-    letter-spacing: 0;
+    letter-spacing: -0.02em;
   }
 
   h1 {
     font-size: clamp(36px, 4.2vw, 56px);
-    line-height: 1.14;
+    line-height: 1.12;
     font-weight: 700;
-    letter-spacing: 0;
+    letter-spacing: -0.025em;
   }
 
   h2 {
-    font-size: clamp(28px, 3vw, 36px);
-    line-height: 1.24;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
 
   h3 {
     font-size: clamp(20px, 2vw, 24px);
-    line-height: 1.32;
+    line-height: 1.3;
     font-weight: 600;
-    letter-spacing: 0;
+    letter-spacing: -0.01em;
   }
 
   :focus-visible {
@@ -74,9 +74,29 @@
 }
 
 .font-serif-editorial {
-  font-family: var(--font-heading);
-  font-style: normal;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+}
+
+.font-tech-metric {
+  font-family: var(--font-tech);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-fade-brand {
+  background: linear-gradient(120deg, #005ce6 0%, #0095ff 56%, #00c4ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-fade-brand-dual {
+  background: linear-gradient(120deg, #60a5fa 0%, #38bdf8 55%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .container-site {
@@ -127,13 +147,13 @@
   }
 
   .liquid-nav-link:hover {
-    background: #eff6ff;
+    background: #f1f5f9;
     color: #0f172a;
   }
 
   .liquid-nav-link--active {
-    background: #e0f2fe;
-    color: #0070f3;
+    background: #eff6ff;
+    color: #0066e6;
   }
 
   /* Primary & Secondary Solid Corporate Studio Buttons */
@@ -143,14 +163,14 @@
     justify-content: center;
     gap: 10px;
     border-radius: 999px;
-    background: #0b1324;
+    background: #0f172a;
     color: #ffffff;
     font-family: var(--font-body);
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 0;
-    border: 1px solid #0b1324;
-    box-shadow: 0 8px 22px rgba(11, 19, 36, 0.14);
+    border: 1px solid #0f172a;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
     transition:
       transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
       background-color 0.22s ease,
@@ -161,8 +181,8 @@
 
   .btn-liquid-primary:hover {
     transform: translateY(-2px);
-    background: #0070f3;
-    border-color: #0070f3;
+    background: #0066e6;
+    border-color: #0066e6;
   }
 
   .btn-liquid-secondary {
@@ -190,34 +210,34 @@
 
   .btn-liquid-secondary:hover {
     transform: translateY(-2px);
-    background: #fff7ed;
-    border-color: #ea6a00;
-    color: #c2410c;
+    background: #f8fafc;
+    border-color: #0066e6;
+    color: #0066e6;
   }
 
   .site-header .liquid-glass-nav {
     box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
   }
   .site-header .liquid-nav-link--active {
-    color: #0070f3;
-    background: #e0f2fe;
+    color: #0066e6;
+    background: #eff6ff;
     box-shadow: none;
   }
   .site-header .site-header-cta {
-    background: #0b1324;
+    background: linear-gradient(125deg, #0b1324 0%, #102a56 100%);
     color: #ffffff;
-    border-color: #0b1324;
-    box-shadow: 0 8px 20px rgba(11, 19, 36, 0.14);
+    border-color: rgba(15, 23, 42, 0.9);
+    box-shadow: 0 8px 22px rgba(0, 102, 230, 0.14);
   }
   .site-header .site-header-cta:hover {
-    background: #0070f3;
-    border-color: #0070f3;
+    background: linear-gradient(125deg, #005ce6 0%, #008cff 100%);
+    border-color: #0066e6;
   }
   .site-header .site-header-cta > span:last-child {
     color: #0f172a;
   }
   footer.site-footer {
-    background: #f4f8ff;
+    background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 36%, #fffaf2 100%);
   }
 }
 

@@ -1,29 +1,31 @@
 :root {
-  /* TechbyHIT Electric Azure & Solar Amber Corporate Humanist Palette */
+  /* TechbyHIT Azure-Cyan, Solar Amber Glow & Porcelain Neutral Palette */
   --color-paper: #ffffff;
   --color-ink: #0f172a;
   --color-ink-inverse: #ffffff;
-  --color-accent: #0070f3;
-  --color-accent-hover: #0059c4;
-  --color-accent-soft: #e0f2fe;
-  --color-warm-accent: #ea6a00;
-  --color-warm: #fff7ed;
-  --color-surface: #f4f8ff;
+  --color-accent: #0066e6;
+  --color-accent-cyan: #00b8ff;
+  --color-accent-hover: #0052cc;
+  --color-accent-soft: #eff6ff;
+  --color-warm-accent: #ff8a00;
+  --color-warm: #fffaf3;
+  --color-surface: #f8fafc;
   --color-muted: #475569;
   --color-stat: #1e293b;
-  --color-border: #dce6f2;
-  --color-border-strong: #bfd2e8;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
   --color-dark-bg: #080f1e;
   --color-dark-surface: #111b2e;
   --color-dark-border: rgba(226, 232, 240, 0.14);
   --color-success: #15803d;
   --color-error: #b91c1c;
 
-  /* Humanist Sans-Serif Typography: Source Sans 3 + Public Sans */
-  --font-display: var(--font-source-sans), var(--font-public-sans), "Source Sans 3", "Public Sans", system-ui, -apple-system, sans-serif;
-  --font-heading: var(--font-source-sans), "Source Sans 3", system-ui, -apple-system, sans-serif;
-  --font-body: var(--font-source-sans), var(--font-public-sans), "Source Sans 3", "Public Sans", system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-source-sans), "Source Sans 3", system-ui, -apple-system, sans-serif;
+  /* Intentional Context-Aware Studio Typography */
+  --font-display: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-tech: var(--font-grotesk), "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
 
   /* Spacing (8px base) */
   --space-1: 0.25rem;
