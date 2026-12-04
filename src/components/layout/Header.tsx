@@ -241,7 +241,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <Link
             href="/contact"
-            className="site-header-cta btn-liquid-primary hidden px-4 py-2.5 text-sm min-[380px]:inline-flex"
+            className="site-header-cta btn-liquid-primary hidden px-5 py-2.5 text-[15px] font-semibold min-[380px]:inline-flex"
           >
             Start a Project
           </Link>

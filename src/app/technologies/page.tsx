@@ -47,15 +47,15 @@ export default function TechnologiesPage() {
               key={tech.name}
               className={`rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.045)] ${
                 idx % 2 === 0
-                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
-                  : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f3f6fb]"
+                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f4f8ff]"
+                  : "border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2]"
               }`}
             >
               <p
-                className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider ${
+                className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ${
                   idx % 2 === 0
                     ? "bg-[#e0f2fe] text-[#0070f3]"
-                    : "bg-[#e6edf7] text-[#0f172a]"
+                    : "bg-[#ffedd5] text-[#c2410c]"
                 }`}
               >
                 {tech.category}

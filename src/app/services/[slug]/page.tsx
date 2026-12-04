@@ -278,8 +278,8 @@ export default async function ServiceDetailPage({
               </p>
             </div>
 
-            <div className="rounded-[22px] border border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f4f7fc] p-7">
-              <span className="inline-flex rounded-full bg-[#e8eef7] px-3 py-1 text-xs font-bold text-[#0f172a]">
+            <div className="rounded-[22px] border border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2] p-7">
+              <span className="inline-flex rounded-full bg-[#ffedd5] px-3 py-1 text-xs font-semibold text-[#c2410c]">
                 02 · Business Impact
               </span>
               <h3 className="mt-4 text-xl text-[#0f172a]">

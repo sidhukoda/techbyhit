@@ -53,7 +53,7 @@ export default function HomePage() {
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
       <section className={styles.hero} aria-labelledby="hero-heading">
         <div className={styles.heroContent}>
-          <p className={styles.eyebrow}>Websites · Mobile Apps · Branding · Growth</p>
+          <p className={styles.eyebrow}>Websites, mobile apps, branding and growth</p>
           <h1 id="hero-heading">
             Everything Digital.
             <br />
@@ -116,7 +116,7 @@ export default function HomePage() {
       >
         <RevealSection className={styles.sectionTop}>
           <div>
-            <p className={styles.kicker}>Our Services · End-to-End Digital Solutions</p>
+            <p className={styles.kicker}>Our services · End-to-end digital solutions</p>
             <h2 id="services-heading">
               Built for Your Business.
               <br />
@@ -139,7 +139,7 @@ export default function HomePage() {
       >
         <RevealSection className={styles.sectionTop}>
           <div>
-            <p className={styles.kicker}>Built to Perform Every Day</p>
+            <p className={styles.kicker}>Built to perform every day</p>
             <h2 id="tech-features-heading">
               Fast, Secure &amp;
               <br />
@@ -161,7 +161,7 @@ export default function HomePage() {
       >
         <RevealSection className={styles.sectionTop}>
           <div>
-            <p className={styles.kicker}>Digital Marketing &amp; Creative Motion</p>
+            <p className={styles.kicker}>Digital marketing and creative motion</p>
             <h2 id="marketing-visuals-heading">
               Real Campaigns.
               <br />
@@ -182,7 +182,7 @@ export default function HomePage() {
       >
         <div className={styles.goalsLayout}>
           <RevealSection className={styles.goalsIntro}>
-            <p className={styles.kicker}>Let&apos;s Find Your Solution</p>
+            <p className={styles.kicker}>Let&apos;s find your solution</p>
             <h2 id="goals-heading">
               What Would You Like to <em>Achieve?</em>
             </h2>
@@ -213,7 +213,7 @@ export default function HomePage() {
       <section className={styles.section} aria-labelledby="solutions-heading">
         <RevealSection className={styles.sectionTop}>
           <div>
-            <p className={styles.kicker}>More Than Individual Services</p>
+            <p className={styles.kicker}>More than individual services</p>
             <h2 id="solutions-heading">
               Wherever You Are,
               <br />

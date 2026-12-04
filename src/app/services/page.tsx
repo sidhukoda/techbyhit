@@ -84,10 +84,10 @@ export default function ServicesPage() {
               {sec.items.map((service, itemIdx) => (
                 <div
                   key={service.slug}
-                  className={`group grid grid-cols-1 gap-5 rounded-[22px] border p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition-all hover:border-[#7dd3fc] hover:shadow-[0_14px_32px_rgba(0,112,243,0.08)] lg:grid-cols-12 lg:items-center ${
+                  className={`group grid grid-cols-1 gap-5 rounded-[22px] border p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition-all lg:grid-cols-12 lg:items-center ${
                     itemIdx % 2 === 0
-                      ? "border-[#d5e6f8] bg-gradient-to-r from-[#ffffff] to-[#f1f7fe]"
-                      : "border-[#dce5f0] bg-gradient-to-r from-[#ffffff] to-[#f3f6fb]"
+                      ? "border-[#d5e6f8] bg-gradient-to-r from-[#ffffff] to-[#f4f8ff] hover:border-[#0070f3] hover:shadow-[0_14px_32px_rgba(0,112,243,0.09)]"
+                      : "border-[#fde6c8] bg-gradient-to-r from-[#ffffff] to-[#fff9f2] hover:border-[#ea6a00] hover:shadow-[0_14px_32px_rgba(234,106,0,0.09)]"
                   }`}
                 >
                   <div className="lg:col-span-4">

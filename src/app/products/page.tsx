@@ -46,12 +46,18 @@ export default function ProductsPage() {
               key={prod.title}
               className={`flex flex-col justify-between rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.04)] ${
                 idx % 2 === 0
-                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
-                  : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f4f7fc]"
+                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f4f8ff]"
+                  : "border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2]"
               }`}
             >
               <div>
-                <span className="inline-block rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold uppercase text-[#0070f3]">
+                <span
+                  className={`inline-block rounded-full px-3 py-1 text-xs font-semibold ${
+                    idx % 2 === 0
+                      ? "bg-[#e0f2fe] text-[#0070f3]"
+                      : "bg-[#ffedd5] text-[#c2410c]"
+                  }`}
+                >
                   {prod.label}
                 </span>
                 <h2 className="mt-4 text-2xl text-[#0f172a]">{prod.title}</h2>

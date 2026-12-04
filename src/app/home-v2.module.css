@@ -10,29 +10,26 @@
   color: inherit;
 }
 .home em {
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-style: normal;
-  font-weight: 800;
-  background: linear-gradient(115deg, #0070f3 0%, #0284c7 55%, #00a8d6 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-weight: 600;
+  color: #0070f3;
 }
 .home a {
   text-decoration: none;
 }
 
-/* Modern Approachable Hero Section */
+/* Modern Corporate Humanist Hero Section */
 .hero {
   max-width: 1600px;
   margin: auto;
-  min-height: 580px;
+  min-height: 560px;
   padding: 36px clamp(24px, 5vw, 80px) 22px;
   display: grid;
   grid-template-columns: 1.04fr 0.96fr;
   align-items: center;
   position: relative;
-  gap: 10px;
+  gap: 12px;
 }
 .heroContent {
   position: relative;
@@ -40,38 +37,41 @@
 }
 .eyebrow,
 .kicker {
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 12px;
-  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: 14px;
+  font-weight: 600;
   color: #0070f3;
 }
 .hero h1 {
-  font-size: clamp(42px, 4.55vw, 74px);
-  line-height: 1.06;
-  letter-spacing: -0.025em;
-  margin: 20px 0;
-  font-weight: 800;
+  font-size: clamp(36px, 4.2vw, 56px);
+  line-height: 1.14;
+  letter-spacing: 0;
+  margin: 16px 0 20px;
+  font-weight: 700;
+  color: #0f172a;
 }
 .hero h1 em {
-  background: linear-gradient(115deg, #0070f3 0%, #0284c7 55%, #00a8d6 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-weight: 700;
+  color: #0070f3;
   white-space: nowrap;
 }
 .heroLead {
-  font-size: clamp(17px, 1.35vw, 20px);
+  font-size: 17px;
+  font-weight: 400;
   line-height: 1.65;
+  letter-spacing: 0;
   max-width: 580px;
   color: #334155;
 }
 .heroSub {
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0;
   max-width: 560px;
   color: #475569;
-  margin-top: 14px;
+  margin-top: 12px;
 }
 .actions {
   display: flex;
@@ -87,15 +87,17 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 14px 24px;
+  padding: 13px 24px;
   border-radius: 100px;
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
   min-height: 48px;
   transition:
     transform 0.22s ease,
     background-color 0.22s ease,
     border-color 0.22s ease,
+    color 0.22s ease,
     box-shadow 0.22s ease;
 }
 .primaryButton {
@@ -113,12 +115,13 @@
 .secondaryButton {
   color: #0f172a;
   border: 1px solid #cbd5e1;
-  background: rgba(255, 255, 255, 0.94);
+  background: #ffffff;
 }
 .secondaryButton:hover {
   transform: translateY(-2px);
-  border-color: #0070f3;
-  color: #0070f3;
+  border-color: #ea6a00;
+  background: #fff7ed;
+  color: #c2410c;
 }
 .heroVisual {
   position: relative;
@@ -153,19 +156,19 @@
   align-items: center;
   gap: 20px;
   padding-right: 20px;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-  font-size: 11px;
-  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: 14px;
+  font-weight: 500;
   color: #475569;
   white-space: nowrap;
 }
 .heroStripGroup i {
   display: block;
-  width: 3px;
-  height: 3px;
+  width: 4px;
+  height: 4px;
   border-radius: 50%;
-  background: #94a3b8;
+  background: #ea6a00;
   flex: none;
 }
 
@@ -173,14 +176,14 @@
 .section {
   max-width: 1600px;
   margin: auto;
-  padding: 84px clamp(24px, 5vw, 80px);
+  padding: 80px clamp(24px, 5vw, 80px);
 }
 .sectionTop {
   display: flex;
   justify-content: space-between;
   align-items: end;
   gap: 40px;
-  margin-bottom: 46px;
+  margin-bottom: 42px;
 }
 .sectionTop > div {
   max-width: 900px;
@@ -190,22 +193,24 @@
 .about h2,
 .finalCta h2,
 .contactIntro h2 {
-  font-size: clamp(34px, 3.85vw, 60px);
-  letter-spacing: -0.025em;
-  line-height: 1.1;
-  margin-top: 14px;
-  font-weight: 800;
+  font-size: clamp(28px, 3vw, 36px);
+  letter-spacing: 0;
+  line-height: 1.24;
+  margin-top: 10px;
+  font-weight: 600;
 }
 .sectionTop > p {
-  font-size: 16.5px;
+  font-size: 17px;
+  font-weight: 400;
   line-height: 1.65;
+  letter-spacing: 0;
   color: #475569;
-  max-width: 440px;
-  border-left: 1px solid #cbd5e1;
-  padding-left: 26px;
+  max-width: 460px;
+  border-left: 2px solid #d5e6f8;
+  padding-left: 24px;
 }
 
-/* Curved HD Visual 15-Service Cards */
+/* Curved HD Visual 15-Service Cards — Alternating Azure & Solar Amber */
 .serviceGrid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -213,7 +218,7 @@
 }
 .serviceOpenItem {
   position: relative;
-  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
   border: 1px solid #d5e6f8;
   border-radius: 22px;
   padding: 0;
@@ -230,20 +235,24 @@
     box-shadow 0.28s ease;
 }
 .serviceOpenItem:nth-child(even) {
-  background: linear-gradient(180deg, #ffffff 0%, #f4f7fc 100%);
-  border-color: #dce5f0;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9f2 100%);
+  border-color: #fde6c8;
 }
 .serviceOpenItem:hover {
   background: #ffffff;
-  border-color: #38bdf8;
+  border-color: #0070f3;
   box-shadow: 0 22px 46px rgba(0, 112, 243, 0.1);
+}
+.serviceOpenItem:nth-child(even):hover {
+  border-color: #ea6a00;
+  box-shadow: 0 22px 46px rgba(234, 106, 0, 0.1);
 }
 .serviceMedia {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #eff6ff;
+  background: #f4f8ff;
   border-bottom: 1px solid #e2ecf7;
 }
 .serviceMedia img {
@@ -264,14 +273,17 @@
   height: 26px;
   padding: 0 10px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(203, 213, 225, 0.8);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(203, 213, 225, 0.85);
   backdrop-filter: blur(8px);
   color: #0070f3;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+.serviceOpenItem:nth-child(even) .serviceMediaBadge {
+  color: #c2410c;
 }
 .serviceBody {
   display: flex;
@@ -291,9 +303,9 @@
   min-width: 0;
 }
 .serviceNumber {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   color: #0070f3;
 }
 .serviceBareIcon {
@@ -315,9 +327,9 @@
   color: #0070f3;
 }
 .serviceIconPurple {
-  background: #eef4fa;
-  border: 1px solid #cbd5e1;
-  color: #0f172a;
+  background: #ffedd5;
+  border: 1px solid #fed7aa;
+  color: #ea6a00;
 }
 .serviceOpenItem:hover .serviceIconCoral {
   background: #0070f3;
@@ -325,29 +337,34 @@
   color: #ffffff;
 }
 .serviceOpenItem:hover .serviceIconPurple {
-  background: #0b1324;
-  border-color: #0b1324;
+  background: #ea6a00;
+  border-color: #ea6a00;
   color: #ffffff;
 }
 .serviceCardTitle {
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1.24;
-  letter-spacing: -0.02em;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0;
   color: #0f172a;
   margin-top: 0;
 }
 .serviceCardLead {
   display: block;
-  font-size: 14.5px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.45;
-  color: #0284c7;
+  color: #0070f3;
   margin-top: 12px;
 }
+.serviceOpenItem:nth-child(even) .serviceCardLead {
+  color: #c2410c;
+}
 .serviceCardCopy {
-  font-size: 14.5px;
-  line-height: 1.6;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.62;
+  letter-spacing: 0;
   color: #475569;
   margin-top: 8px;
 }
@@ -360,14 +377,18 @@
   gap: 7px;
 }
 .serviceChipList li {
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 500;
   color: #334155;
-  background: #eff6ff;
+  background: #f4f8ff;
   border: 1px solid #d9e8fa;
   border-radius: 999px;
   padding: 4px 11px;
   line-height: 1.4;
+}
+.serviceOpenItem:nth-child(even) .serviceChipList li {
+  background: #fff7ed;
+  border-color: #fed7aa;
 }
 .cardLink {
   display: flex;
@@ -375,8 +396,9 @@
   justify-content: space-between;
   gap: 10px;
   width: 100%;
-  font-size: 13.5px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
   color: #0f172a;
   margin-top: auto;
   padding-top: 16px;
@@ -390,8 +412,8 @@
   border-radius: inherit;
 }
 .cardCircleArrow {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 999px;
   background: #eff6ff;
   border: 1px solid #d5e6f8;
@@ -410,12 +432,19 @@
 .cardLink:hover {
   color: #0070f3;
 }
+.serviceOpenItem:nth-child(even):hover .cardLink {
+  color: #ea6a00;
+}
 .serviceOpenItem:hover .cardCircleArrow,
 .dmFeatureCard:hover .cardCircleArrow {
   background: #0070f3;
   border-color: #0070f3;
   color: #ffffff;
   transform: translateX(2px);
+}
+.serviceOpenItem:nth-child(even):hover .cardCircleArrow {
+  background: #ea6a00;
+  border-color: #ea6a00;
 }
 
 /* Advanced Tech Architecture Visual Cards */
@@ -437,24 +466,28 @@
     box-shadow 0.25s ease;
 }
 .techFeatureCardCoral {
-  background: linear-gradient(180deg, #ffffff 0%, #f1f7fe 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
   border: 1px solid #d5e6f8;
 }
 .techFeatureCardPurple {
-  background: linear-gradient(180deg, #ffffff 0%, #f3f6fb 100%);
-  border: 1px solid #dce5f0;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9f2 100%);
+  border: 1px solid #fde6c8;
 }
 .techFeatureCard:hover {
   transform: translateY(-4px);
-  border-color: #7dd3fc;
+  border-color: #0070f3;
   box-shadow: 0 20px 42px rgba(0, 112, 243, 0.09);
+}
+.techFeatureCardPurple:hover {
+  border-color: #ea6a00;
+  box-shadow: 0 20px 42px rgba(234, 106, 0, 0.1);
 }
 .techFeatureMedia {
   position: relative;
   aspect-ratio: 16 / 10;
   width: 100%;
   overflow: hidden;
-  background: #e6eff8;
+  background: #f4f8ff;
 }
 .techFeatureMedia img {
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
@@ -473,30 +506,33 @@
   align-items: center;
   width: fit-content;
   border-radius: 999px;
-  padding: 4px 11px;
-  font-size: 10.5px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .techPillCoral {
   background: #e0f2fe;
   color: #0070f3;
 }
 .techPillPurple {
-  background: #e6edf7;
-  color: #0f172a;
+  background: #ffedd5;
+  color: #c2410c;
 }
 .techFeatureBody h3 {
-  font-size: 20px;
-  line-height: 1.24;
-  letter-spacing: -0.025em;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: 0;
   color: #0f172a;
   margin-top: 12px;
 }
 .techFeatureBody p {
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.62;
+  letter-spacing: 0;
   color: #475569;
   margin-top: 8px;
 }
@@ -507,13 +543,13 @@
   margin-top: 14px;
 }
 .techFeatureTags span {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 500;
   color: #1e293b;
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid #d5e2f1;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dce6f2;
   border-radius: 999px;
-  padding: 4px 10px;
+  padding: 4px 11px;
 }
 .techFeatureFooter {
   display: flex;
@@ -524,19 +560,26 @@
   margin-top: auto;
   padding-top: 16px;
   border-top: 1px solid #dce6f2;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
   color: #0f172a;
   transition: color 0.2s ease;
 }
 .techFeatureCard:hover .techFeatureFooter {
   color: #0070f3;
 }
+.techFeatureCardPurple:hover .techFeatureFooter {
+  color: #ea6a00;
+}
 .techFeatureCard:hover .cardCircleArrow {
   background: #0070f3;
   border-color: #0070f3;
   color: #ffffff;
   transform: translateX(2px);
+}
+.techFeatureCardPurple:hover .cardCircleArrow {
+  background: #ea6a00;
+  border-color: #ea6a00;
 }
 
 /* Digital Marketing HD Showcase + Moving Motion Reel */
@@ -601,22 +644,28 @@
   flex: 1;
 }
 .dmFeatureTag {
-  font-size: 11px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
   color: #0070f3;
 }
+.dmFeatureCard:nth-child(even) .dmFeatureTag {
+  color: #ea6a00;
+}
 .dmFeatureBody h3 {
-  font-size: 21px;
-  line-height: 1.22;
-  letter-spacing: -0.025em;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: 0;
   margin-top: 8px;
   color: #0f172a;
 }
 .dmFeatureBody p {
-  font-size: 14px;
-  line-height: 1.55;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.62;
+  letter-spacing: 0;
   color: #475569;
   margin-top: 8px;
 }
@@ -628,8 +677,8 @@
   width: 100%;
   margin-top: auto;
   padding-top: 16px;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
   color: #0f172a;
   transition: color 0.2s ease;
 }
@@ -690,25 +739,28 @@
   gap: 3px;
 }
 .motionReelMeta span {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
   color: #0070f3;
 }
+.motionReelCard:nth-child(even) .motionReelMeta span {
+  color: #ea6a00;
+}
 .motionReelMeta strong {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 16px;
+  font-weight: 600;
   color: #0f172a;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
-/* Goals Section — Human-Centric Index on Midnight Sapphire */
+/* Goals Section — Midnight Sapphire with Azure & Solar Amber Accents */
 .goals {
   max-width: none;
   background:
     radial-gradient(660px circle at 92% 8%, rgba(0, 112, 243, 0.22), transparent 55%),
-    radial-gradient(540px circle at 8% 88%, rgba(0, 210, 255, 0.12), transparent 55%),
+    radial-gradient(540px circle at 8% 88%, rgba(255, 140, 0, 0.14), transparent 55%),
     #080f1e;
   color: #ffffff;
 }
@@ -718,7 +770,7 @@
   margin-right: auto;
 }
 .goals .kicker {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .goalsLayout {
   display: grid;
@@ -734,11 +786,12 @@
   color: #ffffff;
 }
 .goalsIntro em {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .goalsSub {
   font-size: 17px;
-  line-height: 1.6;
+  font-weight: 400;
+  line-height: 1.65;
   color: #cbd5e1;
   margin-top: 18px;
   max-width: 380px;
@@ -759,38 +812,43 @@
     padding-left 0.2s ease;
 }
 .goalRow:hover {
-  border-bottom-color: rgba(56, 189, 248, 0.55);
+  border-bottom-color: rgba(255, 184, 0, 0.6);
   padding-left: 12px;
 }
 .goalNum {
-  font-size: 12px;
-  font-weight: 800;
+  font-size: 14px;
+  font-weight: 700;
   color: #38bdf8;
 }
+.goalRow:nth-child(even) .goalNum {
+  color: #ffb800;
+}
 .goalBody h3 {
-  font-size: 20px;
-  letter-spacing: -0.025em;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0;
   color: #ffffff;
 }
 .goalBody p {
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.55;
   color: #cbd5e1;
   margin-top: 4px;
 }
 .goalArrow {
   font-size: 20px;
-  color: #7dd3fc;
+  color: #38bdf8;
   transition:
     color 0.2s ease,
     transform 0.2s ease;
 }
 .goalRow:hover .goalArrow {
-  color: #00d2ff;
+  color: #ffb800;
   transform: translate(2px, -2px);
 }
 
-/* Stage Solutions — Clean Human-Centric 4-Column Cards */
+/* Stage Solutions — Alternating Azure & Solar Amber 4-Column Cards */
 .solutionsGrid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -799,7 +857,7 @@
 .solutionCard {
   min-height: 310px;
   padding: 26px;
-  background: linear-gradient(180deg, #ffffff 0%, #f1f7fe 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
   border: 1px solid #d5e6f8;
   border-radius: 22px;
   display: flex;
@@ -813,8 +871,8 @@
     box-shadow 0.22s ease;
 }
 .solutionCard:nth-child(even) {
-  background: linear-gradient(180deg, #ffffff 0%, #f3f6fb 100%);
-  border-color: #dce5f0;
+  background: linear-gradient(180deg, #ffffff 0%, #fff9f2 100%);
+  border-color: #fde6c8;
 }
 .solutionCard > span {
   display: inline-flex;
@@ -829,43 +887,44 @@
   background: #0070f3;
   flex: none;
 }
-.solutionCard:nth-child(2) > span::before {
-  background: #0284c7;
-}
-.solutionCard:nth-child(3) > span::before {
-  background: #00a3cc;
-}
+.solutionCard:nth-child(2) > span::before,
 .solutionCard:nth-child(4) > span::before {
-  background: #475569;
+  background: #ea6a00;
 }
 .solutionCard:hover {
   transform: translateY(-4px);
   background: #ffffff;
-  border-color: #7dd3fc;
+  border-color: #0070f3;
   box-shadow: 0 18px 36px rgba(0, 112, 243, 0.08);
 }
+.solutionCard:nth-child(even):hover {
+  border-color: #ea6a00;
+  box-shadow: 0 18px 36px rgba(234, 106, 0, 0.09);
+}
 .solutionCard > span {
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  font-weight: 600;
   color: #475569;
 }
 .solutionCard h3 {
   font-size: 24px;
-  letter-spacing: -0.03em;
-  line-height: 1.15;
-  margin: 26px 0 10px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.25;
+  margin: 22px 0 10px;
 }
 .solutionCard p {
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.6;
   color: #475569;
 }
 .solutionCard small {
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
   color: #64748b;
-  margin: 18px 0;
+  margin: 16px 0;
 }
 .solutionCard b {
   display: flex;
@@ -874,7 +933,8 @@
   border-top: 1px solid #dce6f2;
   padding-top: 14px;
   margin-top: auto;
-  font-size: 13px;
+  font-size: 15px;
+  font-weight: 600;
 }
 .solutionCard b span {
   font-size: 18px;
@@ -1144,22 +1204,28 @@
 }
 .reason > span,
 .processStep > span {
-  font-size: 12px;
-  font-weight: 800;
+  font-size: 14px;
+  font-weight: 700;
   color: #0070f3;
+}
+.reason:nth-child(even) > span,
+.processStep:nth-child(even) > span {
+  color: #ea6a00;
 }
 .reason h3,
 .processStep h3 {
-  font-size: 23px;
-  margin: 26px 0 7px;
-  letter-spacing: -0.03em;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 22px 0 8px;
+  letter-spacing: 0;
 }
 .reason p,
 .processStep p {
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.62;
   color: #475569;
-  max-width: 330px;
+  max-width: 340px;
 }
 .processGrid {
   display: grid;
@@ -1181,7 +1247,8 @@
 /* About Studio Split — Real Human Photography, Midnight Sapphire Backdrop */
 .about {
   background:
-    radial-gradient(660px circle at 90% 10%, rgba(0, 112, 243, 0.2), transparent 55%),
+    radial-gradient(660px circle at 90% 10%, rgba(0, 112, 243, 0.22), transparent 55%),
+    radial-gradient(520px circle at 8% 85%, rgba(255, 140, 0, 0.14), transparent 55%),
     #080f1e;
   color: #ffffff;
   padding: 104px clamp(24px, 5vw, 80px);
@@ -1198,10 +1265,10 @@
   color: #ffffff;
 }
 .about .kicker {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .about em {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .aboutContent p:not(.kicker) {
   font-size: 17px;
@@ -1241,7 +1308,7 @@
 /* Final Closing CTA — Midnight Sapphire Studio Split */
 .finalCta {
   background:
-    radial-gradient(620px circle at 10% 85%, rgba(0, 210, 255, 0.12), transparent 55%),
+    radial-gradient(620px circle at 10% 85%, rgba(255, 140, 0, 0.14), transparent 55%),
     radial-gradient(600px circle at 90% 10%, rgba(0, 112, 243, 0.22), transparent 55%),
     #080f1e;
   color: #ffffff;
@@ -1256,13 +1323,13 @@
   align-items: end;
 }
 .finalCta .kicker {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .finalCta h2 {
   color: #ffffff;
 }
 .finalCta em {
-  color: #38bdf8;
+  color: #ffb800;
 }
 .finalRight p {
   font-size: 17px;
@@ -1345,7 +1412,7 @@
     grid-template-columns: 1fr 1fr;
   }
   .hero h1 {
-    font-size: clamp(38px, 4.6vw, 60px);
+    font-size: clamp(36px, 4.2vw, 52px);
   }
   .heroVisual {
     min-height: 430px;

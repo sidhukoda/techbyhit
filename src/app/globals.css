@@ -4,7 +4,7 @@
 @layer base {
   html {
     scroll-padding-top: 7.5rem;
-    background-color: #f8fbff;
+    background-color: #ffffff;
     color: var(--color-ink);
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
@@ -15,13 +15,15 @@
 
   body {
     background:
-      radial-gradient(820px circle at 8% 0%, rgba(214, 236, 255, 0.72), transparent 56%),
-      radial-gradient(660px circle at 94% 12%, rgba(210, 243, 252, 0.56), transparent 52%),
-      #f8fbff;
+      radial-gradient(840px circle at 10% 0%, rgba(219, 234, 254, 0.62), transparent 56%),
+      radial-gradient(680px circle at 92% 10%, rgba(255, 237, 213, 0.48), transparent 52%),
+      #ffffff;
     color: var(--color-ink);
     font-family: var(--font-body);
-    font-size: clamp(1rem, 0.96rem + 0.16vw, 1.125rem);
+    font-size: 17px;
+    font-weight: 400;
     line-height: 1.65;
+    letter-spacing: 0;
     overflow-x: clip;
     position: relative;
     -webkit-font-smoothing: antialiased;
@@ -33,26 +35,28 @@
   h4 {
     font-family: var(--font-heading);
     color: var(--color-ink);
-    letter-spacing: -0.025em;
+    letter-spacing: 0;
   }
 
   h1 {
-    font-size: clamp(2rem, 1.25rem + 3.2vw, 4.6875rem);
-    line-height: 1.05;
+    font-size: clamp(36px, 4.2vw, 56px);
+    line-height: 1.14;
     font-weight: 700;
-    letter-spacing: -2px;
+    letter-spacing: 0;
   }
 
   h2 {
-    font-size: clamp(1.7rem, 1.25rem + 1.8vw, 3.15rem);
-    line-height: 1.08;
-    font-weight: 700;
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.24;
+    font-weight: 600;
+    letter-spacing: 0;
   }
 
   h3 {
-    font-size: clamp(1.2rem, 1.05rem + 0.65vw, 1.65rem);
-    line-height: 1.24;
-    font-weight: 700;
+    font-size: clamp(20px, 2vw, 24px);
+    line-height: 1.32;
+    font-weight: 600;
+    letter-spacing: 0;
   }
 
   :focus-visible {
@@ -63,16 +67,16 @@
 
 .hero-editorial {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 1.25rem + 3.2vw, 4.6875rem);
-  line-height: 1.05;
-  letter-spacing: -2px;
+  font-size: clamp(36px, 4.2vw, 56px);
+  line-height: 1.14;
+  letter-spacing: 0;
   font-weight: 700;
 }
 
 .font-serif-editorial {
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-style: normal;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .container-site {
@@ -112,8 +116,9 @@
     border-radius: 999px;
     padding: 8px 13px;
     font-family: var(--font-body);
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 500;
+    letter-spacing: 0;
     color: #334155;
     transition:
       background-color 0.2s ease,
@@ -131,7 +136,7 @@
     color: #0070f3;
   }
 
-  /* Primary & Secondary Human-Centric Studio Buttons */
+  /* Primary & Secondary Solid Corporate Studio Buttons */
   .btn-liquid-primary {
     display: inline-flex;
     align-items: center;
@@ -141,7 +146,9 @@
     background: #0b1324;
     color: #ffffff;
     font-family: var(--font-body);
+    font-size: 15px;
     font-weight: 600;
+    letter-spacing: 0;
     border: 1px solid #0b1324;
     box-shadow: 0 8px 22px rgba(11, 19, 36, 0.14);
     transition:
@@ -167,21 +174,25 @@
     background: #ffffff;
     color: #0f172a;
     font-family: var(--font-body);
+    font-size: 15px;
     font-weight: 600;
+    letter-spacing: 0;
     border: 1px solid #cbd5e1;
     box-shadow: none;
     transition:
       transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
       background-color 0.22s ease,
-      border-color 0.22s ease;
+      border-color 0.22s ease,
+      color 0.22s ease;
     white-space: nowrap;
     cursor: pointer;
   }
 
   .btn-liquid-secondary:hover {
     transform: translateY(-2px);
-    background: #eff6ff;
-    border-color: #0070f3;
+    background: #fff7ed;
+    border-color: #ea6a00;
+    color: #c2410c;
   }
 
   .site-header .liquid-glass-nav {
@@ -206,7 +217,7 @@
     color: #0f172a;
   }
   footer.site-footer {
-    background: #eff5fc;
+    background: #f4f8ff;
   }
 }
 

@@ -54,9 +54,9 @@ export const ORBIT_RINGS: readonly OrbitRingConfig[] = [
     baseRx: 158,
     baseRy: 74,
     tiltDeg: -13,
-    frontStroke: "#7DD3FC",
+    frontStroke: "#38BDF8",
     backStroke: "#DCEEFB",
-    strokeWidth: 1.4,
+    strokeWidth: 1.5,
   },
   {
     id: 2,
@@ -65,9 +65,9 @@ export const ORBIT_RINGS: readonly OrbitRingConfig[] = [
     baseRx: 244,
     baseRy: 126,
     tiltDeg: -14,
-    frontStroke: "#CBD5E1",
-    backStroke: "#E8EFF7",
-    strokeWidth: 1.25,
+    frontStroke: "#FDBA74",
+    backStroke: "#FFEDD5",
+    strokeWidth: 1.35,
   },
   {
     id: 3,
@@ -76,9 +76,9 @@ export const ORBIT_RINGS: readonly OrbitRingConfig[] = [
     baseRx: 268,
     baseRy: 160,
     tiltDeg: -9,
-    frontStroke: "#BAE6FD",
+    frontStroke: "#7DD3FC",
     backStroke: "#E6F2FC",
-    strokeWidth: 1.1,
+    strokeWidth: 1.15,
   },
 ] as const;
 

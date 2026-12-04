@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
-import { Outfit, Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
+import { Source_Sans_3, Public_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -10,24 +10,17 @@ import { organizationJsonLd, websiteJsonLd } from "@/lib/seo/jsonld";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-outfit",
-  display: "swap",
-});
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-jakarta",
-  display: "swap",
-});
-
-const dmSans = DM_Sans({
+const sourceSans3 = Source_Sans_3({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-dm-sans",
+  variable: "--font-source-sans",
+  display: "swap",
+});
+
+const publicSans = Public_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-public-sans",
   display: "swap",
 });
 
@@ -43,11 +36,11 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   icons: {
     icon: [
-      { url: "/favicon.ico?v=6", sizes: "48x48" },
-      { url: "/brand/logo.png?v=6", type: "image/png", sizes: "512x512" },
+      { url: "/favicon.ico?v=7", sizes: "48x48" },
+      { url: "/brand/logo.png?v=7", type: "image/png", sizes: "512x512" },
     ],
-    shortcut: "/favicon.ico?v=6",
-    apple: "/brand/logo.png?v=6",
+    shortcut: "/favicon.ico?v=7",
+    apple: "/brand/logo.png?v=7",
   },
   openGraph: {
     images: [
@@ -66,9 +59,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en-IN"
-      className={`${outfit.variable} ${plusJakarta.variable} ${dmSans.variable}`}
+      className={`${sourceSans3.variable} ${publicSans.variable}`}
     >
-      <body className="relative flex min-h-screen flex-col bg-[#f8fbff] text-[#0f172a] antialiased">
+      <body className="relative flex min-h-screen flex-col bg-[#ffffff] text-[#0f172a] antialiased">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-[#0b1324] focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"

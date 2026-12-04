@@ -456,8 +456,8 @@ export function TechByHitSaturnHero() {
             <defs>
               <linearGradient id="saturnAzureCollar" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stopColor="#0070F3" />
-                <stop offset="55%" stopColor="#0EA5E9" />
-                <stop offset="100%" stopColor="#00D2FF" />
+                <stop offset="50%" stopColor="#00B4FF" />
+                <stop offset="100%" stopColor="#FF8C00" />
               </linearGradient>
             </defs>
             <g

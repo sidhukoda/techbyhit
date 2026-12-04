@@ -8,18 +8,26 @@ export function EngagementModels() {
       {engagementModels.map((model, idx) => (
         <div
           key={model.code}
-          className={`flex flex-col justify-between rounded-[22px] border p-7 shadow-[0_10px_28px_rgba(15,23,42,0.045)] transition-all hover:border-[#7dd3fc] hover:shadow-[0_18px_36px_rgba(0,112,243,0.08)] md:p-9 ${
+          className={`flex flex-col justify-between rounded-[22px] border p-7 shadow-[0_10px_28px_rgba(15,23,42,0.045)] transition-all md:p-9 ${
             idx % 2 === 0
-              ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
-              : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f3f6fb]"
+              ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f4f8ff] hover:border-[#0070f3] hover:shadow-[0_18px_36px_rgba(0,112,243,0.1)]"
+              : "border-[#fde6c8] bg-gradient-to-b from-[#ffffff] to-[#fff9f2] hover:border-[#ea6a00] hover:shadow-[0_18px_36px_rgba(234,106,0,0.1)]"
           }`}
         >
           <div>
-            <p className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#0070f3]">
+            <p
+              className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ${
+                idx % 2 === 0
+                  ? "bg-[#e0f2fe] text-[#0070f3]"
+                  : "bg-[#ffedd5] text-[#c2410c]"
+              }`}
+            >
               {model.code}
             </p>
-            <h3 className="mt-4 text-2xl text-[#0f172a]">{model.title}</h3>
-            <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+            <h3 className="mt-4 text-[24px] font-semibold leading-snug text-[#0f172a]">
+              {model.title}
+            </h3>
+            <p className="mt-3 text-[17px] leading-relaxed text-[#475569]">
               {model.bestFor}
             </p>
 
