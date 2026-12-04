@@ -2,7 +2,8 @@ import { describe, it, expect } from "vitest";
 import { contactSchema } from "@/lib/validation/contact";
 import { checkRateLimit } from "@/lib/security/rate-limit";
 import { buildMetadata } from "@/lib/seo/metadata";
-import { organizationJsonLd, serviceJsonLd } from "@/lib/seo/jsonld";
+import { organizationJsonLd, professionalServiceJsonLd, serviceJsonLd } from "@/lib/seo/jsonld";
+import { buildLlmsTxt, buildMarkdownForPath } from "@/lib/agent/markdown";
 import { services } from "@/content/services";
 import { solutions } from "@/content/solutions";
 import { articles } from "@/content/articles";
@@ -86,5 +87,27 @@ describe("SEO & Content Integrity", () => {
     expect(solutionSlugs.size).toBe(solutions.length);
     expect(articleSlugs.size).toBe(articles.length);
     expect(services.length).toBeGreaterThanOrEqual(20);
+  });
+
+  it("includes complete Organization address, ProfessionalService schema, canonical root, llms.txt and markdown output", () => {
+    const homeMeta = buildMetadata({
+      title: "TechbyHIT",
+      description: "Home page description.",
+      path: "/",
+    });
+    expect(homeMeta.alternates?.canonical).toBe("https://techbyhit.com/");
+
+    const org = organizationJsonLd();
+    expect(org.address?.addressCountry).toBe("IN");
+
+    const biz = professionalServiceJsonLd();
+    expect(biz.telephone).toBe("+917719606181");
+    expect(biz.address?.addressCountry).toBe("IN");
+
+    const llms = buildLlmsTxt();
+    expect(llms).toContain("https://techbyhit.com/.well-known/mcp/server-card.json");
+
+    const homeMd = buildMarkdownForPath("/");
+    expect(homeMd).toContain("# Everything Digital. One Powerful Partner.");
   });
 });

@@ -26,7 +26,7 @@ function TechbyHITCover() {
         <div className="relative aspect-[16/10] w-full bg-white">
           <Image
             src="/concepts/techbyhit-home-desktop.webp"
-            alt="TechbyHIT desktop website showing the Saturn services ecosystem and editorial typography"
+            alt="TechbyHIT desktop website showing interactive services and clear visual navigation"
             fill
             loading="eager"
             sizes="(max-width: 768px) 92vw, 480px"

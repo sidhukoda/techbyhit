@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState, type MouseEvent } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -98,47 +99,52 @@ function HumanServiceItem({ service, displayIndex }: ServiceItemProps) {
           : "perspective(1100px) rotateX(0deg) rotateY(0deg) translateY(0px)",
       }}
     >
-      <div className={styles.serviceOpenHeader}>
-        <span
-          className={`${styles.serviceBareIcon} ${
-            (displayIndex - 1) % 2 === 0
-              ? styles.serviceIconCoral
-              : styles.serviceIconPurple
-          }`}
-        >
-          {renderServiceIcon(service.icon)}
+      <div className={styles.serviceMedia}>
+        <Image
+          src={service.image}
+          alt={service.imageAlt}
+          fill
+          loading="eager"
+          sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 440px"
+          className="object-cover"
+        />
+        <span className={styles.serviceMediaBadge}>
+          {String(displayIndex).padStart(2, "0")}
         </span>
-        <div className={styles.serviceTitleBlock}>
-          <span className={styles.serviceNumber}>
-            {String(displayIndex).padStart(2, "0")}
-          </span>
-          <h3 className={styles.serviceCardTitle}>{service.title}</h3>
-        </div>
       </div>
 
-      <strong className={styles.serviceCardLead}>{service.lead}</strong>
-      <p className={styles.serviceCardCopy}>{service.copy}</p>
-
-      <p className={styles.serviceInlineCapabilities}>
-        {service.points.map((point, idx) => (
-          <span key={point}>
-            {idx > 0 && (
-              <span className={styles.serviceInlineSep} aria-hidden="true">
-                {" "}
-                ·{" "}
-              </span>
-            )}
-            {point}
+      <div className={styles.serviceBody}>
+        <div className={styles.serviceOpenHeader}>
+          <span
+            className={`${styles.serviceBareIcon} ${
+              (displayIndex - 1) % 2 === 0
+                ? styles.serviceIconCoral
+                : styles.serviceIconPurple
+            }`}
+          >
+            {renderServiceIcon(service.icon)}
           </span>
-        ))}
-      </p>
+          <div className={styles.serviceTitleBlock}>
+            <h3 className={styles.serviceCardTitle}>{service.title}</h3>
+          </div>
+        </div>
 
-      <Link className={styles.cardLink} href={service.href}>
-        <span>{service.cta}</span>
-        <span className={styles.cardCircleArrow} aria-hidden="true">
-          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-        </span>
-      </Link>
+        <strong className={styles.serviceCardLead}>{service.lead}</strong>
+        <p className={styles.serviceCardCopy}>{service.copy}</p>
+
+        <ul className={styles.serviceChipList} aria-label={`${service.title} highlights`}>
+          {service.points.slice(0, 4).map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
+
+        <Link className={styles.cardLink} href={service.href}>
+          <span>{service.cta}</span>
+          <span className={styles.cardCircleArrow} aria-hidden="true">
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </span>
+        </Link>
+      </div>
     </article>
   );
 }

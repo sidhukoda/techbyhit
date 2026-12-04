@@ -49,24 +49,24 @@ interface MotionReelCard {
 
 const MOTION_ROW_ONE: readonly MotionReelCard[] = [
   {
-    label: "Next.js & Web Engineering",
-    category: "Core Technology",
+    label: "Fast Business Websites",
+    category: "Web & Launch",
     image: "/images/tech-code-laptop.webp",
-    alt: "Software engineer writing production code on laptop",
+    alt: "Laptop displaying a modern fast business website setup",
     href: "/services/nextjs-development",
   },
   {
-    label: "Cloud & Server Operations",
-    category: "DevOps & APIs",
+    label: "Safe Cloud Hosting",
+    category: "Reliability",
     image: "/images/tech-cloud-servers.webp",
-    alt: "Structured data center server infrastructure and network racks",
+    alt: "Organized cloud server systems supporting always-on business websites",
     href: "/services/cloud-devops",
   },
   {
-    label: "Full-Stack Product Builds",
-    category: "Software Craft",
+    label: "Custom Business Systems",
+    category: "Tailored Tools",
     image: "/images/tech-software-desk.webp",
-    alt: "Developer coding responsive frontend stylesheet on laptop desk",
+    alt: "Team working on responsive business software on laptop desk",
     href: "/services/website-development",
   },
   {
@@ -101,17 +101,17 @@ const MOTION_ROW_TWO: readonly MotionReelCard[] = [
     href: "/services/ai-solutions",
   },
   {
-    label: "UI / UX Design Systems",
-    category: "Human Interface",
+    label: "User-Friendly Design",
+    category: "Customer Experience",
     image: "/images/tech-uiux-tablet.webp",
-    alt: "Product designer crafting interface components on tablet and desktop",
+    alt: "Designer sketching clear website layouts on tablet and desktop",
     href: "/services/ui-ux-design",
   },
   {
-    label: "Conversion Reporting",
-    category: "Funnel Insights",
+    label: "Campaign Results & Tracking",
+    category: "Lead Growth",
     image: "/images/dm-data-presentation.webp",
-    alt: "Analyst reviewing marketing funnel data on laptop",
+    alt: "Analyst reviewing customer enquiries and campaign growth data on laptop",
     href: "/services/conversion-rate-optimization",
   },
   {

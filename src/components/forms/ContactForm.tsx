@@ -248,7 +248,16 @@ export function ContactForm({
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-8">
+    <form
+      onSubmit={handleSubmit}
+      noValidate
+      className="space-y-8"
+      {...({
+        toolname: "submit_detailed_project_brief",
+        tooldescription:
+          "Submit a detailed project planner brief specifying goals, services, INR budget range, timeline, and contact info.",
+      } as Record<string, string>)}
+    >
       {/* Honeypot */}
       <div className="hidden" aria-hidden="true">
         <label htmlFor="website">Website</label>

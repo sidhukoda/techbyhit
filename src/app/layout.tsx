@@ -1,17 +1,25 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
-import { Plus_Jakarta_Sans, DM_Sans, Fraunces } from "next/font/google";
+import { Outfit, Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { WebMcpProvider } from "@/components/agent/WebMcpProvider";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo/jsonld";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const outfit = Outfit({
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
+  variable: "--font-outfit",
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
   variable: "--font-jakarta",
   display: "swap",
 });
@@ -20,14 +28,6 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-dm-sans",
-  display: "swap",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-fraunces",
   display: "swap",
 });
 
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/brand/logo-lockup-dark.png",
-        width: 810,
-        height: 232,
-        alt: "TechbyHIT — Websites, Software & Digital Growth Studio",
+        width: 1600,
+        height: 460,
+        alt: "TechbyHIT — Websites, Mobile Apps & Digital Growth Partner",
       },
     ],
   },
@@ -62,7 +62,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en-IN"
-      className={`${plusJakarta.variable} ${dmSans.variable} ${fraunces.variable}`}
+      className={`${outfit.variable} ${plusJakarta.variable} ${dmSans.variable}`}
     >
       <body className="relative flex min-h-screen flex-col bg-[#f8fbff] text-[#0f172a] antialiased">
         <a
@@ -74,6 +74,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
         <JsonLd data={organizationJsonLd()} />
         <JsonLd data={websiteJsonLd()} />
+        <WebMcpProvider />
 
         <Header />
 

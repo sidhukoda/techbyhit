@@ -1,9 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/seo/metadata";
+import {
+  breadcrumbJsonLd,
+  faqPageJsonLd,
+  itemListServicesJsonLd,
+  professionalServiceJsonLd,
+  webPageJsonLd,
+} from "@/lib/seo/jsonld";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/config/site";
 import {
   homeGoals,
+  homeServices,
   homeSolutions,
   homeReasons,
   homeProcess,
@@ -30,21 +39,33 @@ export const metadata = buildMetadata({
 export default function HomePage() {
   return (
     <div className={styles.home}>
+      <JsonLd data={professionalServiceJsonLd()} />
+      <JsonLd
+        data={webPageJsonLd({
+          name: "TechbyHIT | Everything Digital. One Powerful Partner.",
+          description:
+            "TechbyHIT builds websites, mobile apps, brands and digital solutions that help businesses move forward.",
+          path: "/",
+        })}
+      />
+      <JsonLd data={itemListServicesJsonLd(homeServices)} />
+      <JsonLd data={faqPageJsonLd(homeFaqs)} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }])} />
       <section className={styles.hero} aria-labelledby="hero-heading">
         <div className={styles.heroContent}>
-          <p className={styles.eyebrow}>Human-Centric Design · Clear Engineering · Growth</p>
+          <p className={styles.eyebrow}>Websites · Mobile Apps · Branding · Growth</p>
           <h1 id="hero-heading">
             Everything Digital.
             <br />
             <em>One Powerful Partner.</em>
           </h1>
           <p className={styles.heroLead}>
-            We design approachable websites, build reliable mobile apps, and grow brands
-            around how real people actually browse, trust, and buy.
+            We create fast websites, friendly mobile apps, and digital marketing
+            campaigns that help real customers discover, trust, and choose you.
           </p>
           <p className={styles.heroSub}>
-            From your first conversation to measurable daily enquiries, our team stays
-            with you at every step.
+            From your first idea to daily enquiries, our team handles design,
+            launch, and ongoing support smoothly.
           </p>
           <div className={styles.actions}>
             <Link className={styles.primaryButton} href="#services">
@@ -118,16 +139,16 @@ export default function HomePage() {
       >
         <RevealSection className={styles.sectionTop}>
           <div>
-            <p className={styles.kicker}>Advanced Technology Architecture</p>
+            <p className={styles.kicker}>Built to Perform Every Day</p>
             <h2 id="tech-features-heading">
-              Modern Engineering.
+              Fast, Secure &amp;
               <br />
-              <em>Built for Speed &amp; Scale.</em>
+              <em>Built for Growth.</em>
             </h2>
           </div>
           <p>
-            Real full-stack systems combining Next.js performance, applied AI
-            automation, resilient cloud infrastructure, and intuitive mobile UX.
+            Every website, app, and online store we deliver loads smoothly on mobile
+            data, keeps data safe, and makes it easy for customers to contact or buy from you.
           </p>
         </RevealSection>
 
@@ -335,7 +356,7 @@ export default function HomePage() {
             <div className={styles.aboutPhotoWrap}>
               <Image
                 src="/images/team-consulting.webp"
-                alt="TechbyHIT team reviewing digital strategy and product architecture plans together"
+                alt="TechbyHIT team reviewing digital strategy and project plans together"
                 fill
                 loading="eager"
                 sizes="(max-width: 900px) 92vw, 560px"

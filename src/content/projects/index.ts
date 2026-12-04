@@ -11,7 +11,7 @@ export const projects: ProjectItem[] = [
     problem:
       "Businesses visiting an agency need to understand services quickly on both desktop and mobile without slow pages, confusing navigation, or hidden contact options.",
     solution:
-      "Redesigned the complete experience with crisp editorial typography, an interactive Saturn service showcase, clear service hubs, and a fast validated enquiry flow across all devices.",
+      "Designed an inviting, easy-to-browse digital showcase with interactive service previews, clear service hubs, and a straightforward enquiry flow on phones and desktops.",
     clientRequirements: [
       "Clear overview of technology, design, and digital growth services on the homepage",
       "Consistent desktop and mobile navigation with immediate enquiry access",
@@ -21,7 +21,7 @@ export const projects: ProjectItem[] = [
     customerSolution:
       "We built a responsive multi-device digital platform pairing high-contrast typography, interactive service previews, and straightforward project enquiry routes across India.",
     deviceSummary: "Desktop Website · Responsive Mobile Experience · Services Hub",
-    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Nodemailer", "Playwright"],
+    technologies: ["Responsive Web", "Mobile Friendly", "Interactive Previews", "Fast Enquiries"],
     outcomes: [
       "Instant clarity across desktop monitors and everyday Indian smartphones",
       "Unified navigation connecting 15+ service solutions to validated enquiries",
@@ -36,7 +36,7 @@ export const projects: ProjectItem[] = [
     ],
     timeline: "Internal Platform Release",
     architectureNotes:
-      "Built in-house by TechbyHIT to demonstrate how speed, editorial typography, and straightforward navigation work together for Indian service businesses.",
+      "Created by TechbyHIT to help business owners see how clear design, fast loading speeds, and simple enquiry flows work smoothly across mobile and desktop screens.",
   },
   {
     slug: "indian-d2c-storefront-blueprint",
@@ -58,7 +58,7 @@ export const projects: ProjectItem[] = [
     customerSolution:
       "A mobile-first wellness store concept uniting refined editorial product photography, scannable ingredient highlights, and a fast slide-out shopping bag tailored to Indian mobile buyers.",
     deviceSummary: "Laptop Storefront · Collection View · Mobile Cart & Checkout",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "WebP Imagery", "Product Schema"],
+    technologies: ["Online Storefront", "Mobile Bag", "UPI & COD", "Fast Photos"],
     outcomes: [
       "Uncluttered mobile shopping journey from collection grid to bag checkout",
       "Clear botanical photography paired with readable INR variant pricing",
@@ -93,7 +93,7 @@ export const projects: ProjectItem[] = [
     customerSolution:
       "Kaveri Precision concept brings machine capacities, quality tolerances, and direct quote enquiries to the surface so procurement teams can evaluate capabilities within seconds.",
     deviceSummary: "Corporate Desktop Portal · HTML Spec Catalogue · Mobile RFQ Flow",
-    technologies: ["Next.js", "TypeScript", "Zod Validation", "Structured Data", "Local SEO"],
+    technologies: ["Company Portal", "Spec Catalogue", "Quote Request", "Local SEO"],
     outcomes: [
       "Browseable browser specification tables replacing hard-to-read PDF files",
       "Direct enquiry paths pairing structured quote forms with WhatsApp/call access",
@@ -128,7 +128,7 @@ export const projects: ProjectItem[] = [
     customerSolution:
       "Aarogya Multi-Speciality concept gives patients immediate clarity on specialists, clinic hours, and same-day appointment availability across phones and desktops without visual clutter.",
     deviceSummary: "Desktop Clinic Portal · Doctor Directory · Mobile Booking View",
-    technologies: ["Next.js", "TypeScript", "Accessible UI", "Local Schema", "Mobile First"],
+    technologies: ["Clinic Website", "Accessible UI", "Doctor Schedule", "Mobile Booking"],
     outcomes: [
       "Comfortable contrast and font sizes readable by patients of every age",
       "Clear specialist directory with accurate outpatient consultation windows",

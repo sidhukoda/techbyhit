@@ -105,7 +105,16 @@ export function QuickEnquiryForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="liquid-glass-panel p-6 md:p-10" noValidate>
+    <form
+      onSubmit={handleSubmit}
+      className="liquid-glass-panel p-6 md:p-10"
+      noValidate
+      {...({
+        toolname: "submit_project_enquiry",
+        tooldescription:
+          "Submit a website, mobile app, SEO, AI automation, or digital marketing enquiry to TechbyHIT.",
+      } as Record<string, string>)}
+    >
       {/* Spam honeypot */}
       <div className="sr-only" aria-hidden="true">
         <label htmlFor="quick-website-trap">Website</label>

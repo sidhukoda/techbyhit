@@ -438,8 +438,9 @@ export function TechByHitSaturnHero() {
               <Image
                 src="/brand/logo.png"
                 alt="TechbyHIT central hub emblem"
-                width={96}
-                height={109}
+                width={128}
+                height={128}
+                unoptimized
                 priority
                 className="h-full w-full object-contain"
               />

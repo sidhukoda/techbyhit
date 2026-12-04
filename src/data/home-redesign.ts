@@ -14,6 +14,8 @@ export const homeServices = [
     href: "/services/website-development",
     cta: "Explore website solutions",
     icon: "web",
+    image: "/images/tech-software-desk.webp",
+    imageAlt: "Clean modern laptop desk building fast responsive business websites",
   },
   {
     title: "Mobile App Development",
@@ -30,6 +32,8 @@ export const homeServices = [
     href: "/services/mobile-app-development",
     cta: "Explore app solutions",
     icon: "app",
+    image: "/images/mobile-workspace.webp",
+    imageAlt: "Smartphone mobile application screen next to modern laptop workspace",
   },
   {
     title: "SEO & Organic Growth",
@@ -47,6 +51,8 @@ export const homeServices = [
     href: "/services/search-engine-optimization",
     cta: "Grow your online visibility",
     icon: "search",
+    image: "/images/tech-analytics-dashboard.webp",
+    imageAlt: "Laptop showing steady search traffic growth and visitor charts",
   },
   {
     title: "Digital Marketing",
@@ -64,6 +70,8 @@ export const homeServices = [
     href: "/services/digital-marketing",
     cta: "Explore marketing solutions",
     icon: "growth",
+    image: "/images/dm-team-analytics.webp",
+    imageAlt: "Marketing specialists reviewing monthly digital campaign growth on tablet",
   },
   {
     title: "Branding & Graphic Design",
@@ -81,6 +89,8 @@ export const homeServices = [
     href: "/services/branding-design",
     cta: "Create your brand",
     icon: "brand",
+    image: "/images/brand-studio.webp",
+    imageAlt: "Brand design desk with colour swatches, stylus tablet, and studio palette",
   },
   {
     title: "UI/UX Design",
@@ -97,6 +107,8 @@ export const homeServices = [
     href: "/services/ui-ux-design",
     cta: "Explore design services",
     icon: "design",
+    image: "/images/tech-uiux-tablet.webp",
+    imageAlt: "Designer creating clean user-friendly layouts on a digital pen tablet",
   },
   {
     title: "E-Commerce Solutions",
@@ -114,6 +126,8 @@ export const homeServices = [
     href: "/services/ecommerce-development",
     cta: "Start selling online",
     icon: "shop",
+    image: "/images/tech-ecommerce-desk.webp",
+    imageAlt: "Online store owner scanning packaged orders beside phone and laptop",
   },
   {
     title: "AI & Business Automation",
@@ -131,6 +145,8 @@ export const homeServices = [
     href: "/services/ai-solutions",
     cta: "Discover AI solutions",
     icon: "ai",
+    image: "/images/tech-ai-workstation.webp",
+    imageAlt: "Modern multi-screen workstation running smart business automation tools",
   },
   {
     title: "Custom Software & Business Solutions",
@@ -148,6 +164,8 @@ export const homeServices = [
     href: "/services/software-development",
     cta: "Explore business solutions",
     icon: "software",
+    image: "/images/tech-startup-workstations.webp",
+    imageAlt: "Business product team collaborating across modern office workstations",
   },
   {
     title: "Social Media Management",
@@ -165,6 +183,8 @@ export const homeServices = [
     href: "/services/social-media-marketing",
     cta: "Grow your social presence",
     icon: "social",
+    image: "/images/tech-mobile-app-hand.webp",
+    imageAlt: "Creator managing social posts and audience updates from a smartphone",
   },
   {
     title: "Content Creation & Creative Media",
@@ -182,6 +202,8 @@ export const homeServices = [
     href: "/services/content-marketing",
     cta: "Bring your story to life",
     icon: "content",
+    image: "/images/marketing-strategy.webp",
+    imageAlt: "Creative team planning campaign messaging, stories, and visual media",
   },
   {
     title: "Event Management Solutions",
@@ -199,6 +221,8 @@ export const homeServices = [
     href: "/contact?service=Event+Management+Solutions",
     cta: "Explore event solutions",
     icon: "event",
+    image: "/images/event-conference.webp",
+    imageAlt: "Conference stage and engaged audience at an organized live event",
   },
   {
     title: "Education & Institutional Solutions",
@@ -216,6 +240,8 @@ export const homeServices = [
     href: "/industries/educational-institutions",
     cta: "Discover education solutions",
     icon: "education",
+    image: "/images/education-campus.webp",
+    imageAlt: "Students and educators collaborating around laptops on campus",
   },
   {
     title: "Website Care & Support",
@@ -232,6 +258,8 @@ export const homeServices = [
     href: "/services/website-maintenance",
     cta: "Explore support services",
     icon: "care",
+    image: "/images/dm-data-presentation.webp",
+    imageAlt: "Regular website health check, content updates, and speed review on laptop",
   },
   {
     title: "Digital Consulting & Strategy",
@@ -248,6 +276,8 @@ export const homeServices = [
     href: "/our-approach",
     cta: "Discuss your goals",
     icon: "strategy",
+    image: "/images/team-consulting.webp",
+    imageAlt: "Digital consultants planning business strategy and growth steps together",
   },
 ] as const;
 

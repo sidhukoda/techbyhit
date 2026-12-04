@@ -17,7 +17,7 @@ const SERVICE_MENU_GROUPS: readonly ServiceMenuGroup[] = [
     heading: "Web, Apps & Software",
     items: [
       { label: "Website Development", href: "/services/website-development" },
-      { label: "Next.js & React Development", href: "/services/nextjs-development" },
+      { label: "Custom Web Applications", href: "/services/nextjs-development" },
       { label: "Mobile App Development", href: "/services/mobile-app-development" },
       { label: "E-Commerce Development", href: "/services/ecommerce-development" },
       { label: "Custom Software & SaaS", href: "/services/software-development" },
@@ -49,9 +49,9 @@ const SERVICE_MENU_GROUPS: readonly ServiceMenuGroup[] = [
       { label: "Practical AI Solutions", href: "/services/ai-solutions" },
       { label: "Business Workflow Automation", href: "/services/business-automation" },
       { label: "Email & WhatsApp Automation", href: "/services/email-whatsapp-marketing" },
-      { label: "GA4 Analytics & Tracking", href: "/services/analytics-tracking" },
+      { label: "Business Analytics & Tracking", href: "/services/analytics-tracking" },
       { label: "Monitoring & Intelligence", href: "/services/monitoring-intelligence" },
-      { label: "Cloud Hosting & DevOps", href: "/services/cloud-devops" },
+      { label: "Fast Cloud Hosting", href: "/services/cloud-devops" },
       { label: "Website Security & Hardening", href: "/services/website-security" },
       { label: "Event Management Solutions", href: "/contact?service=Event+Management+Solutions" },
       { label: "Educational Institutions", href: "/industries/educational-institutions" },
@@ -158,9 +158,10 @@ export function Header() {
           <Image
             src="/brand/logo.png"
             alt=""
-            width={34}
-            height={34}
-            className="h-8 w-8 object-contain"
+            width={40}
+            height={40}
+            unoptimized
+            className="h-9 w-9 object-contain"
             priority
           />
           <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
@@ -335,9 +336,10 @@ export function Header() {
               <Image
                 src="/brand/logo.png"
                 alt=""
-                width={32}
-                height={32}
-                className="h-8 w-8 object-contain"
+                width={38}
+                height={38}
+                unoptimized
+                className="h-9 w-9 object-contain"
               />
               <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
                 <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">

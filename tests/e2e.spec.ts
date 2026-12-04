@@ -271,4 +271,98 @@ test.describe("TechbyHIT Creative Platform Verification", () => {
     await expect(page.getByRole("status")).toBeVisible();
     await expect(page.getByRole("status")).toContainText(/Thank you/i);
   });
+
+  test("serves agent-ready discovery endpoints, canonical tags, rich schema, markdown negotiation, and WebMCP hooks", async ({
+    page,
+    request,
+  }) => {
+    // 1 & 9. Homepage allows AI User-Agents & advertises RFC 8288 Link header
+    const botRes = await request.get("/", {
+      headers: { "User-Agent": "GPTBot/1.0 (+https://openai.com/gptbot)" },
+    });
+    expect(botRes.status()).toBe(200);
+    const linkHeader = botRes.headers()["link"] ?? "";
+    expect(linkHeader).toContain("/llms.txt");
+    expect(linkHeader).toContain("/.well-known/mcp/server-card.json");
+
+    // 2. robots.txt includes Content-Signal
+    const robotsRes = await request.get("/robots.txt");
+    expect(robotsRes.status()).toBe(200);
+    const robotsText = await robotsRes.text();
+    expect(robotsText).toContain("Content-Signal:");
+
+    // 3. sitemap.xml carries <lastmod>
+    const sitemapRes = await request.get("/sitemap.xml");
+    expect(sitemapRes.status()).toBe(200);
+    const sitemapXml = await sitemapRes.text();
+    expect(sitemapXml).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}/);
+
+    // 7. llms.txt & 11. MCP Server Card + MCP RPC endpoint
+    const llmsRes = await request.get("/llms.txt");
+    expect(llmsRes.status()).toBe(200);
+    expect(await llmsRes.text()).toContain("TechbyHIT");
+
+    const cardRes = await request.get("/.well-known/mcp/server-card.json");
+    expect(cardRes.status()).toBe(200);
+    const card = await cardRes.json();
+    expect(card.name).toBe("techbyhit-mcp");
+    expect(card.endpoint).toBe("https://techbyhit.com/api/mcp");
+
+    const mcpRpc = await request.post("/api/mcp", {
+      data: { jsonrpc: "2.0", id: 1, method: "initialize" },
+    });
+    expect(mcpRpc.status()).toBe(200);
+
+    // 8. Accept: text/markdown negotiation on homepage
+    const mdRes = await request.get("/", {
+      headers: { Accept: "text/markdown, text/html;q=0.8" },
+    });
+    expect(mdRes.status()).toBe(200);
+    expect(mdRes.headers()["content-type"]).toContain("text/markdown");
+    expect(await mdRes.text()).toContain("# Everything Digital. One Powerful Partner.");
+
+    // 4, 5, 6 & 10. Canonical link, rich schemas, WebMCP navigator.modelContext + form annotations
+    await page.addInitScript(() => {
+      (window as unknown as { __registeredMcpTools?: string[] }).__registeredMcpTools = [];
+      Object.defineProperty(navigator, "modelContext", {
+        configurable: true,
+        value: {
+          registerTool(tool: { name: string }) {
+            (window as unknown as { __registeredMcpTools?: string[] }).__registeredMcpTools?.push(
+              tool.name
+            );
+          },
+        },
+      });
+    });
+
+    await page.goto("/");
+    const headState = await page.evaluate(() => {
+      const canonical = document.querySelector('link[rel="canonical"]')?.getAttribute("href");
+      const schemas = Array.from(
+        document.querySelectorAll('script[type="application/ld+json"]')
+      ).map((s) => JSON.parse(s.textContent || "{}")["@type"]);
+      const tools =
+        (window as unknown as { __registeredMcpTools?: string[] }).__registeredMcpTools ?? [];
+      const formTool = document.querySelector("form[toolname]")?.getAttribute("toolname");
+      return { canonical, schemas, tools, formTool };
+    });
+
+    expect(headState.canonical).toMatch(/^https:\/\/techbyhit\.com\/?$/);
+    expect(headState.schemas).toEqual(
+      expect.arrayContaining([
+        "Organization",
+        "WebSite",
+        "ProfessionalService",
+        "WebPage",
+        "ItemList",
+        "FAQPage",
+        "BreadcrumbList",
+      ])
+    );
+    expect(headState.tools).toEqual(
+      expect.arrayContaining(["list_techbyhit_services", "get_techbyhit_contact_info"])
+    );
+    expect(headState.formTool).toBe("submit_project_enquiry");
+  });
 });

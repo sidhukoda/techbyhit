@@ -22,6 +22,12 @@ const nextConfig = {
   async headers() {
     return [
       {
+        source: "/",
+        headers: [
+          { key: "Vary", value: "Accept" },
+        ],
+      },
+      {
         source: "/(.*)",
         headers: [
           { key: "Content-Security-Policy", value: cspHeader },

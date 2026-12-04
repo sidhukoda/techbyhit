@@ -20,7 +20,7 @@ export function buildMetadata({
   modifiedTime,
   noIndex = false,
 }: BuildMetadataInput): Metadata {
-  const normalizedPath = path === "/" ? "" : path;
+  const normalizedPath = path === "/" ? "/" : path;
   const canonicalUrl = `${siteConfig.url}${normalizedPath}`;
 
   return {

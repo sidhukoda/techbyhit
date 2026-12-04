@@ -15,10 +15,11 @@ export function Footer() {
               <Image
                 src="/brand/logo.png"
                 alt="TechbyHIT logo"
-                width={34}
-                height={34}
+                width={40}
+                height={40}
+                unoptimized
                 loading="eager"
-                className="h-8 w-8 object-contain"
+                className="h-9 w-9 object-contain"
               />
               <span className="font-[var(--font-heading)] text-xl font-extrabold tracking-tight">
                 <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
