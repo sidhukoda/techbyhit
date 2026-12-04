@@ -84,34 +84,34 @@ export default function ServicesPage() {
               {sec.items.map((service, itemIdx) => (
                 <div
                   key={service.slug}
-                  className={`group grid grid-cols-1 gap-5 rounded-[20px] border p-6 shadow-[0_8px_24px_rgba(42,36,72,0.04)] transition-all hover:border-[#cbc4ee] hover:shadow-[0_14px_32px_rgba(42,36,72,0.07)] lg:grid-cols-12 lg:items-center ${
+                  className={`group grid grid-cols-1 gap-5 rounded-[22px] border p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition-all hover:border-[#7dd3fc] hover:shadow-[0_14px_32px_rgba(0,112,243,0.08)] lg:grid-cols-12 lg:items-center ${
                     itemIdx % 2 === 0
-                      ? "border-[#f2e4df] bg-gradient-to-r from-[#fffdfb] to-[#fff8f5]"
-                      : "border-[#eae7f4] bg-gradient-to-r from-[#fcfbff] to-[#f7f5fe]"
+                      ? "border-[#d5e6f8] bg-gradient-to-r from-[#ffffff] to-[#f1f7fe]"
+                      : "border-[#dce5f0] bg-gradient-to-r from-[#ffffff] to-[#f3f6fb]"
                   }`}
                 >
                   <div className="lg:col-span-4">
-                    <h3 className="text-xl md:text-2xl text-[#201e2b]">
+                    <h3 className="text-xl md:text-2xl text-[#0f172a]">
                       <Link
                         href={`/services/${service.slug}`}
-                        className="transition-colors hover:text-[#6255d8]"
+                        className="transition-colors hover:text-[#0070f3]"
                       >
                         {service.title}
                       </Link>
                     </h3>
                   </div>
                   <div className="lg:col-span-5">
-                    <p className="text-sm leading-relaxed text-[#5a576c]">
+                    <p className="text-sm leading-relaxed text-[#475569]">
                       {service.summary}
                     </p>
                   </div>
                   <div className="lg:col-span-3 lg:flex lg:justify-end">
                     <Link
                       href={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-2.5 text-sm font-semibold text-[#201e2b] transition-colors hover:text-[#6255d8]"
+                      className="inline-flex items-center gap-2.5 text-sm font-semibold text-[#0f172a] transition-colors hover:text-[#0070f3]"
                     >
                       <span>Explore {service.shortTitle}</span>
-                      <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#e5e1f4] bg-[#f4f2fc] text-[#201e2b] transition-colors group-hover:border-[#201e2b] group-hover:bg-[#201e2b] group-hover:text-white">
+                      <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#d5e6f8] bg-[#eff6ff] text-[#0f172a] transition-colors group-hover:border-[#0070f3] group-hover:bg-[#0070f3] group-hover:text-white">
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                       </span>
                     </Link>

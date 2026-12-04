@@ -61,15 +61,15 @@ export default function AboutPage() {
               </p>
             </div>
             <div className="lg:col-span-4">
-              <div className="rounded-[20px] border border-[#eae7f4] bg-white/95 p-6 shadow-[0_10px_28px_rgba(42,36,72,0.04)]">
-                <p className="inline-flex rounded-full bg-[#efedff] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#6255d8]">
+              <div className="rounded-[22px] border border-[#dce6f2] bg-white/95 p-6 shadow-[0_10px_28px_rgba(15,23,42,0.045)]">
+                <p className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#0070f3]">
                   Leadership
                 </p>
-                <h2 className="mt-3 text-2xl text-[#201e2b]">{siteConfig.founder.name}</h2>
-                <p className="mt-1 text-sm text-[#5a576c]">
+                <h2 className="mt-3 text-2xl text-[#0f172a]">{siteConfig.founder.name}</h2>
+                <p className="mt-1 text-sm text-[#475569]">
                   {siteConfig.founder.role}
                 </p>
-                <p className="mt-4 text-sm leading-relaxed text-[#5a576c]">
+                <p className="mt-4 text-sm leading-relaxed text-[#475569]">
                   Leads technical architecture, search strategy, and client delivery
                   across web development and organic growth engagements.
                 </p>
@@ -77,7 +77,7 @@ export default function AboutPage() {
                   href={siteConfig.founder.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[#6255d8] hover:underline"
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[#0070f3] hover:underline"
                 >
                   <span>LinkedIn Profile</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -88,7 +88,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-pad border-b border-[var(--color-border)] bg-[#f7f5fc]/75">
+      <section className="section-pad border-b border-[var(--color-border)] bg-[#eff5fc]/75">
         <div className="container-site">
           <div className="mb-12 max-w-2xl">
             <h2>How we think about building for the web</h2>
@@ -101,23 +101,23 @@ export default function AboutPage() {
             {principles.map((item, idx) => (
               <div
                 key={item.title}
-                className={`rounded-[20px] border p-7 shadow-[0_10px_28px_rgba(42,36,72,0.04)] ${
+                className={`rounded-[22px] border p-7 shadow-[0_10px_28px_rgba(15,23,42,0.045)] ${
                   idx % 2 === 0
-                    ? "border-[#f2e4df] bg-gradient-to-b from-[#fffdfb] to-[#fff7f4]"
-                    : "border-[#eae7f4] bg-gradient-to-b from-[#fcfbff] to-[#f6f4fe]"
+                    ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
+                    : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f3f6fb]"
                 }`}
               >
                 <span
                   className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ${
                     idx % 2 === 0
-                      ? "bg-[#fdece7] text-[#ea6c4c]"
-                      : "bg-[#efedff] text-[#6255d8]"
+                      ? "bg-[#e0f2fe] text-[#0070f3]"
+                      : "bg-[#e6edf7] text-[#0f172a]"
                   }`}
                 >
                   0{idx + 1}
                 </span>
-                <h3 className="mt-4 text-xl text-[#201e2b]">{item.title}</h3>
-                <p className="mt-3 text-base leading-relaxed text-[#5a576c]">
+                <h3 className="mt-4 text-xl text-[#0f172a]">{item.title}</h3>
+                <p className="mt-3 text-base leading-relaxed text-[#475569]">
                   {item.body}
                 </p>
               </div>

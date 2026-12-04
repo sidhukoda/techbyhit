@@ -22,15 +22,15 @@ export function GoalSelectorList() {
               type="button"
               onClick={() => setSelectedTitle(goal.title)}
               aria-pressed={active}
-              className="flex w-full items-baseline justify-between gap-4 py-4 text-left transition-colors hover:text-[#6255d8]"
+              className="flex w-full items-baseline justify-between gap-4 py-4 text-left transition-colors hover:text-[#0070f3]"
             >
               <span className="flex items-baseline gap-4">
-                <span className="font-[var(--font-heading)] text-xs font-bold text-[#6e7179]">
+                <span className="font-[var(--font-heading)] text-xs font-bold text-[#64748b]">
                   0{idx + 1}
                 </span>
                 <span
                   className={`font-[var(--font-heading)] text-lg md:text-xl ${
-                    active ? "font-bold text-[#6255d8]" : "font-medium text-[#222329]"
+                    active ? "font-bold text-[#0070f3]" : "font-medium text-[#0f172a]"
                   }`}
                 >
                   {goal.title}
@@ -38,7 +38,7 @@ export function GoalSelectorList() {
               </span>
               <span
                 className={`hidden text-xs font-medium sm:inline ${
-                  active ? "text-[#6255d8]" : "text-[#6e7179]"
+                  active ? "text-[#0070f3]" : "text-[#64748b]"
                 }`}
               >
                 {active ? "Selected" : "Inspect"}
@@ -51,20 +51,20 @@ export function GoalSelectorList() {
       {/* Right Focused Recommended Solution Readout */}
       <div className="lg:sticky lg:top-[116px] lg:col-span-5">
         <div className="liquid-glass-panel p-7 md:p-8">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#6255d8]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#0070f3]">
             Recommended Pathway
           </p>
-          <h3 className="mt-3 font-[var(--font-heading)] text-2xl font-bold text-[#222329]">
+          <h3 className="mt-3 font-[var(--font-heading)] text-2xl font-bold text-[#0f172a]">
             {current.title}
           </h3>
-          <p className="mt-3 text-base leading-relaxed text-[#5c6068]">
+          <p className="mt-3 text-base leading-relaxed text-[#475569]">
             {current.description}
           </p>
-          <div className="mt-5 border-t border-[#dcdde1] pt-4">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#5c6068]">
+          <div className="mt-5 border-t border-[#dce6f2] pt-4">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#475569]">
               What You Get
             </p>
-            <p className="mt-1.5 text-sm leading-relaxed text-[#222329]">
+            <p className="mt-1.5 text-sm leading-relaxed text-[#0f172a]">
               {current.outcome}
             </p>
           </div>

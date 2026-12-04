@@ -288,7 +288,7 @@ export default async function ServiceDetailPage({
             <h2>See how this looks in real client work</h2>
             <Link
               href="/work"
-              className="text-sm font-medium text-[#695ce6] hover:underline"
+              className="text-sm font-medium text-[#0070f3] hover:underline"
             >
               View all work
             </Link>
@@ -300,16 +300,16 @@ export default async function ServiceDetailPage({
               </Link>
             </div>
             <div className="space-y-4 lg:col-span-5">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#695ce6]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#0070f3]">
                 {featuredProject.label} · {featuredProject.category}
               </p>
-              <h3 className="text-2xl text-[#222329]">{featuredProject.title}</h3>
+              <h3 className="text-2xl text-[#0f172a]">{featuredProject.title}</h3>
               <p className="text-sm leading-relaxed text-[var(--color-muted)]">
                 {featuredProject.summary}
               </p>
               <Link
                 href={`/case-studies/${featuredProject.slug}`}
-                className="inline-block border-b border-[#222329] pb-0.5 text-sm font-semibold text-[#222329] hover:border-[#695ce6] hover:text-[#695ce6]"
+                className="inline-block border-b border-[#0f172a] pb-0.5 text-sm font-semibold text-[#0f172a] hover:border-[#0070f3] hover:text-[#0070f3]"
               >
                 Explore Project Visuals
               </Link>

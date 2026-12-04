@@ -337,10 +337,10 @@ function ProjectDetailInteractive({ project }: { project: ProjectItem }) {
                 </div>
               </div>
               <div className="space-y-4 md:col-span-7">
-                <p className="text-xs font-bold uppercase tracking-widest text-[#695ce6]">
+                <p className="text-xs font-bold uppercase tracking-widest text-[#0070f3]">
                   Responsive Mobile Layout
                 </p>
-                <h3 className="text-2xl text-[#222329]">
+                <h3 className="text-2xl text-[#0f172a]">
                   Readable navigation and touch-friendly service discovery on 320px–430px screens.
                 </h3>
                 <p className="text-sm leading-relaxed text-[#526075]">

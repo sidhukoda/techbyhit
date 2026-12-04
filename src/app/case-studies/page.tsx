@@ -27,7 +27,7 @@ export default function CaseStudiesPage() {
       <section className="border-b border-[var(--color-border)] py-16 md:py-24">
         <div className="container-site">
           <Breadcrumbs items={[{ label: "Case Studies" }]} />
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#695ce6]">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0070f3]">
             Case Studies &amp; Concept Showcases
           </p>
           <h1 className="mt-3 max-w-4xl">
@@ -50,21 +50,21 @@ export default function CaseStudiesPage() {
                 </Link>
 
                 <div className="mt-5 flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-wider">
-                  <span className="text-[#695ce6]">{project.category}</span>
-                  <span className="text-[#9b9da2]">/</span>
-                  <span className="text-[#5c6068]">{project.label}</span>
+                  <span className="text-[#0070f3]">{project.category}</span>
+                  <span className="text-slate-300">/</span>
+                  <span className="text-[#475569]">{project.label}</span>
                 </div>
 
-                <h2 className="mt-2 text-2xl text-[#222329]">
+                <h2 className="mt-2 text-2xl text-[#0f172a]">
                   <Link
                     href={`/case-studies/${project.slug}`}
-                    className="transition-colors hover:text-[#695ce6]"
+                    className="transition-colors hover:text-[#0070f3]"
                   >
                     {project.title}
                   </Link>
                 </h2>
 
-                <p className="mt-2.5 text-sm leading-relaxed text-[#5c6068]">
+                <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
                   {project.summary}
                 </p>
               </div>
@@ -72,7 +72,7 @@ export default function CaseStudiesPage() {
               <div className="mt-5 border-t border-[var(--color-border)] pt-4">
                 <Link
                   href={`/case-studies/${project.slug}`}
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#222329] hover:text-[#695ce6]"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0f172a] hover:text-[#0070f3]"
                 >
                   <span>View Project</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

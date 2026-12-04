@@ -42,18 +42,18 @@
   z-index: 25;
 }
 
-/* Central TechbyHIT Pearl Planet matching reference satin spherical finish */
+/* Central TechbyHIT Pearl-Azure Planet framing the hexagonal TH emblem */
 .centralPlanet {
   position: absolute;
   left: 50%;
   top: 50%;
   z-index: 20;
   border-radius: 50%;
-  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #f5f2fe 66%, #ebe4fd 100%);
-  border: 1px solid #e7e1fb;
+  background: radial-gradient(circle at 34% 28%, #ffffff 0%, #eff7ff 66%, #d8ecfe 100%);
+  border: 1px solid #cde2f8;
   box-shadow:
-    0 22px 46px rgba(98, 85, 216, 0.14),
-    inset 0 -8px 16px rgba(154, 141, 244, 0.15);
+    0 22px 46px rgba(0, 112, 243, 0.14),
+    inset 0 -8px 16px rgba(148, 163, 184, 0.18);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -64,7 +64,7 @@
   position: absolute;
   inset: 7px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.8);
   pointer-events: none;
 }
 
@@ -74,7 +74,7 @@
   top: 50%;
   width: 7px;
   height: 1.5px;
-  background: #bab1fa;
+  background: #7dd3fc;
   pointer-events: none;
 }
 
@@ -91,11 +91,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  /* Counter transparent left/top whitespace inside /brand/logo.png & keep crisp clearance above front ring pass */
-  transform: translate(-8%, -9%);
+  transform: translateY(-1%);
 }
 
-/* Orbiting service nodes with soft curved borders & visible side labels */
+/* Orbiting service nodes with soft silver/azure borders & visible side labels */
 .orbitNode {
   position: absolute;
   left: 50%;
@@ -105,24 +104,24 @@
   justify-content: center;
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.96);
-  border: 1px solid #e7e2f8;
-  box-shadow: 0 10px 26px rgba(42, 36, 72, 0.08);
+  border: 1px solid #d5e4f7;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
   transition:
     border-color 0.2s ease,
     background-color 0.2s ease,
     box-shadow 0.2s ease;
   will-change: transform, opacity;
   text-decoration: none;
-  color: #222329;
+  color: #0f172a;
   outline-offset: 3px;
 }
 
 .orbitNodeCoral {
-  border-color: #f6cfc4;
+  border-color: #cbd5e1;
 }
 
 .orbitNodePurple {
-  border-color: #e4def9;
+  border-color: #bae6fd;
 }
 
 .orbitNode::after {
@@ -133,34 +132,34 @@
 }
 
 .orbitNodeSelected {
-  border-color: #6255d8;
+  border-color: #0070f3;
   box-shadow:
-    0 0 0 3px #efedff,
-    0 12px 28px rgba(98, 85, 216, 0.14);
+    0 0 0 3px #e0f2fe,
+    0 12px 28px rgba(0, 112, 243, 0.14);
 }
 
 .orbitNodeSelectedCoral {
-  border-color: #f16f4f;
+  border-color: #0284c7;
   box-shadow:
-    0 0 0 3px #fdece7,
-    0 12px 28px rgba(241, 111, 79, 0.14);
+    0 0 0 3px #ecf6fe,
+    0 12px 28px rgba(2, 132, 199, 0.14);
 }
 
 .orbitNode:hover,
 .orbitNode:focus-visible,
 .orbitNodeActive {
-  border-color: #6255d8;
+  border-color: #0070f3;
   background: #ffffff;
   box-shadow:
-    0 0 0 4px #efedff,
-    0 14px 30px rgba(42, 36, 72, 0.14);
+    0 0 0 4px #e0f2fe,
+    0 14px 30px rgba(15, 23, 42, 0.14);
 }
 
 .orbitNodeActiveCoral {
-  border-color: #f16f4f;
+  border-color: #0284c7;
   box-shadow:
-    0 0 0 4px #fdece7,
-    0 14px 30px rgba(42, 36, 72, 0.14);
+    0 0 0 4px #ecf6fe,
+    0 14px 30px rgba(15, 23, 42, 0.14);
 }
 
 .nodeInlineLabel {
@@ -174,9 +173,9 @@
   font-size: 11.5px;
   font-weight: 700;
   line-height: 1.15;
-  color: #222329;
+  color: #0f172a;
   pointer-events: none;
-  text-shadow: 0 1px 8px rgba(252, 251, 253, 0.96);
+  text-shadow: 0 1px 8px rgba(248, 251, 255, 0.96);
 }
 
 .orbitNode[data-label-side="left"] .nodeInlineLabel {
@@ -201,14 +200,14 @@
   transform: translateX(-50%);
   padding: 4px 10px;
   border-radius: 999px;
-  background: #222329;
+  background: #0b1324;
   color: #ffffff;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.01em;
   white-space: nowrap;
   pointer-events: none;
-  box-shadow: 0 6px 14px rgba(34, 35, 41, 0.16);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.16);
 }
 
 .orbitNode[data-pill-pos="below"] .nodeLabelPill {
@@ -254,29 +253,29 @@
 }
 
 .accentDotPurple {
-  background: #695ce6;
+  background: #0070f3;
 }
 
 .accentDotCoral {
-  background: #f16f4f;
+  background: #0284c7;
 }
 
 .accentDotCharcoal {
-  background: #222329;
+  background: #0f172a;
 }
 
 .spotlightTitle {
   font-family: var(--font-heading);
   font-size: 16px;
   font-weight: 700;
-  color: #222329;
+  color: #0f172a;
   line-height: 1.25;
   margin-top: 2px;
 }
 
 .spotlightDesc {
   font-size: 13px;
-  color: #5c6068;
+  color: #475569;
   line-height: 1.4;
   margin-top: 1px;
 }
@@ -294,7 +293,7 @@
   gap: 5px;
   padding: 8px 13px;
   border-radius: 999px;
-  background: #222329;
+  background: #0b1324;
   color: #ffffff !important;
   font-size: 12px;
   font-weight: 600;
@@ -305,7 +304,7 @@
 }
 
 .exploreBtn:hover {
-  background: #695ce6;
+  background: #0070f3;
   transform: translateY(-1px);
 }
 
@@ -313,9 +312,9 @@
   width: 34px;
   height: 34px;
   border-radius: 999px;
-  border: 1px solid #d4d6dc;
+  border: 1px solid #cbd5e1;
   background: #ffffff;
-  color: #222329;
+  color: #0f172a;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -327,8 +326,8 @@
 }
 
 .motionToggleBtn:hover {
-  border-color: #695ce6;
-  color: #695ce6;
+  border-color: #0070f3;
+  color: #0070f3;
 }
 
 @media (max-width: 1100px) {

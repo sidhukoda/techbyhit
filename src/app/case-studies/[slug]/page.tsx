@@ -96,10 +96,10 @@ export default async function CaseStudyDetailPage({
             ]}
           />
           <div className="flex flex-wrap items-center gap-3 text-xs font-bold uppercase tracking-wider">
-            <span className="border border-[var(--color-border-strong)] bg-[var(--color-surface)] px-2.5 py-1 text-[#222329]">
+            <span className="border border-[var(--color-border-strong)] bg-[var(--color-surface)] px-2.5 py-1 text-[#0f172a]">
               {project.label}
             </span>
-            <span className="text-[#695ce6]">{project.category}</span>
+            <span className="text-[#0070f3]">{project.category}</span>
             {project.deviceSummary && (
               <span className="text-[#5c6068]">{project.deviceSummary}</span>
             )}
@@ -129,7 +129,7 @@ export default async function CaseStudyDetailPage({
                   {project.clientRequirements.map((req) => (
                     <li key={req} className="flex items-start gap-2.5">
                       <Check
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#695ce6]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#0070f3]"
                         aria-hidden="true"
                       />
                       <span>{req}</span>
@@ -162,7 +162,7 @@ export default async function CaseStudyDetailPage({
                 {project.outcomes.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base">
                     <Check
-                      className="mt-1 h-4 w-4 shrink-0 text-[#695ce6]"
+                      className="mt-1 h-4 w-4 shrink-0 text-[#0070f3]"
                       aria-hidden="true"
                     />
                     <span>{item}</span>
@@ -171,12 +171,12 @@ export default async function CaseStudyDetailPage({
               </ul>
             </div>
             <div>
-              <h2 className="text-xl text-[#222329]">What Was Included</h2>
+              <h2 className="text-xl text-[#0f172a]">What Was Included</h2>
               <ul className="mt-4 space-y-3">
                 {project.deliverables.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-base">
                     <Check
-                      className="mt-1 h-4 w-4 shrink-0 text-[#f16f4f]"
+                      className="mt-1 h-4 w-4 shrink-0 text-[#0284c7]"
                       aria-hidden="true"
                     />
                     <span>{item}</span>
@@ -188,19 +188,19 @@ export default async function CaseStudyDetailPage({
 
           {/* Related Services */}
           <div className="border-t border-[var(--color-border-strong)] pt-10">
-            <h2 className="text-2xl text-[#222329]">Related Services Used Here</h2>
+            <h2 className="text-2xl text-[#0f172a]">Related Services Used Here</h2>
             <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
               {relatedServices.map((svc) => (
                 <Link
                   key={svc.slug}
                   href={`/services/${svc.slug}`}
-                  className="border border-[var(--color-border)] bg-white p-5 transition-colors hover:border-[#695ce6]"
+                  className="rounded-[18px] border border-[var(--color-border)] bg-white p-5 transition-colors hover:border-[#0070f3]"
                 >
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#695ce6]">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#0070f3]">
                     {svc.shortTitle}
                   </p>
-                  <h3 className="mt-2 text-lg text-[#222329]">{svc.title}</h3>
-                  <p className="mt-2 text-sm text-[#5c6068]">{svc.summary}</p>
+                  <h3 className="mt-2 text-lg text-[#0f172a]">{svc.title}</h3>
+                  <p className="mt-2 text-sm text-[#475569]">{svc.summary}</p>
                 </Link>
               ))}
             </div>
@@ -209,14 +209,14 @@ export default async function CaseStudyDetailPage({
           <div className="flex flex-wrap items-center gap-6 border-t border-[var(--color-border)] pt-8">
             <Link
               href={`/contact?service=${encodeURIComponent(project.category)}`}
-              className="inline-flex items-center gap-2 bg-[#222329] px-6 py-3.5 text-base font-medium text-white transition-colors hover:bg-[#695ce6]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0b1324] px-6 py-3.5 text-base font-medium text-white transition-colors hover:bg-[#0070f3]"
             >
               <span>Start a Similar Project</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
               href="/work"
-              className="border-b border-[#222329] pb-0.5 text-sm font-semibold text-[#222329] hover:border-[#695ce6] hover:text-[#695ce6]"
+              className="border-b border-[#0f172a] pb-0.5 text-sm font-semibold text-[#0f172a] hover:border-[#0070f3] hover:text-[#0070f3]"
             >
               Back to All Projects
             </Link>

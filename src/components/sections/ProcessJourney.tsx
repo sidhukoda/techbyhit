@@ -16,7 +16,7 @@ export function ProcessJourney() {
           aria-hidden="true"
         >
           <motion.div
-            className="h-full bg-[#6255d8]"
+            className="h-full bg-[#0070f3]"
             animate={{ width: `${((activeIndex + 1) / sixStageProcess.length) * 100}%` }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           />
@@ -38,11 +38,11 @@ export function ProcessJourney() {
                 onClick={() => setActiveIndex(idx)}
                 className={`border-b-2 pb-3 text-left transition-colors ${
                   active
-                    ? "border-[#6255d8] text-[#222329]"
-                    : "border-transparent text-[#5c6068] hover:text-[#222329]"
+                    ? "border-[#0070f3] text-[#0f172a]"
+                    : "border-transparent text-[#475569] hover:text-[#0f172a]"
                 }`}
               >
-                <span className="block text-xs text-[#5c6068]">{stage.step}</span>
+                <span className="block text-xs text-[#475569]">{stage.step}</span>
                 <span className="mt-1 block text-base font-medium">{stage.title}</span>
               </button>
             );
@@ -50,31 +50,31 @@ export function ProcessJourney() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 border-t border-[#dcdde1] pt-8 md:grid-cols-12">
+      <div className="grid grid-cols-1 gap-8 border-t border-[#dce6f2] pt-8 md:grid-cols-12">
         <div className="md:col-span-5">
-          <h3 className="text-2xl text-[#222329] md:text-3xl">{current.whatHappens}</h3>
-          <p className="mt-4 text-sm leading-relaxed text-[#5c6068]">
-            <strong className="font-semibold text-[#222329]">Why it matters:</strong>{" "}
+          <h3 className="text-2xl text-[#0f172a] md:text-3xl">{current.whatHappens}</h3>
+          <p className="mt-4 text-sm leading-relaxed text-[#475569]">
+            <strong className="font-semibold text-[#0f172a]">Why it matters:</strong>{" "}
             {current.whyItMatters}
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 md:col-span-7">
           <div>
-            <p className="text-xs font-semibold text-[#6255d8]">What you receive</p>
-            <p className="mt-2 text-sm leading-relaxed text-[#363940]">
+            <p className="text-xs font-semibold text-[#0070f3]">What you receive</p>
+            <p className="mt-2 text-sm leading-relaxed text-[#1e293b]">
               {current.customerReceives}
             </p>
           </div>
           <div>
-            <p className="text-xs font-semibold text-[#6255d8]">Decisions made</p>
-            <p className="mt-2 text-sm leading-relaxed text-[#363940]">
+            <p className="text-xs font-semibold text-[#0070f3]">Decisions made</p>
+            <p className="mt-2 text-sm leading-relaxed text-[#1e293b]">
               {current.decisionsMade}
             </p>
           </div>
           <div>
-            <p className="text-xs font-semibold text-[#6255d8]">What comes next</p>
-            <p className="mt-2 text-sm leading-relaxed text-[#363940]">
+            <p className="text-xs font-semibold text-[#0070f3]">What comes next</p>
+            <p className="mt-2 text-sm leading-relaxed text-[#1e293b]">
               {current.whatComesNext}
             </p>
           </div>

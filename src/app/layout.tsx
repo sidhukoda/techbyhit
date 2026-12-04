@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
-import { Fustat, Inter, Instrument_Serif } from "next/font/google";
+import { Plus_Jakarta_Sans, DM_Sans, Fraunces } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -9,24 +9,25 @@ import { organizationJsonLd, websiteJsonLd } from "@/lib/seo/jsonld";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
-const fustat = Fustat({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-fustat",
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-jakarta",
   display: "swap",
 });
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
+  variable: "--font-dm-sans",
   display: "swap",
 });
 
-const instrumentSerif = Instrument_Serif({
+const fraunces = Fraunces({
   subsets: ["latin"],
   weight: "400",
   style: ["normal", "italic"],
-  variable: "--font-instrument-serif",
+  variable: "--font-fraunces",
   display: "swap",
 });
 
@@ -44,6 +45,16 @@ export const metadata: Metadata = {
     icon: "/brand/logo.png",
     apple: "/brand/logo.png",
   },
+  openGraph: {
+    images: [
+      {
+        url: "/brand/logo-lockup-dark.png",
+        width: 810,
+        height: 232,
+        alt: "TechbyHIT — Websites, Software & Digital Growth Studio",
+      },
+    ],
+  },
   ...(gscVerification ? { verification: { google: gscVerification } } : {}),
 };
 
@@ -51,12 +62,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en-IN"
-      className={`${fustat.variable} ${inter.variable} ${instrumentSerif.variable}`}
+      className={`${plusJakarta.variable} ${dmSans.variable} ${fraunces.variable}`}
     >
-      <body className="relative flex min-h-screen flex-col bg-white text-[#222329] antialiased">
+      <body className="relative flex min-h-screen flex-col bg-[#f8fbff] text-[#0f172a] antialiased">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-[#222329] focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-[#0b1324] focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white"
         >
           Skip to main content
         </a>

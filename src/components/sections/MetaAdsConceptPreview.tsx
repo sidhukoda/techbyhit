@@ -70,8 +70,8 @@ export function MetaAdsConceptPreview() {
             <span className="text-[var(--color-muted)]">Illustrative Concept</span>
           </div>
 
-          <div className="my-4 flex aspect-[4/3] flex-col justify-between rounded-[6px] border border-[#dcdde1] bg-[#1c1d22] p-5 text-white">
-            <span className="text-xs font-semibold uppercase tracking-wider text-[#b8afff]">
+          <div className="my-4 flex aspect-[4/3] flex-col justify-between rounded-[12px] border border-[#dce6f2] bg-[#080f1e] p-5 text-white">
+            <span className="text-xs font-semibold uppercase tracking-wider text-[#38bdf8]">
               TechbyHIT India
             </span>
             <p className="text-xl font-medium leading-snug text-white">

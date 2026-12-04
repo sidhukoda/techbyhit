@@ -25,7 +25,7 @@ export default function WorkPage() {
       <section className="border-b border-[var(--color-border)] py-16 md:py-24">
         <div className="container-site">
           <Breadcrumbs items={[{ label: "Our Work" }]} />
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#695ce6]">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0070f3]">
             Our Portfolio &amp; Concept Showcases
           </p>
           <h1 className="mt-3 max-w-4xl">

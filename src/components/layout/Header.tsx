@@ -145,8 +145,8 @@ export function Header() {
         aria-hidden={mobileOpen || undefined}
         className={`liquid-glass-nav mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-2.5 backdrop-blur-2xl transition-all duration-300 sm:px-6 ${
           scrolled
-            ? "bg-white/95 shadow-[0_14px_38px_rgba(42,36,72,0.12)] border-[#dfd9f2]"
-            : "bg-white/90 shadow-[0_10px_28px_rgba(42,36,72,0.06)] border-[#eae7f4]"
+            ? "bg-white/95 shadow-[0_14px_38px_rgba(15,23,42,0.12)] border-[#c7d9ef]"
+            : "bg-white/90 shadow-[0_10px_28px_rgba(15,23,42,0.06)] border-[#dce6f2]"
         }`}
       >
         <Link
@@ -158,13 +158,16 @@ export function Header() {
           <Image
             src="/brand/logo.png"
             alt=""
-            width={28}
-            height={28}
-            className="h-7 w-7 object-contain"
+            width={34}
+            height={34}
+            className="h-8 w-8 object-contain"
             priority
           />
-          <span className="font-[var(--font-heading)] text-lg font-bold tracking-tight text-[#222329]">
-            TechbyHIT
+          <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
+            <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
+              Techby
+            </span>
+            <span className="text-[#475569]">HIT</span>
           </span>
         </Link>
 
@@ -214,11 +217,11 @@ export function Header() {
                   setPinnedServicesOpen(true);
                 }
               }}
-              className="grid h-7 w-7 place-items-center rounded-md text-[#5c6068] transition-colors hover:bg-[#efedff] hover:text-[#6255d8]"
+              className="grid h-7 w-7 place-items-center rounded-md text-[#475569] transition-colors hover:bg-[#e0f2fe] hover:text-[#0070f3]"
             >
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform duration-200 ${
-                  servicesMenuOpen ? "rotate-180 text-[#6255d8]" : ""
+                  servicesMenuOpen ? "rotate-180 text-[#0070f3]" : ""
                 }`}
                 aria-hidden="true"
               />
@@ -267,21 +270,21 @@ export function Header() {
           aria-label="All TechbyHIT Services"
           onMouseEnter={openServicesMenu}
           onMouseLeave={scheduleCloseServicesMenu}
-          className="mx-auto mt-2.5 hidden max-w-[1180px] rounded-[22px] border border-[#eae7f4] bg-white/98 p-7 shadow-[0_24px_48px_rgba(42,36,72,0.12)] lg:block"
+          className="mx-auto mt-2.5 hidden max-w-[1180px] rounded-[22px] border border-[#dce6f2] bg-white/98 p-7 shadow-[0_24px_48px_rgba(15,23,42,0.12)] lg:block"
         >
-          <div className="mb-4 flex items-center justify-between border-b border-[#ebebef] pb-4">
+          <div className="mb-4 flex items-center justify-between border-b border-[#e5edf7] pb-4">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#6255d8]">
+              <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0070f3]">
                 Complete Digital Solutions Directory
               </p>
-              <p className="text-xs text-[#62666e]">
+              <p className="text-xs text-[#475569]">
                 Explore every engineering, design, growth, and business automation capability.
               </p>
             </div>
             <Link
               href="/services"
               onClick={closeAllMenus}
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#222329] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#6255d8]"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#0b1324] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#0070f3]"
             >
               <span>View All Services Overview</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -291,7 +294,7 @@ export function Header() {
           <div className="grid grid-cols-3 gap-8">
             {SERVICE_MENU_GROUPS.map((group) => (
               <div key={group.heading}>
-                <p className="border-b border-[#e5e6ea] pb-2 text-xs font-bold uppercase tracking-wider text-[#222329]">
+                <p className="border-b border-[#e2e8f0] pb-2 text-xs font-bold uppercase tracking-wider text-[#0f172a]">
                   {group.heading}
                 </p>
                 <ul className="mt-2.5 grid grid-cols-1 gap-1.5">
@@ -300,7 +303,7 @@ export function Header() {
                       <Link
                         href={svc.href}
                         onClick={closeAllMenus}
-                        className="block py-1 text-[13px] font-medium text-[#444850] transition-colors hover:text-[#6255d8]"
+                        className="block py-1 text-[13px] font-medium text-[#334155] transition-colors hover:text-[#0070f3]"
                       >
                         {svc.label}
                       </Link>
@@ -319,10 +322,10 @@ export function Header() {
           role="dialog"
           aria-modal="true"
           aria-label="Mobile navigation drawer"
-          className="fixed inset-0 z-[100] flex flex-col bg-white overscroll-contain lg:hidden"
+          className="fixed inset-0 z-[100] flex flex-col bg-[#f8fbff] overscroll-contain lg:hidden"
         >
           {/* Pinned Drawer Top Brand + Close Header */}
-          <div className="flex shrink-0 items-center justify-between border-b border-[#ececef] px-5 py-4">
+          <div className="flex shrink-0 items-center justify-between border-b border-[#dce6f2] bg-white px-5 py-4">
             <Link
               href="/"
               aria-label="TechbyHIT Home"
@@ -332,12 +335,15 @@ export function Header() {
               <Image
                 src="/brand/logo.png"
                 alt=""
-                width={28}
-                height={28}
-                className="h-7 w-7 object-contain"
+                width={32}
+                height={32}
+                className="h-8 w-8 object-contain"
               />
-              <span className="font-[var(--font-heading)] text-lg font-bold tracking-tight text-[#222329]">
-                TechbyHIT
+              <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
+                <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
+                  Techby
+                </span>
+                <span className="text-[#475569]">HIT</span>
               </span>
             </Link>
 
@@ -345,7 +351,7 @@ export function Header() {
               type="button"
               onClick={() => setMobileOpen(false)}
               aria-label="Close menu"
-              className="grid h-10 w-10 place-items-center rounded-full border border-[#dcdde1] bg-[#f7f7f6] text-[#222329] transition-colors hover:border-[#222329]"
+              className="grid h-10 w-10 place-items-center rounded-full border border-[#cbd5e1] bg-[#eff5fc] text-[#0f172a] transition-colors hover:border-[#0070f3]"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -357,13 +363,13 @@ export function Header() {
             aria-label="Mobile navigation"
             className="flex-1 overflow-y-auto px-5 py-3"
           >
-            <div className="flex flex-col divide-y divide-[#ececef]">
+            <div className="flex flex-col divide-y divide-[#dce6f2]">
               <Link
                 href="/"
                 aria-current={active("/") ? "page" : undefined}
                 onClick={closeAllMenus}
                 className={`py-4 text-[19px] font-semibold transition-colors ${
-                  active("/") ? "text-[#6255d8]" : "text-[#222329]"
+                  active("/") ? "text-[#0070f3]" : "text-[#0f172a]"
                 }`}
               >
                 Home
@@ -376,7 +382,7 @@ export function Header() {
                     aria-current={active("/services") ? "page" : undefined}
                     onClick={closeAllMenus}
                     className={`py-1 text-[19px] font-semibold transition-colors ${
-                      active("/services") ? "text-[#6255d8]" : "text-[#222329]"
+                      active("/services") ? "text-[#0070f3]" : "text-[#0f172a]"
                     }`}
                   >
                     Services
@@ -386,7 +392,7 @@ export function Header() {
                     aria-expanded={mobileServicesOpen}
                     aria-label="Expand all services list"
                     onClick={() => setMobileServicesOpen((s) => !s)}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#dcdde1] bg-[#f7f7f6] px-3.5 py-1.5 text-xs font-semibold text-[#222329] transition-colors hover:border-[#6255d8] hover:text-[#6255d8]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#cbd5e1] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0f172a] transition-colors hover:border-[#0070f3] hover:text-[#0070f3]"
                   >
                     <span>{mobileServicesOpen ? "Hide services" : "All 27+ services"}</span>
                     <ChevronDown
@@ -399,19 +405,19 @@ export function Header() {
                 </div>
 
                 {mobileServicesOpen && (
-                  <div className="mt-3.5 space-y-4 rounded-2xl bg-[#f7f7f6] p-4">
+                  <div className="mt-3.5 space-y-4 rounded-2xl border border-[#dce6f2] bg-white p-4">
                     {SERVICE_MENU_GROUPS.map((group) => (
                       <div key={group.heading}>
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
                           {group.heading}
                         </p>
-                        <ul className="mt-2 space-y-1.5 border-l-2 border-[#dcdde1] pl-3">
+                        <ul className="mt-2 space-y-1.5 border-l-2 border-[#cbd5e1] pl-3">
                           {group.items.map((svc) => (
                             <li key={svc.href + svc.label}>
                               <Link
                                 href={svc.href}
                                 onClick={closeAllMenus}
-                                className="block py-0.5 text-sm font-medium text-[#444850] hover:text-[#6255d8]"
+                                className="block py-0.5 text-sm font-medium text-[#334155] hover:text-[#0070f3]"
                               >
                                 {svc.label}
                               </Link>
@@ -431,7 +437,7 @@ export function Header() {
                   aria-current={active(item.href) ? "page" : undefined}
                   onClick={closeAllMenus}
                   className={`py-4 text-[19px] font-semibold transition-colors ${
-                    active(item.href) ? "text-[#6255d8]" : "text-[#222329]"
+                    active(item.href) ? "text-[#0070f3]" : "text-[#0f172a]"
                   }`}
                 >
                   {item.label}
@@ -441,7 +447,7 @@ export function Header() {
           </nav>
 
           {/* Official Docked Footer with Primary CTA & Direct Contact */}
-          <div className="shrink-0 border-t border-[#e5e5ea] bg-[#f7f7f6] px-5 py-5">
+          <div className="shrink-0 border-t border-[#dce6f2] bg-white px-5 py-5">
             <Link
               href="/contact"
               onClick={closeAllMenus}
@@ -449,11 +455,11 @@ export function Header() {
             >
               Start a Project
             </Link>
-            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 text-xs text-[#5c6068]">
-              <a href={siteConfig.contact.emailHref} className="hover:text-[#6255d8]">
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 text-xs text-[#475569]">
+              <a href={siteConfig.contact.emailHref} className="hover:text-[#0070f3]">
                 {siteConfig.contact.email}
               </a>
-              <a href={siteConfig.contact.phoneHref} className="hover:text-[#6255d8]">
+              <a href={siteConfig.contact.phoneHref} className="hover:text-[#0070f3]">
                 {siteConfig.contact.phoneDisplay}
               </a>
             </div>

@@ -25,19 +25,19 @@ function ServiceModel({ mode }: { mode: ServiceVisualMode }) {
       <group ref={groupRef}>
         <RoundedBox args={[2.1, 0.14, 1.4]} radius={0.03} position={[0, 0.85, 0]} castShadow>
           <meshStandardMaterial color="#FFFFFF" roughness={0.25} />
-          <Edges color="#C8C9D1" threshold={15} />
+          <Edges color="#CBD5E1" threshold={15} />
         </RoundedBox>
         <RoundedBox args={[2.1, 0.16, 1.4]} radius={0.03} position={[0, 0.28, 0]} castShadow>
-          <meshStandardMaterial color="#6255D8" roughness={0.28} />
-          <Edges color="#867AE8" threshold={15} />
+          <meshStandardMaterial color="#0070F3" roughness={0.28} />
+          <Edges color="#38BDF8" threshold={15} />
         </RoundedBox>
         <RoundedBox args={[2.1, 0.16, 1.4]} radius={0.03} position={[0, -0.28, 0]} castShadow>
-          <meshStandardMaterial color="#222329" roughness={0.35} />
-          <Edges color="#454752" threshold={15} />
+          <meshStandardMaterial color="#0B1324" roughness={0.35} />
+          <Edges color="#475569" threshold={15} />
         </RoundedBox>
         <RoundedBox args={[1.4, 0.16, 1.0]} radius={0.03} position={[0, -0.82, 0]} castShadow>
-          <meshStandardMaterial color="#F16F4F" roughness={0.3} />
-          <Edges color="#F5937A" threshold={15} />
+          <meshStandardMaterial color="#00D2FF" roughness={0.3} />
+          <Edges color="#7DD3FC" threshold={15} />
         </RoundedBox>
       </group>
     );
@@ -48,16 +48,16 @@ function ServiceModel({ mode }: { mode: ServiceVisualMode }) {
       <group ref={groupRef}>
         <RoundedBox args={[2.2, 1.45, 0.1]} radius={0.04} position={[0, 0, -0.25]} castShadow>
           <meshStandardMaterial color="#FFFFFF" roughness={0.25} />
-          <Edges color="#C8C9D1" threshold={15} />
+          <Edges color="#CBD5E1" threshold={15} />
         </RoundedBox>
         <RoundedBox args={[0.9, 0.9, 0.16]} radius={0.03} position={[-0.48, 0.12, 0.12]} castShadow>
-          <meshStandardMaterial color="#6255D8" roughness={0.28} />
+          <meshStandardMaterial color="#0070F3" roughness={0.28} />
         </RoundedBox>
         <RoundedBox args={[0.75, 0.4, 0.16]} radius={0.03} position={[0.52, 0.35, 0.22]} castShadow>
-          <meshStandardMaterial color="#222329" roughness={0.35} />
+          <meshStandardMaterial color="#0B1324" roughness={0.35} />
         </RoundedBox>
         <RoundedBox args={[0.75, 0.4, 0.16]} radius={0.03} position={[0.52, -0.2, 0.22]} castShadow>
-          <meshStandardMaterial color="#F16F4F" roughness={0.3} />
+          <meshStandardMaterial color="#00D2FF" roughness={0.3} />
         </RoundedBox>
       </group>
     );
@@ -67,17 +67,17 @@ function ServiceModel({ mode }: { mode: ServiceVisualMode }) {
     return (
       <group ref={groupRef}>
         <RoundedBox args={[0.85, 0.85, 0.85]} radius={0.05} position={[0, 0, 0]} castShadow>
-          <meshStandardMaterial color="#6255D8" roughness={0.28} />
+          <meshStandardMaterial color="#0070F3" roughness={0.28} />
         </RoundedBox>
         <RoundedBox args={[0.42, 0.42, 0.42]} radius={0.03} position={[1.15, 0.52, 0.2]} castShadow>
-          <meshStandardMaterial color="#F16F4F" roughness={0.3} />
+          <meshStandardMaterial color="#00D2FF" roughness={0.3} />
         </RoundedBox>
         <RoundedBox args={[0.42, 0.42, 0.42]} radius={0.03} position={[-1.15, 0.42, -0.2]} castShadow>
           <meshStandardMaterial color="#FFFFFF" roughness={0.25} />
-          <Edges color="#C8C9D1" threshold={15} />
+          <Edges color="#CBD5E1" threshold={15} />
         </RoundedBox>
         <RoundedBox args={[0.42, 0.42, 0.42]} radius={0.03} position={[0.95, -0.62, -0.2]} castShadow>
-          <meshStandardMaterial color="#222329" roughness={0.35} />
+          <meshStandardMaterial color="#0B1324" roughness={0.35} />
         </RoundedBox>
       </group>
     );
@@ -86,13 +86,13 @@ function ServiceModel({ mode }: { mode: ServiceVisualMode }) {
   return (
     <group ref={groupRef}>
       <RoundedBox args={[1.1, 0.55, 1.1]} radius={0.04} position={[-0.52, 0.35, 0]} castShadow>
-        <meshStandardMaterial color="#6255D8" roughness={0.28} />
+        <meshStandardMaterial color="#0070F3" roughness={0.28} />
       </RoundedBox>
       <RoundedBox args={[1.1, 0.55, 1.1]} radius={0.04} position={[0.52, -0.35, 0.2]} castShadow>
-        <meshStandardMaterial color="#222329" roughness={0.35} />
+        <meshStandardMaterial color="#0B1324" roughness={0.35} />
       </RoundedBox>
       <RoundedBox args={[0.45, 0.45, 0.45]} radius={0.03} position={[0.6, 0.48, -0.2]} castShadow>
-        <meshStandardMaterial color="#F16F4F" roughness={0.3} />
+        <meshStandardMaterial color="#00D2FF" roughness={0.3} />
       </RoundedBox>
     </group>
   );

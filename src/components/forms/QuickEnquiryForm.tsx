@@ -195,7 +195,7 @@ export function QuickEnquiryForm() {
 
       {/* Interested Services */}
       <div className="mt-6">
-        <p className="mb-3 text-sm font-medium text-[#222329]">Interested Services</p>
+        <p className="mb-3 text-sm font-medium text-[#0f172a]">Interested Services</p>
         <div className="flex flex-wrap gap-2">
           {ENQUIRY_SERVICES.map((svc) => {
             const active = selectedServices.includes(svc);
@@ -207,8 +207,8 @@ export function QuickEnquiryForm() {
                 onClick={() => toggleService(svc)}
                 className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-medium transition-colors sm:text-[13px] ${
                   active
-                    ? "border-[#222329] bg-[#222329] text-white"
-                    : "border-black/12 bg-white text-[#222329] hover:border-[#222329]"
+                    ? "border-[#0070f3] bg-[#0070f3] text-white"
+                    : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#0070f3] hover:text-[#0070f3]"
                 }`}
               >
                 <span>{svc}</span>
@@ -266,9 +266,9 @@ export function QuickEnquiryForm() {
           type="checkbox"
           checked={consent}
           onChange={(e) => setConsent(e.target.checked)}
-          className="mt-1 h-4 w-4 rounded border-black/25 accent-[#222329]"
+          className="mt-1 h-4 w-4 rounded border-[#cbd5e1] accent-[#0070f3]"
         />
-        <label htmlFor="home-consent" className="text-xs leading-relaxed text-[#5c6068]">
+        <label htmlFor="home-consent" className="text-xs leading-relaxed text-[#475569]">
           I agree to let TechbyHIT contact me regarding this project enquiry in accordance
           with the Privacy Policy.
         </label>

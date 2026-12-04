@@ -63,13 +63,13 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "website-development") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>Website &amp; Responsive Experience</span>
-          <span className="text-[#62666e]">Desktop + Mobile</span>
+          <span className="text-[#475569]">Desktop + Mobile</span>
         </div>
-        <div className="border border-[#222329] bg-white shadow-sm">
-          <div className="flex items-center justify-between border-b border-[#e5e6ea] bg-[#f4f4f6] px-3 py-1.5 text-[10px] text-[#5c6068]">
+        <div className="border border-[#0f172a] bg-white shadow-sm">
+          <div className="flex items-center justify-between border-b border-[#dce6f2] bg-[#f8fbff] px-3 py-1.5 text-[10px] text-[#475569]">
             <span>Fast Loading Business Website</span>
             <span>techbyhit.com</span>
           </div>
@@ -83,10 +83,10 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
             />
           </div>
         </div>
-        <div className="mt-3 grid grid-cols-3 gap-2 text-center text-[11px] font-medium text-[#222329]">
-          <div className="border border-[#e1e2e6] bg-white py-2">Mobile Ready</div>
-          <div className="border border-[#e1e2e6] bg-white py-2">Clear Enquiry Path</div>
-          <div className="border border-[#e1e2e6] bg-white py-2">Search Indexed</div>
+        <div className="mt-3 grid grid-cols-3 gap-2 text-center text-[11px] font-medium text-[#0f172a]">
+          <div className="border border-[#dce6f2] bg-white py-2">Mobile Ready</div>
+          <div className="border border-[#dce6f2] bg-white py-2">Clear Enquiry Path</div>
+          <div className="border border-[#dce6f2] bg-white py-2">Search Indexed</div>
         </div>
       </div>
     );
@@ -94,13 +94,13 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "mobile-app-development") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>Android &amp; iPhone App Preview</span>
-          <span className="text-[#62666e]">Mobile Customer Experience</span>
+          <span className="text-[#475569]">Mobile Customer Experience</span>
         </div>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-12">
-          <div className="relative aspect-[4/3] border border-[#d4d6dc] bg-white sm:col-span-6">
+          <div className="relative aspect-[4/3] border border-[#cbd5e1] bg-white sm:col-span-6">
             <Image
               src="/images/mobile-workspace.webp"
               alt="Real smartphone and laptop mobile application testing workspace"
@@ -109,19 +109,19 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
               className="object-cover"
             />
           </div>
-          <div className="flex flex-col justify-between border border-[#222329] bg-white p-3.5 sm:col-span-6">
+          <div className="flex flex-col justify-between border border-[#0f172a] bg-white p-3.5 sm:col-span-6">
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-wider text-[#695ce6]">
+              <p className="text-[10px] font-bold uppercase tracking-wider text-[#0070f3]">
                 Mobile Booking &amp; Orders
               </p>
-              <p className="mt-1 text-sm font-bold text-[#222329]">
+              <p className="mt-1 text-sm font-bold text-[#0f172a]">
                 Your Business in Customers&apos; Hands
               </p>
-              <p className="mt-1.5 text-xs text-[#5c6068]">
+              <p className="mt-1.5 text-xs text-[#475569]">
                 Direct appointment alerts, order updates, and simple navigation on Android &amp; iOS.
               </p>
             </div>
-            <div className="mt-3 bg-[#222329] py-2 text-center text-[11px] font-semibold text-white">
+            <div className="mt-3 rounded-full bg-[#0b1324] py-2 text-center text-[11px] font-semibold text-white">
               Request App Prototype
             </div>
           </div>
@@ -132,12 +132,12 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "seo-growth") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>Search &amp; Local Visibility</span>
-          <span className="text-[#62666e]">Authentic Local Listing</span>
+          <span className="text-[#475569]">Authentic Local Listing</span>
         </div>
-        <div className="grid grid-cols-1 gap-3 border border-[#d4d6dc] bg-white p-4 sm:grid-cols-12 sm:items-center">
+        <div className="grid grid-cols-1 gap-3 border border-[#cbd5e1] bg-white p-4 sm:grid-cols-12 sm:items-center">
           <div className="relative aspect-[4/3] bg-[#eae5dc] sm:col-span-5">
             <Image
               src="/concepts/healthcare-interior.webp"
@@ -148,14 +148,14 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
             />
           </div>
           <div className="sm:col-span-7">
-            <div className="border border-[#cfd1d6] bg-[#f7f7f6] px-3 py-1.5 text-[11px] text-[#222329]">
+            <div className="border border-[#cbd5e1] bg-[#f1f7fe] px-3 py-1.5 text-[11px] text-[#0f172a]">
               trusted clinic consultation near me
             </div>
-            <p className="mt-2.5 text-[10px] text-[#5c6068]">yourclinic.in &rsaquo; consultation</p>
-            <p className="mt-0.5 text-sm font-bold text-[#6255d8]">
+            <p className="mt-2.5 text-[10px] text-[#475569]">yourclinic.in &rsaquo; consultation</p>
+            <p className="mt-0.5 text-sm font-bold text-[#0070f3]">
               Same-Day OPD Consultations &amp; Care Hours
             </p>
-            <p className="mt-1 text-xs leading-relaxed text-[#444850]">
+            <p className="mt-1 text-xs leading-relaxed text-[#334155]">
               Clean service structure, accurate consultation timings, and direct phone support.
             </p>
           </div>
@@ -166,13 +166,13 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "digital-marketing") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#f16f4f]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0284c7]">
           <span>Targeted Search &amp; Social Campaigns</span>
-          <span className="text-[#62666e]">Enquiry Focused</span>
+          <span className="text-[#475569]">Enquiry Focused</span>
         </div>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-12">
-          <div className="relative aspect-[4/3] border border-[#d4d6dc] bg-white sm:col-span-6">
+          <div className="relative aspect-[4/3] border border-[#cbd5e1] bg-white sm:col-span-6">
             <Image
               src="/images/dm-team-analytics.webp"
               alt="Digital marketing strategists reviewing campaign analytics data together"
@@ -181,17 +181,17 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
               className="object-cover"
             />
           </div>
-          <div className="flex flex-col justify-between border border-[#d4d6dc] bg-white p-3.5 sm:col-span-6">
+          <div className="flex flex-col justify-between border border-[#cbd5e1] bg-white p-3.5 sm:col-span-6">
             <div>
-              <span className="text-[10px] font-bold uppercase text-[#222329]">Sponsored Search</span>
-              <p className="mt-1 text-xs font-bold text-[#6255d8]">
+              <span className="text-[10px] font-bold uppercase text-[#0f172a]">Sponsored Search</span>
+              <p className="mt-1 text-xs font-bold text-[#0070f3]">
                 Custom Business Websites Built for Indian Customers
               </p>
-              <p className="mt-1 text-[11px] text-[#5c6068]">
+              <p className="mt-1 text-[11px] text-[#475569]">
                 Direct enquiry landing pages matched cleanly to campaign intent.
               </p>
             </div>
-            <div className="mt-3 bg-[#222329] py-1.5 text-center text-[10px] font-semibold text-white">
+            <div className="mt-3 rounded-full bg-[#0b1324] py-1.5 text-center text-[10px] font-semibold text-white">
               Request Proposal
             </div>
           </div>
@@ -202,14 +202,14 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "branding-design" || kind === "ui-ux-design") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>
             {kind === "branding-design" ? "Brand Identity & Craft" : "UI/UX Wireframes & Systems"}
           </span>
-          <span className="text-[#62666e]">Design Studio</span>
+          <span className="text-[#475569]">Design Studio</span>
         </div>
-        <div className="border border-[#d4d6dc] bg-white">
+        <div className="border border-[#cbd5e1] bg-white">
           <div className="relative aspect-[16/9] w-full">
             <Image
               src="/images/brand-studio.webp"
@@ -219,13 +219,13 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
               className="object-cover"
             />
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e5e6ea] px-4 py-3 text-xs text-[#222329]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#e2e8f0] px-4 py-3 text-xs text-[#0f172a]">
             <span className="font-semibold">
               {kind === "branding-design"
                 ? "Custom Logo · Swatches · Packaging · Print Collateral"
                 : "Wireframes · Interface Hierarchy · Mobile Ergonomics"}
             </span>
-            <span className="font-bold text-[#695ce6]">TechbyHIT Studio</span>
+            <span className="font-bold text-[#0070f3]">TechbyHIT Studio</span>
           </div>
         </div>
       </div>
@@ -275,13 +275,13 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "ai-automation") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>AI &amp; Automated Business Workflows</span>
-          <span className="text-[#62666e]">Save Daily Time</span>
+          <span className="text-[#475569]">Save Daily Time</span>
         </div>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-12 sm:items-stretch">
-          <div className="relative aspect-[4/3] border border-[#d4d6dc] bg-white sm:col-span-5">
+          <div className="relative aspect-[4/3] border border-[#cbd5e1] bg-white sm:col-span-5">
             <Image
               src="/images/mobile-workspace.webp"
               alt="Connected desktop and mobile notification workflow"
@@ -291,17 +291,17 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
             />
           </div>
           <div className="space-y-2 text-xs sm:col-span-7">
-            <div className="border border-[#d4d6dc] bg-white p-2.5">
-              <span className="text-[10px] font-bold uppercase text-[#6255d8]">01 Trigger</span>
-              <p className="font-semibold text-[#222329]">New Enquiry or Order Received</p>
+            <div className="border border-[#cbd5e1] bg-white p-2.5">
+              <span className="text-[10px] font-bold uppercase text-[#0070f3]">01 Trigger</span>
+              <p className="font-semibold text-[#0f172a]">New Enquiry or Order Received</p>
             </div>
-            <div className="border border-[#d4d6dc] bg-[#efedff] p-2.5">
-              <span className="text-[10px] font-bold uppercase text-[#695ce6]">02 Smart Sort</span>
-              <p className="font-semibold text-[#222329]">Categorises Need &amp; Priority</p>
+            <div className="border border-[#cbd5e1] bg-[#e0f2fe] p-2.5">
+              <span className="text-[10px] font-bold uppercase text-[#0070f3]">02 Smart Sort</span>
+              <p className="font-semibold text-[#0f172a]">Categorises Need &amp; Priority</p>
             </div>
-            <div className="border border-[#222329] bg-white p-2.5">
-              <span className="text-[10px] font-bold uppercase text-[#f16f4f]">03 Team Alert</span>
-              <p className="font-semibold text-[#222329]">WhatsApp &amp; Email Follow-Up Ready</p>
+            <div className="border border-[#0f172a] bg-white p-2.5">
+              <span className="text-[10px] font-bold uppercase text-[#0284c7]">03 Team Alert</span>
+              <p className="font-semibold text-[#0f172a]">WhatsApp &amp; Email Follow-Up Ready</p>
             </div>
           </div>
         </div>
@@ -311,12 +311,12 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "custom-software") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#222329]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0f172a]">
           <span>Custom Business Portals &amp; Systems</span>
-          <span className="text-[#6255d8]">Operations Hub</span>
+          <span className="text-[#0070f3]">Operations Hub</span>
         </div>
-        <div className="grid grid-cols-1 gap-3 border border-[#222329] bg-white p-4 sm:grid-cols-12 sm:items-center">
+        <div className="grid grid-cols-1 gap-3 border border-[#0f172a] bg-white p-4 sm:grid-cols-12 sm:items-center">
           <div className="relative aspect-[4/3] sm:col-span-5">
             <Image
               src="/images/cnc-milling.webp"
@@ -327,17 +327,17 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
             />
           </div>
           <div className="space-y-2 text-xs sm:col-span-7">
-            <div className="flex items-center justify-between border border-[#e5e6ea] bg-[#f7f7f6] px-3 py-2">
-              <span className="font-medium text-[#222329]">Quotation #QT-1042</span>
-              <span className="font-semibold text-[#695ce6]">Approved</span>
+            <div className="flex items-center justify-between border border-[#dce6f2] bg-[#f8fbff] px-3 py-2">
+              <span className="font-medium text-[#0f172a]">Quotation #QT-1042</span>
+              <span className="font-semibold text-[#0070f3]">Approved</span>
             </div>
-            <div className="flex items-center justify-between border border-[#e5e6ea] bg-[#f7f7f6] px-3 py-2">
-              <span className="font-medium text-[#222329]">Billing &amp; Order Desk</span>
-              <span className="font-semibold text-[#222329]">Synced</span>
+            <div className="flex items-center justify-between border border-[#dce6f2] bg-[#f8fbff] px-3 py-2">
+              <span className="font-medium text-[#0f172a]">Billing &amp; Order Desk</span>
+              <span className="font-semibold text-[#0f172a]">Synced</span>
             </div>
-            <div className="flex items-center justify-between border border-[#e5e6ea] bg-[#f7f7f6] px-3 py-2">
-              <span className="font-medium text-[#222329]">Security &amp; Backups</span>
-              <span className="font-semibold text-[#f16f4f]">Active</span>
+            <div className="flex items-center justify-between border border-[#dce6f2] bg-[#f8fbff] px-3 py-2">
+              <span className="font-medium text-[#0f172a]">Security &amp; Backups</span>
+              <span className="font-semibold text-[#0284c7]">Active</span>
             </div>
           </div>
         </div>
@@ -347,12 +347,12 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "event-management") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>Event Websites, Tickets &amp; Registrations</span>
-          <span className="text-[#62666e]">Live Crowd Scale</span>
+          <span className="text-[#475569]">Live Crowd Scale</span>
         </div>
-        <div className="border border-[#222329] bg-white">
+        <div className="border border-[#0f172a] bg-white">
           <div className="relative aspect-[16/9] w-full">
             <Image
               src="/images/event-conference.webp"
@@ -362,7 +362,7 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
               className="object-cover"
             />
           </div>
-          <div className="grid grid-cols-3 divide-x divide-[#e5e6ea] px-3 py-2.5 text-center text-[11px] text-[#222329]">
+          <div className="grid grid-cols-3 divide-x divide-[#e2e8f0] px-3 py-2.5 text-center text-[11px] text-[#0f172a]">
             <span className="font-semibold">Online Signup</span>
             <span className="font-semibold">QR Entry Pass</span>
             <span className="font-semibold">Digital Certificates</span>
@@ -374,12 +374,12 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "educational-solutions") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#f7f7f6] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>Educational Websites &amp; Campus Portals</span>
-          <span className="text-[#62666e]">Schools &amp; Institutes</span>
+          <span className="text-[#475569]">Schools &amp; Institutes</span>
         </div>
-        <div className="border border-[#d4d6dc] bg-white">
+        <div className="border border-[#cbd5e1] bg-white">
           <div className="relative aspect-[16/9] w-full">
             <Image
               src="/images/education-campus.webp"
@@ -389,9 +389,9 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
               className="object-cover object-top"
             />
           </div>
-          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-xs text-[#222329]">
+          <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-xs text-[#0f172a]">
             <span className="font-semibold">Course Directory · Admissions · Student Notices</span>
-            <span className="font-bold text-[#695ce6]">Campus Portal</span>
+            <span className="font-bold text-[#0070f3]">Campus Portal</span>
           </div>
         </div>
       </div>
@@ -400,16 +400,16 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   // Content Creation & Digital Consulting
   return (
-    <div className="border border-[#d9dade] bg-[#f7f7f6] p-5">
-      <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#6255d8]">
+    <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+      <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
         <span>
           {kind === "content-creation"
             ? "Editorial Content & Strategy"
             : "Digital Consulting & Roadmap"}
         </span>
-        <span className="text-[#62666e]">Business Alignment</span>
+        <span className="text-[#475569]">Business Alignment</span>
       </div>
-      <div className="border border-[#d4d6dc] bg-white">
+      <div className="border border-[#cbd5e1] bg-white">
         <div className="relative aspect-[16/9] w-full">
           <Image
             src={kind === "content-creation" ? "/images/dm-data-presentation.webp" : "/images/team-consulting.webp"}
@@ -423,7 +423,7 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
             className="object-cover"
           />
         </div>
-        <div className="grid grid-cols-3 gap-2 border-t border-[#e5e6ea] p-3 text-center text-[11px] text-[#222329]">
+        <div className="grid grid-cols-3 gap-2 border-t border-[#e2e8f0] p-3 text-center text-[11px] text-[#0f172a]">
           <span className="font-semibold">01 Audit Goals</span>
           <span className="font-semibold">02 Build Foundation</span>
           <span className="font-semibold">03 Grow Inquiries</span>

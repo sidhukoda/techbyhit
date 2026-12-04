@@ -49,10 +49,10 @@ export default function SolutionsPage() {
             return (
               <article
                 key={sol.slug}
-                className={`group flex flex-col justify-between rounded-[20px] border p-8 shadow-[0_10px_28px_rgba(42,36,72,0.04)] transition-all hover:border-[#cbc4ee] hover:shadow-[0_18px_36px_rgba(42,36,72,0.08)] ${
+                className={`group flex flex-col justify-between rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.045)] transition-all hover:border-[#7dd3fc] hover:shadow-[0_18px_36px_rgba(0,112,243,0.08)] ${
                   idx % 2 === 0
-                    ? "border-[#f2e4df] bg-gradient-to-b from-[#fffdfb] to-[#fff7f4]"
-                    : "border-[#eae7f4] bg-gradient-to-b from-[#fcfbff] to-[#f6f4fe]"
+                    ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
+                    : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f3f6fb]"
                 }`}
               >
                 <div>
@@ -60,25 +60,25 @@ export default function SolutionsPage() {
                     <span
                       className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold ${
                         idx % 2 === 0
-                          ? "bg-[#fdece7] text-[#ea6c4c]"
-                          : "bg-[#efedff] text-[#6255d8]"
+                          ? "bg-[#e0f2fe] text-[#0070f3]"
+                          : "bg-[#e6edf7] text-[#0f172a]"
                       }`}
                     >
                       OBJECTIVE 0{idx + 1}
                     </span>
-                    <span className="text-xs font-medium text-[#5a576c]">
+                    <span className="text-xs font-medium text-[#475569]">
                       {sol.timelineEstimate}
                     </span>
                   </div>
-                  <h2 className="mt-4 text-2xl text-[#201e2b]">
+                  <h2 className="mt-4 text-2xl text-[#0f172a]">
                     <Link
                       href={`/solutions/${sol.slug}`}
-                      className="transition-colors hover:text-[#6255d8]"
+                      className="transition-colors hover:text-[#0070f3]"
                     >
                       {sol.objective}
                     </Link>
                   </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-[#5a576c]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#475569]">
                     {sol.summary}
                   </p>
                   <div className="mt-5 flex flex-wrap gap-2">
@@ -86,20 +86,20 @@ export default function SolutionsPage() {
                       <Link
                         key={m.slug}
                         href={`/services/${m.slug}`}
-                        className="rounded-full border border-[#eae7f4] bg-white/90 px-3 py-1 text-xs font-medium text-[#201e2b] hover:border-[#6255d8] hover:text-[#6255d8]"
+                        className="rounded-full border border-[#dce6f2] bg-white/95 px-3 py-1 text-xs font-medium text-[#0f172a] hover:border-[#0070f3] hover:text-[#0070f3]"
                       >
                         {m.shortTitle}
                       </Link>
                     ))}
                   </div>
                 </div>
-                <div className="mt-6 border-t border-[#eae7f4] pt-4">
+                <div className="mt-6 border-t border-[#dce6f2] pt-4">
                   <Link
                     href={`/solutions/${sol.slug}`}
-                    className="flex w-full items-center justify-between text-sm font-semibold text-[#201e2b] transition-colors hover:text-[#6255d8]"
+                    className="flex w-full items-center justify-between text-sm font-semibold text-[#0f172a] transition-colors hover:text-[#0070f3]"
                   >
                     <span>See recommended roadmap</span>
-                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#e5e1f4] bg-[#f4f2fc] text-[#201e2b] transition-colors group-hover:border-[#201e2b] group-hover:bg-[#201e2b] group-hover:text-white">
+                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#d5e6f8] bg-[#eff6ff] text-[#0f172a] transition-colors group-hover:border-[#0070f3] group-hover:bg-[#0070f3] group-hover:text-white">
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </span>
                   </Link>

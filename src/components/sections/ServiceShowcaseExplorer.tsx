@@ -126,17 +126,17 @@ export function ServiceShowcaseExplorer() {
     ALL_SERVICE_SHOWCASES.find((s) => s.key === selectedKey) ?? ALL_SERVICE_SHOWCASES[0];
 
   return (
-    <div className="rounded-[20px] border border-[#eae7f4] bg-white/95 p-6 shadow-[0_10px_28px_rgba(42,36,72,0.04)] md:p-8">
+    <div className="rounded-[22px] border border-[#dce6f2] bg-white/95 p-6 shadow-[0_10px_28px_rgba(15,23,42,0.045)] md:p-8">
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--color-border)] pb-5">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#6255d8]">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0070f3]">
             Visual Capability Guide · 14 Disciplines
           </p>
           <h2 className="mt-2 text-2xl md:text-3xl">
             Preview how each service looks for your business
           </h2>
         </div>
-        <span className="text-xs font-medium text-[#5a576c]">
+        <span className="text-xs font-medium text-[#475569]">
           Select any discipline below
         </span>
       </div>
@@ -158,8 +158,8 @@ export function ServiceShowcaseExplorer() {
                 onClick={() => setSelectedKey(item.key)}
                 className={`rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition-colors ${
                   active
-                    ? "border-[#201e2b] bg-[#201e2b] text-white"
-                    : "border-[#eae7f4] bg-[#f7f5fc] text-[#201e2b] hover:border-[#6255d8] hover:text-[#6255d8]"
+                    ? "border-[#0b1324] bg-[#0b1324] text-white"
+                    : "border-[#dce6f2] bg-[#f1f7fe] text-[#0f172a] hover:border-[#0070f3] hover:text-[#0070f3]"
                 }`}
               >
                 {item.label}
@@ -173,12 +173,12 @@ export function ServiceShowcaseExplorer() {
 
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--color-border)] pt-4">
             <div className="max-w-xl">
-              <h3 className="text-xl text-[#201e2b]">{current.title}</h3>
-              <p className="mt-1 text-sm text-[#5a576c]">{current.summary}</p>
+              <h3 className="text-xl text-[#0f172a]">{current.title}</h3>
+              <p className="mt-1 text-sm text-[#475569]">{current.summary}</p>
             </div>
             <Link
               href={current.href}
-              className="inline-flex items-center gap-2 rounded-full bg-[#201e2b] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#6255d8]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#0b1324] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#0070f3]"
             >
               <span>Explore {current.label}</span>
               <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-white/15">

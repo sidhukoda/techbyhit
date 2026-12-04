@@ -3,9 +3,9 @@
   width: 100%;
   aspect-ratio: 16 / 11;
   min-height: 310px;
-  background: linear-gradient(180deg, #fcfbff 0%, #f5f2fc 100%);
-  border: 1px solid #eae7f4;
-  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #f1f7fe 100%);
+  border: 1px solid #dce6f2;
+  border-radius: 22px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -109,7 +109,7 @@
 }
 
 .chromeDots i:first-child {
-  background: #f16f4f;
+  background: #0284c7;
 }
 
 .mobileCompanion {
@@ -170,7 +170,7 @@
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #6255d8;
+  color: #0070f3;
 }
 
 .detailTabs {
@@ -186,7 +186,7 @@
   padding: 6px 2px;
   font-size: 13px;
   font-weight: 600;
-  color: #62666e;
+  color: #475569;
   cursor: pointer;
   transition:
     color 0.2s ease,
@@ -194,17 +194,17 @@
 }
 
 .detailTab:hover {
-  color: #222329;
+  color: #0f172a;
 }
 
 .detailTabActive {
-  color: #222329;
-  border-bottom-color: #695ce6;
+  color: #0f172a;
+  border-bottom-color: #0070f3;
 }
 
 .detailCanvas {
   padding: 28px;
-  background: #f7f7f6;
+  background: #eff5fc;
 }
 
 @media (max-width: 760px) {

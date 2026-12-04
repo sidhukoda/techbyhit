@@ -34,18 +34,18 @@ export function IndustryShowcaseIndex() {
       </div>
 
       <div className="liquid-glass-panel p-7 lg:col-span-5">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#6255d8]">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#0070f3]">
           Industry Breakdown
         </p>
-        <h3 className="mt-2 font-[var(--font-heading)] text-2xl font-bold text-[#222329]">
+        <h3 className="mt-2 font-[var(--font-heading)] text-2xl font-bold text-[#0f172a]">
           {current.name}
         </h3>
-        <p className="mt-3 text-sm leading-relaxed text-[#5c6068]">{current.focus}</p>
-        <div className="mt-5 border-t border-[#dcdde1] pt-4">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#5c6068]">
+        <p className="mt-3 text-sm leading-relaxed text-[#475569]">{current.focus}</p>
+        <div className="mt-5 border-t border-[#dce6f2] pt-4">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#475569]">
             Commonly Paired Capabilities
           </p>
-          <p className="mt-1.5 text-sm font-medium text-[#222329]">
+          <p className="mt-1.5 text-sm font-medium text-[#0f172a]">
             {current.typicalStack}
           </p>
         </div>
@@ -55,7 +55,7 @@ export function IndustryShowcaseIndex() {
           </Link>
           <Link
             href="/industries"
-            className="inline-flex items-center gap-1.5 px-2 py-2.5 text-sm font-semibold text-[#6255d8] hover:underline"
+            className="inline-flex items-center gap-1.5 px-2 py-2.5 text-sm font-semibold text-[#0070f3] hover:underline"
           >
             <span>All industry guides</span>
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

@@ -53,13 +53,13 @@ export function ServicesShowcaseGrid() {
                         aria-controls={`service-spec-${svc.number}`}
                         onClick={() => setSelectedNumber(svc.number)}
                         className={`group flex w-full items-center justify-between gap-3 py-3 text-left transition-colors ${
-                          selected ? "text-[#6255d8]" : "text-[#222329] hover:text-[#6255d8]"
+                          selected ? "text-[#0070f3]" : "text-[#0f172a] hover:text-[#0070f3]"
                         }`}
                       >
                         <span className="flex items-baseline gap-3">
                           <span
                             className={`font-[var(--font-heading)] text-xs font-bold ${
-                              selected ? "text-[#6255d8]" : "text-[#6e7179]"
+                              selected ? "text-[#0070f3]" : "text-[#64748b]"
                             }`}
                           >
                             {svc.number}
@@ -71,8 +71,8 @@ export function ServicesShowcaseGrid() {
                         <ChevronRight
                           className={`h-4 w-4 shrink-0 transition-transform ${
                             selected
-                              ? "translate-x-0.5 text-[#6255d8]"
-                              : "text-[#8b8e96] group-hover:translate-x-0.5 group-hover:text-[#6255d8]"
+                              ? "translate-x-0.5 text-[#0070f3]"
+                              : "text-slate-400 group-hover:translate-x-0.5 group-hover:text-[#0070f3]"
                           }`}
                           aria-hidden="true"
                         />
@@ -92,9 +92,9 @@ export function ServicesShowcaseGrid() {
             role="tabpanel"
             className="liquid-glass-panel p-6 sm:p-8 md:p-10"
           >
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#dcdde1] pb-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#dce6f2] pb-4">
               <div className="flex items-center gap-3">
-                <span className="inline-flex h-7 items-center rounded bg-[#efedff] px-2.5 font-[var(--font-heading)] text-xs font-bold text-[#6255d8]">
+                <span className="inline-flex h-7 items-center rounded bg-[#e0f2fe] px-2.5 font-[var(--font-heading)] text-xs font-bold text-[#0070f3]">
                   Service {activeService.number} / 15
                 </span>
                 <span className="text-xs font-medium italic text-[#5c6068]">
@@ -143,7 +143,7 @@ export function ServicesShowcaseGrid() {
                   {activeService.items.map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <span
-                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#6255d8]"
+                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0070f3]"
                         aria-hidden="true"
                       />
                       <span>{item}</span>
@@ -154,14 +154,14 @@ export function ServicesShowcaseGrid() {
 
               <div className="space-y-5">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#5c6068]">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#475569]">
                     Key Features &amp; Deliverables
                   </p>
-                  <ul className="mt-3 space-y-2.5 text-sm text-[#363940]">
+                  <ul className="mt-3 space-y-2.5 text-sm text-[#1e293b]">
                     {activeService.keyFeatures.map((feat) => (
                       <li key={feat} className="flex items-start gap-2">
                         <Check
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#6255d8]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#0070f3]"
                           aria-hidden="true"
                         />
                         <span>{feat}</span>
@@ -193,7 +193,7 @@ export function ServicesShowcaseGrid() {
               <button
                 type="button"
                 onClick={() => setShowFullDirectory((prev) => !prev)}
-                className="text-xs font-semibold text-[#5c6068] underline underline-offset-4 hover:text-[#6255d8]"
+                className="text-xs font-semibold text-[#475569] underline underline-offset-4 hover:text-[#0070f3]"
               >
                 {showFullDirectory ? "Hide full 15-service ledger" : "Compare all 15 services at once"}
               </button>
@@ -204,34 +204,34 @@ export function ServicesShowcaseGrid() {
 
       {/* Optional Scannable Full Ledger (Editorial Table-Style Rows, Never Heavy Boxes) */}
       {showFullDirectory && (
-        <div className="divide-y divide-[#dcdde1] border-y border-[#dcdde1] pt-2">
+        <div className="divide-y divide-[#dce6f2] border-y border-[#dce6f2] pt-2">
           {completeServices.map((svc) => (
             <article
               key={svc.number}
               className="grid grid-cols-1 gap-5 py-7 lg:grid-cols-12 lg:items-start"
             >
               <div className="lg:col-span-4">
-                <p className="text-xs font-semibold text-[#6255d8]">
+                <p className="text-xs font-semibold text-[#0070f3]">
                   {svc.number} · {svc.tagline}
                 </p>
-                <h3 className="mt-1 text-xl font-bold text-[#222329]">{svc.title}</h3>
-                <p className="mt-1.5 text-xs text-[#5c6068]">{svc.whoItHelps}</p>
+                <h3 className="mt-1 text-xl font-bold text-[#0f172a]">{svc.title}</h3>
+                <p className="mt-1.5 text-xs text-[#475569]">{svc.whoItHelps}</p>
               </div>
               <div className="space-y-2 lg:col-span-5">
-                <p className="text-sm leading-relaxed text-[#363940]">
+                <p className="text-sm leading-relaxed text-[#334155]">
                   {svc.detailedExplanation}
                 </p>
-                <p className="text-xs text-[#5c6068]">
+                <p className="text-xs text-[#475569]">
                   Includes: {svc.items.join(" · ")}
                 </p>
               </div>
               <div className="lg:col-span-3 lg:text-right">
                 <Link
                   href={svc.href}
-                  className="btn-liquid-secondary px-4 py-2.5 text-xs font-semibold text-[#222329]"
+                  className="btn-liquid-secondary px-4 py-2.5 text-xs font-semibold text-[#0f172a]"
                 >
                   <span>{svc.buttonLabel}</span>
-                  <ArrowRight className="h-3.5 w-3.5 text-[#6255d8]" aria-hidden="true" />
+                  <ArrowRight className="h-3.5 w-3.5 text-[#0070f3]" aria-hidden="true" />
                 </Link>
               </div>
             </article>

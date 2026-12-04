@@ -398,7 +398,7 @@ export function TechByHitSaturnHero() {
               <path
                 d={`M ${-layout.saturnCollar.rx} 0 A ${layout.saturnCollar.rx} ${layout.saturnCollar.ry} 0 0 1 ${layout.saturnCollar.rx} 0`}
                 fill="none"
-                stroke="#DFDAFA"
+                stroke="#CBD5E1"
                 strokeWidth={3.2}
                 strokeLinecap="round"
               />
@@ -452,13 +452,20 @@ export function TechByHitSaturnHero() {
             viewBox={`0 0 ${stageDims.width} ${stageDims.height}`}
             aria-hidden="true"
           >
+            <defs>
+              <linearGradient id="saturnAzureCollar" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#0070F3" />
+                <stop offset="55%" stopColor="#0EA5E9" />
+                <stop offset="100%" stopColor="#00D2FF" />
+              </linearGradient>
+            </defs>
             <g
               transform={`translate(${stageDims.width / 2}, ${stageDims.height / 2}) rotate(${layout.saturnCollar.tiltDeg})`}
             >
               <path
                 d={`M ${layout.saturnCollar.rx} 0 A ${layout.saturnCollar.rx} ${layout.saturnCollar.ry} 0 0 1 ${-layout.saturnCollar.rx} 0`}
                 fill="none"
-                stroke="#A59CF6"
+                stroke="url(#saturnAzureCollar)"
                 strokeWidth={4.2}
                 strokeLinecap="round"
               />

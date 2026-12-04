@@ -45,30 +45,30 @@ export default function TechnologiesPage() {
           {technologies.map((tech, idx) => (
             <div
               key={tech.name}
-              className={`rounded-[20px] border p-8 shadow-[0_10px_28px_rgba(42,36,72,0.04)] ${
+              className={`rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.045)] ${
                 idx % 2 === 0
-                  ? "border-[#f2e4df] bg-gradient-to-b from-[#fffdfb] to-[#fff7f4]"
-                  : "border-[#eae7f4] bg-gradient-to-b from-[#fcfbff] to-[#f6f4fe]"
+                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
+                  : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f3f6fb]"
               }`}
             >
               <p
                 className={`inline-flex rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider ${
                   idx % 2 === 0
-                    ? "bg-[#fdece7] text-[#ea6c4c]"
-                    : "bg-[#efedff] text-[#6255d8]"
+                    ? "bg-[#e0f2fe] text-[#0070f3]"
+                    : "bg-[#e6edf7] text-[#0f172a]"
                 }`}
               >
                 {tech.category}
               </p>
-              <h2 className="mt-3 text-2xl text-[#201e2b]">{tech.name}</h2>
-              <p className="mt-3 text-base leading-relaxed text-[#5a576c]">
+              <h2 className="mt-3 text-2xl text-[#0f172a]">{tech.name}</h2>
+              <p className="mt-3 text-base leading-relaxed text-[#475569]">
                 {tech.businessBenefit}
               </p>
-              <div className="mt-5 border-t border-[#eae7f4] pt-4">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#5a576c]">
+              <div className="mt-5 border-t border-[#dce6f2] pt-4">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#475569]">
                   Best suited for
                 </p>
-                <p className="mt-1.5 text-sm text-[#201e2b]">
+                <p className="mt-1.5 text-sm text-[#0f172a]">
                   {tech.useCases.join(" · ")}
                 </p>
               </div>

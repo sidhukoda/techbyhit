@@ -4,7 +4,7 @@
 @layer base {
   html {
     scroll-padding-top: 7.5rem;
-    background-color: #fcfbfd;
+    background-color: #f8fbff;
     color: var(--color-ink);
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
@@ -15,9 +15,9 @@
 
   body {
     background:
-      radial-gradient(760px circle at 10% 0%, rgba(235, 228, 255, 0.65), transparent 56%),
-      radial-gradient(640px circle at 96% 14%, rgba(254, 224, 210, 0.52), transparent 52%),
-      #fcfbfd;
+      radial-gradient(820px circle at 8% 0%, rgba(214, 236, 255, 0.72), transparent 56%),
+      radial-gradient(660px circle at 94% 12%, rgba(210, 243, 252, 0.56), transparent 52%),
+      #f8fbff;
     color: var(--color-ink);
     font-family: var(--font-body);
     font-size: clamp(1rem, 0.96rem + 0.16vw, 1.125rem);
@@ -92,17 +92,17 @@
 /* Studio Sticky Navbar & Editorial Surface System */
 @layer components {
   .liquid-glass-nav {
-    background: rgba(255, 255, 255, 0.96);
-    border: 1px solid rgba(34, 35, 41, 0.11);
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #dce6f2;
     border-radius: 999px;
-    box-shadow: 0 10px 30px rgba(34, 35, 41, 0.07);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
   }
 
   .liquid-glass-panel {
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid #eae7f4;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid #dce6f2;
     border-radius: 20px;
-    box-shadow: 0 12px 32px rgba(42, 36, 72, 0.045);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.045);
   }
 
   .liquid-nav-link {
@@ -114,7 +114,7 @@
     font-family: var(--font-body);
     font-size: 14px;
     font-weight: 500;
-    color: #363940;
+    color: #334155;
     transition:
       background-color 0.2s ease,
       color 0.2s ease;
@@ -122,28 +122,28 @@
   }
 
   .liquid-nav-link:hover {
-    background: #f7f5fc;
-    color: #201e2b;
+    background: #eff6ff;
+    color: #0f172a;
   }
 
   .liquid-nav-link--active {
-    background: #efedff;
-    color: #6255d8;
+    background: #e0f2fe;
+    color: #0070f3;
   }
 
-  /* Primary & Secondary Editorial Studio Buttons */
+  /* Primary & Secondary Human-Centric Studio Buttons */
   .btn-liquid-primary {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
     border-radius: 999px;
-    background: #1f1c2e;
+    background: #0b1324;
     color: #ffffff;
     font-family: var(--font-body);
     font-weight: 600;
-    border: 1px solid #1f1c2e;
-    box-shadow: 0 8px 22px rgba(31, 28, 46, 0.12);
+    border: 1px solid #0b1324;
+    box-shadow: 0 8px 22px rgba(11, 19, 36, 0.14);
     transition:
       transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
       background-color 0.22s ease,
@@ -154,8 +154,8 @@
 
   .btn-liquid-primary:hover {
     transform: translateY(-2px);
-    background: #36324d;
-    border-color: #36324d;
+    background: #0070f3;
+    border-color: #0070f3;
   }
 
   .btn-liquid-secondary {
@@ -165,10 +165,10 @@
     gap: 8px;
     border-radius: 999px;
     background: #ffffff;
-    color: #201e2b;
+    color: #0f172a;
     font-family: var(--font-body);
     font-weight: 600;
-    border: 1px solid #ddd9ec;
+    border: 1px solid #cbd5e1;
     box-shadow: none;
     transition:
       transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
@@ -180,33 +180,33 @@
 
   .btn-liquid-secondary:hover {
     transform: translateY(-2px);
-    background: #f7f5fc;
-    border-color: #6255d8;
+    background: #eff6ff;
+    border-color: #0070f3;
   }
 
   .site-header .liquid-glass-nav {
-    box-shadow: 0 10px 32px rgba(42, 36, 72, 0.08);
+    box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
   }
   .site-header .liquid-nav-link--active {
-    color: #6255d8;
-    background: #efedff;
+    color: #0070f3;
+    background: #e0f2fe;
     box-shadow: none;
   }
   .site-header .site-header-cta {
-    background: #1f1c2e;
+    background: #0b1324;
     color: #ffffff;
-    border-color: #1f1c2e;
-    box-shadow: 0 8px 20px rgba(31, 28, 46, 0.14);
+    border-color: #0b1324;
+    box-shadow: 0 8px 20px rgba(11, 19, 36, 0.14);
   }
   .site-header .site-header-cta:hover {
-    background: #36324d;
-    border-color: #36324d;
+    background: #0070f3;
+    border-color: #0070f3;
   }
   .site-header .site-header-cta > span:last-child {
-    color: #222329;
+    color: #0f172a;
   }
   footer.site-footer {
-    background: #f7f5fb;
+    background: #eff5fc;
   }
 }
 

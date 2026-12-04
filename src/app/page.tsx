@@ -32,19 +32,19 @@ export default function HomePage() {
     <div className={styles.home}>
       <section className={styles.hero} aria-labelledby="hero-heading">
         <div className={styles.heroContent}>
-          <p className={styles.eyebrow}>Design. Create. Connect. Grow.</p>
+          <p className={styles.eyebrow}>Human-Centric Design · Clear Engineering · Growth</p>
           <h1 id="hero-heading">
             Everything Digital.
             <br />
             <em>One Powerful Partner.</em>
           </h1>
           <p className={styles.heroLead}>
-            We build websites, create mobile apps, grow brands and deliver digital
-            solutions that help businesses move forward.
+            We design approachable websites, build reliable mobile apps, and grow brands
+            around how real people actually browse, trust, and buy.
           </p>
           <p className={styles.heroSub}>
-            From your first idea to your next big opportunity, we bring your vision to
-            life.
+            From your first conversation to measurable daily enquiries, our team stays
+            with you at every step.
           </p>
           <div className={styles.actions}>
             <Link className={styles.primaryButton} href="#services">

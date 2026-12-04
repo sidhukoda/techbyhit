@@ -1,11 +1,11 @@
 import type { OrbitServiceId } from "@/data/hero-orbit";
 
-const INK = "#26233a";
-const PURPLE = "#6255d8";
-const LAVENDER = "#efedff";
-const CORAL = "#ea6c4c";
+const INK = "#0f172a";
+const PURPLE = "#0070f3";
+const LAVENDER = "#e0f2fe";
+const CORAL = "#0284c7";
 const PAPER = "#FFFFFF";
-const NEUTRAL = "#E6E6EA";
+const NEUTRAL = "#dbe4ee";
 
 export function OrbitServiceIcon({ id }: { id: OrbitServiceId }) {
   switch (id) {

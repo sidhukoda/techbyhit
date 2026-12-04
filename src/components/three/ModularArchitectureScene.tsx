@@ -97,13 +97,13 @@ function BrandKineticSculpture({
               color="#FFFFFF"
               roughness={0.28}
               metalness={0.08}
-              emissive={activeId === "design" ? "#6255D8" : "#000000"}
+              emissive={activeId === "design" ? "#0070F3" : "#000000"}
               emissiveIntensity={activeId === "design" ? 0.08 : 0}
             />
-            <Edges color="#C8C9D1" threshold={15} />
+            <Edges color="#CBD5E1" threshold={15} />
           </RoundedBox>
 
-          {/* Pillar 2: Engineering (Deep Ink Charcoal Monolith) */}
+          {/* Pillar 2: Engineering (Deep Midnight Navy Monolith) */}
           <RoundedBox
             ref={pillar2Ref}
             args={[0.6, 1.75, 0.6]}
@@ -117,16 +117,16 @@ function BrandKineticSculpture({
             }}
           >
             <meshStandardMaterial
-              color="#222329"
+              color="#0B1324"
               roughness={0.32}
               metalness={0.24}
-              emissive={activeId === "engineering" ? "#6255D8" : "#000000"}
+              emissive={activeId === "engineering" ? "#0070F3" : "#000000"}
               emissiveIntensity={activeId === "engineering" ? 0.14 : 0}
             />
-            <Edges color="#444752" threshold={15} />
+            <Edges color="#475569" threshold={15} />
           </RoundedBox>
 
-          {/* Pillar 3: Growth & Search (Editorial Iris Ascending Pillar) */}
+          {/* Pillar 3: Growth & Search (Electric Azure Ascending Pillar) */}
           <RoundedBox
             ref={pillar3Ref}
             args={[0.58, 2.35, 0.58]}
@@ -140,16 +140,16 @@ function BrandKineticSculpture({
             }}
           >
             <meshStandardMaterial
-              color="#6255D8"
+              color="#0070F3"
               roughness={0.26}
               metalness={0.18}
-              emissive={activeId === "growth" ? "#867AE8" : "#000000"}
+              emissive={activeId === "growth" ? "#38BDF8" : "#000000"}
               emissiveIntensity={activeId === "growth" ? 0.14 : 0}
             />
-            <Edges color="#867AE8" threshold={15} />
+            <Edges color="#38BDF8" threshold={15} />
           </RoundedBox>
 
-          {/* Sweeping Trajectory Beam inspired by TechbyHIT Rising Arrow */}
+          {/* Sweeping Trajectory Beam inspired by TechbyHIT Monogram Ribbon */}
           <mesh
             ref={arcRef}
             position={[0.04, 0.55, 0.46]}
@@ -157,8 +157,8 @@ function BrandKineticSculpture({
             castShadow={!isMobile}
           >
             <boxGeometry args={[2.95, 0.14, 0.14]} />
-            <meshStandardMaterial color="#F16F4F" roughness={0.25} metalness={0.25} />
-            <Edges color="#F5937A" threshold={15} />
+            <meshStandardMaterial color="#00D2FF" roughness={0.25} metalness={0.25} />
+            <Edges color="#7DD3FC" threshold={15} />
           </mesh>
 
           {/* Subtle Precision Orbit Ring connecting the system */}

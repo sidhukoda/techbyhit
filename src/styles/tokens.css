@@ -1,28 +1,28 @@
 :root {
-  /* TechbyHIT Warm Porcelain, Iris Lavender & Soft Coral Editorial Palette */
-  --color-paper: #fcfbfd;
-  --color-ink: #222329;
+  /* TechbyHIT Electric Azure, Cyber Cyan & Platinum Silver Human-Centric Palette */
+  --color-paper: #f8fbff;
+  --color-ink: #0f172a;
   --color-ink-inverse: #ffffff;
-  --color-accent: #6255d8;
-  --color-accent-hover: #4f43c4;
-  --color-accent-soft: #efedff;
-  --color-warm-accent: #f16f4f;
-  --color-warm: #fdf7f4;
-  --color-surface: #f7f5fc;
-  --color-muted: #5c6068;
-  --color-stat: #363940;
-  --color-border: #eae7f4;
-  --color-border-strong: #d8d3ec;
-  --color-dark-bg: #201e2b;
-  --color-dark-surface: #282636;
-  --color-dark-border: rgba(255, 255, 255, 0.14);
+  --color-accent: #0070f3;
+  --color-accent-hover: #0059c4;
+  --color-accent-soft: #e0f2fe;
+  --color-warm-accent: #0284c7;
+  --color-warm: #f1f7fe;
+  --color-surface: #eff5fc;
+  --color-muted: #475569;
+  --color-stat: #1e293b;
+  --color-border: #dce6f2;
+  --color-border-strong: #bfd2e8;
+  --color-dark-bg: #080f1e;
+  --color-dark-surface: #111b2e;
+  --color-dark-border: rgba(226, 232, 240, 0.14);
   --color-success: #15803d;
   --color-error: #b91c1c;
 
-  /* Typography: Fustat (Display/Brand) + Inter (UI/Body) + Instrument Serif (Editorial Accent) */
-  --font-heading: var(--font-fustat), "Fustat", system-ui, -apple-system, sans-serif;
-  --font-body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+  /* Humanist Geometric Typography matching the TechbyHIT Identity */
+  --font-heading: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-dm-sans), "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-fraunces), "Fraunces", Georgia, serif;
 
   /* Spacing (8px base) */
   --space-1: 0.25rem;
@@ -37,6 +37,6 @@
 
   /* Layout */
   --container-max: 1600px;
-  --shadow-subtle: 0 6px 20px rgba(42, 36, 72, 0.04);
-  --shadow-card: 0 14px 36px rgba(42, 36, 72, 0.06);
+  --shadow-subtle: 0 6px 20px rgba(15, 23, 42, 0.04);
+  --shadow-card: 0 14px 36px rgba(15, 23, 42, 0.065);
 }
