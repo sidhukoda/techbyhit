@@ -9,7 +9,7 @@ import { articles } from "@/content/articles";
 export const metadata = buildMetadata({
   title: "Resources, Guides & Planning Tools | TechbyHIT",
   description:
-    "Practical planning resources for Indian businesses: INR scope estimator, cost guides, technical SEO checklists, GA4 tracking guides, and UI/UX Design Lab.",
+    "Practical planning resources for Indian businesses: INR scope estimator, cost guides, search checklists, analytics guides, and layout examples.",
   path: "/resources",
 });
 
@@ -17,30 +17,30 @@ const PLANNING_TOOLS = [
   {
     title: "Interactive Scope & INR Estimator",
     description:
-      "Configure website, app, e-commerce, SEO, or 3D modules to estimate planning budgets in INR.",
+      "Select your website, mobile app, online store, or marketing goals to see clear indicative budget ranges.",
     href: "/estimator",
     label: "Open Estimator",
   },
   {
     title: "India Pricing & Cost Guide",
     description:
-      "Detailed INR ranges and cost drivers across websites, mobile apps, software, SEO, Google Ads, and Meta Ads.",
+      "Transparent cost ranges across company websites, mobile apps, software, SEO, Google Ads, and Meta Ads.",
     href: "/pricing",
     label: "View Pricing Guide",
   },
   {
-    title: "UI/UX Design Laboratory",
+    title: "Layout & Readability Preview",
     description:
-      "Compare low-fidelity wireframes with finished design tokens and fluid typography scales.",
+      "Compare clean structural page wireframes with finished modern visual layouts and colours.",
     href: "/services/ui-ux-design#design-lab",
-    label: "Explore Design Lab",
+    label: "Explore Visual Guide",
   },
   {
-    title: "6-Layer Web Architecture Explorer",
+    title: "How Every Business Website Works",
     description:
-      "Inspect how UI, React, Next.js, Node.js APIs, data, and hosting work together.",
+      "Explore how layout, page speed, verified forms, search readiness, and secure hosting work together.",
     href: "/services/website-development#architecture",
-    label: "Inspect Architecture",
+    label: "Explore Breakdown",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function ResourcesPage() {
               <Link
                 key={tool.title}
                 href={tool.href}
-                className="flex flex-col justify-between border border-[var(--color-border)] bg-[var(--color-paper)] p-7 transition-colors hover:border-[var(--color-ink)]"
+                className="flex flex-col justify-between rounded-[22px] border border-[#dce6f2] bg-white p-7 shadow-[0_8px_24px_rgba(15,23,42,0.035)] transition-all hover:border-[#38bdf8] hover:shadow-[0_16px_36px_rgba(0,112,243,0.08)]"
               >
                 <div>
                   <h3 className="text-xl">{tool.title}</h3>

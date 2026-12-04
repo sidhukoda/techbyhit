@@ -2,41 +2,39 @@ import type { ProjectItem } from "@/types";
 
 export const projects: ProjectItem[] = [
   {
-    slug: "techbyhit-platform-rebuild",
-    title: "TechbyHIT Digital Agency Website",
+    slug: "education-campus-portal",
+    title: "Academy & Coaching Institute Admissions Portal",
     category: "Web Development",
-    label: "Internal Product",
+    label: "Concept Demonstration",
     summary:
-      "Complete desktop and mobile platform designed to help business owners explore websites, apps, marketing, and business automation clearly under one roof.",
+      "Clear, welcoming website and admissions portal built for Indian colleges, coaching centres, and training institutes to organise courses, batches, and student enquiries.",
     problem:
-      "Businesses visiting an agency need to understand services quickly on both desktop and mobile without slow pages, confusing navigation, or hidden contact options.",
+      "Students and parents visiting institute websites frequently get lost in broken PDFs, unreadable schedules on phones, and slow enquiry forms.",
     solution:
-      "Designed an inviting, easy-to-browse digital showcase with interactive service previews, clear service hubs, and a straightforward enquiry flow on phones and desktops.",
+      "Created an inviting educational portal pairing real campus photography, mobile-readable course directories, clear admission timelines, and direct WhatsApp/call guidance.",
     clientRequirements: [
-      "Clear overview of technology, design, and digital growth services on the homepage",
-      "Consistent desktop and mobile navigation with immediate enquiry access",
-      "Honest capability descriptions without cluttered popups or misleading claims",
-      "Reliable multi-page architecture covering services, industries, and solutions",
+      "Easy mobile navigation across courses, fee details, and batch timings",
+      "Direct admission enquiry form with preferred stream and counselling callback",
+      "Accessible reading sizes across desktop monitors and smartphones",
+      "Structured programme pages supporting genuine city and course discovery",
     ],
     customerSolution:
-      "We built a responsive multi-device digital platform pairing high-contrast typography, interactive service previews, and straightforward project enquiry routes across India.",
-    deviceSummary: "Desktop Website · Responsive Mobile Experience · Services Hub",
-    technologies: ["Responsive Web", "Mobile Friendly", "Interactive Previews", "Fast Enquiries"],
+      "VidyaPath Institute concept presents real campus life, clear course highlights, and straightforward enquiry steps so families can evaluate programmes comfortably.",
+    deviceSummary: "Desktop Campus Website · Responsive Mobile Portal · Admissions Enquiry",
+    technologies: ["Course Directory", "Mobile Friendly", "Admissions Form", "Local Discovery"],
     outcomes: [
-      "Instant clarity across desktop monitors and everyday Indian smartphones",
-      "Unified navigation connecting 15+ service solutions to validated enquiries",
-      "Clean, reliable legal and contact routes across all screen widths",
-      "Verified mobile responsiveness from 320px phones up to wide desktops",
+      "Parents and students find batch timings and course eligibility within seconds",
+      "Unified desktop and mobile admissions journey reducing drop-offs",
+      "Clean structure ready for organic student search across cities",
     ],
     deliverables: [
-      "Complete desktop and mobile website experience",
-      "Interactive Saturn digital services hero hub",
-      "Service, solution, and industry exploration pages",
-      "Direct enquiry form, email notifications, and WhatsApp integration",
+      "Institute homepage & interactive programme directory",
+      "Responsive mobile portal for schedules and batch updates",
+      "Direct admissions enquiry workflow and WhatsApp guidance",
     ],
-    timeline: "Internal Platform Release",
+    timeline: "Concept Demonstration (3–5 weeks typical delivery)",
     architectureNotes:
-      "Created by TechbyHIT to help business owners see how clear design, fast loading speeds, and simple enquiry flows work smoothly across mobile and desktop screens.",
+      "VidyaPath Institute concept demonstrates how welcoming visuals, clear syllabus layout, and fast mobile navigation help educational teams win student trust.",
   },
   {
     slug: "indian-d2c-storefront-blueprint",

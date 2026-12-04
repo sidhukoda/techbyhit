@@ -91,9 +91,9 @@ export const sixStageProcess = [
     step: "02",
     title: "Define",
     whatHappens:
-      "We map pages, search intent, required features, technical stack choices, and milestone schedules.",
+      "We map your pages, search priorities, required features, and clear milestone schedules.",
     whyItMatters:
-      "Locking information architecture upfront prevents keyword cannibalization and mid-project scope creep.",
+      "Planning clearly upfront keeps timelines predictable and prevents unexpected delays.",
     customerReceives: "Sitemap, keyword-to-page plan, and itemized INR milestone scope.",
     decisionsMade: "Page hierarchy, integrations, and Phase 1 versus Phase 2 boundaries.",
     whatComesNext: "Translating the sitemap into visual wireframes and design systems.",
@@ -102,9 +102,9 @@ export const sixStageProcess = [
     step: "03",
     title: "Design",
     whatHappens:
-      "We craft mobile-first wireframes, editorial typography rules, colour tokens, and interactive prototypes.",
+      "We craft mobile-friendly layouts, clean typography, brand colours, and interactive previews.",
     whyItMatters:
-      "Reviewing clickable layouts early ensures clarity and contrast before full frontend engineering begins.",
+      "Reviewing clear visual mockups early ensures effortless reading and navigation before building.",
     customerReceives: "Wireframes, component specifications, and responsive screen designs.",
     decisionsMade: "Visual hierarchy, copy placement, and interactive states.",
     whatComesNext: "Converting approved design tokens and components into production code.",
@@ -113,21 +113,21 @@ export const sixStageProcess = [
     step: "04",
     title: "Develop",
     whatHappens:
-      "We build server-rendered Next.js pages, TypeScript modules, validated Node.js APIs, and lazy-loaded 3D scenes.",
+      "We build your website or application cleanly for fast loading speeds, smooth forms, and clear mobile navigation.",
     whyItMatters:
-      "Clean, typed, server-rendered code gives Indian mobile visitors fast loads and Googlebot readable HTML.",
-    customerReceives: "Staging preview link and clean Git repository progress.",
-    decisionsMade: "Component boundaries, caching rules, and security headers.",
+      "Reliable pages give Indian mobile visitors instant speed and make Google indexing effortless.",
+    customerReceives: "Private preview link and steady weekly progress updates.",
+    decisionsMade: "Feature priority, security checks, and speed tuning.",
     whatComesNext: "End-to-end verification across devices, forms, and search metadata.",
   },
   {
     step: "05",
     title: "Test and launch",
     whatHappens:
-      "We run Playwright browser checks from 320px to 1920px, verify 301 redirects, and submit the XML sitemap.",
+      "We check every screen from 320px phones to wide desktops, verify links, and test enquiry forms.",
     whyItMatters:
-      "Rigorous pre-launch QA protects existing Google rankings and prevents broken enquiry forms.",
-    customerReceives: "Production deployment, Search Console verification, and handover guide.",
+      "Careful launch verification protects existing search visibility and guarantees every enquiry reaches you.",
+    customerReceives: "Live website launch, Search Console setup, and a clear walkthrough guide.",
     decisionsMade: "Redirect finalization, DNS cutover, and analytics verification.",
     whatComesNext: "Monitoring real-world indexing, speed, and customer enquiries.",
   },
@@ -156,7 +156,7 @@ export const industries: IndustryItem[] = [
       "Slow iteration cycles when founders need to test new messaging or pricing pages.",
     ],
     approach: [
-      "Server-rendered Next.js pages with interactive product breakdowns and crisp copy.",
+      "Fast-loading websites with interactive product breakdowns and crisp copy.",
       "Modular design systems so new landing pages ship without breaking consistency.",
       "Focused enquiry and pilot request flows without unnecessary friction.",
     ],
@@ -207,7 +207,7 @@ export const industries: IndustryItem[] = [
       "Duplicate filter URLs diluting Google crawl efficiency.",
     ],
     approach: [
-      "Lightweight Next.js storefronts with optimized AVIF/WebP imagery and clean typography.",
+      "Fast, lightweight online storefronts with crisp product photos and clean browsing.",
       "Search-structured category pages and product schema markup.",
       "Streamlined cart and Indian payment gateway integration guidance.",
     ],
@@ -224,7 +224,7 @@ export const industries: IndustryItem[] = [
       "Outdated event and programme pages hurting trust.",
     ],
     approach: [
-      "WCAG 2.2 AA accessible layouts with clear programme comparison tables.",
+      "Accessible mobile-friendly layouts with clear programme comparison tables.",
       "Structured FAQ sections addressing admissions, schedules, and eligibility.",
       "Fast static generation for evergreen course and syllabus pages.",
     ],
@@ -241,7 +241,7 @@ export const industries: IndustryItem[] = [
       "Lack of structured educational guides to earn client trust before a call.",
     ],
     approach: [
-      "Editorial Swiss-inspired typography that reads like a thoughtful publication.",
+      "Clear, trustworthy design and typography that feels effortless to read.",
       "Practice-area pages paired with practical knowledge articles.",
       "Confidential, validated consultation enquiry forms.",
     ],
@@ -259,7 +259,7 @@ export const industries: IndustryItem[] = [
     ],
     approach: [
       "Complete technical and URL audit before rebuilding, with strict 301/410 status hygiene.",
-      "Unified Next.js App Router architecture with strict TypeScript and CSP headers.",
+      "Unified modern website platform with strict security headers and fast page loads.",
       "Reusable design tokens and documented codebase handover.",
     ],
     recommendedServices: ["website-redesign", "technical-seo", "software-development"],
@@ -381,28 +381,28 @@ export const internalProducts = [
     ctaLabel: "Open Scope Estimator",
   },
   {
-    label: "Open Engineering Showcase",
-    title: "TechbyHIT 2.0 WebGL & Next.js Reference Architecture",
+    label: "Showcase Concept",
+    title: "Academy & Coaching Admissions Portal Demo",
     whyCreated:
-      "Demonstrates how creative 3D WebGL storytelling and strict India technical SEO can coexist without slowing down mobile page loads.",
+      "Demonstrates how institutes organize complex course schedules, batch details, and enquiries cleanly on smartphones.",
     howItWorks:
-      "Pairs server-rendered App Router pages with lazily loaded Three.js scenes, IntersectionObserver pause control, and zero-WebGL static fallbacks.",
-    availability: "Live on techbyhit.com",
-    technologies: ["Next.js 16", "Three.js", "GSAP ScrollTrigger", "Playwright"],
-    href: "/case-studies/techbyhit-platform-rebuild",
-    ctaLabel: "Read Architecture Notes",
+      "Interactive desktop and mobile student journey previewing course discovery, fee schedules, and direct callbacks.",
+    availability: "Live preview in Work showcase",
+    technologies: ["Responsive Web", "Mobile Portal", "Clear Navigation"],
+    href: "/case-studies/education-campus-portal",
+    ctaLabel: "Preview Academy Demo",
   },
   {
-    label: "Interactive Design System",
-    title: "TechbyHIT Editorial Design Lab",
+    label: "Visual Guide",
+    title: "Layout & Readability Preview",
     whyCreated:
-      "Helps prospective clients inspect our typography scale, wireframe-to-UI transitions, and accessible colour tokens before commissioning design work.",
+      "Helps business owners compare early page wireframes against finished modern layouts before launch.",
     howItWorks:
-      "Live browser playground inside our UI/UX service page demonstrating fluid clamp scales, wireframe toggles, and contrast-verified surface pairs.",
+      "Live interactive toggle inside our UI/UX Design page illustrating visual hierarchy and contrast clarity.",
     availability: "Live inside UI/UX Design page",
-    technologies: ["Space Grotesk", "DM Sans", "CSS Tokens", "WCAG 2.2 AA"],
+    technologies: ["Clear Layout", "Modern Fonts", "High Contrast"],
     href: "/services/ui-ux-design#design-lab",
-    ctaLabel: "Explore Design Lab",
+    ctaLabel: "Explore Layout Guide",
   },
 ] as const;
 
@@ -437,10 +437,10 @@ export const engagementModels = [
     pricingGuide: "From ₹35,000 (INR milestone split)",
     cadence: "3 to 6 weeks delivery",
     highlights: [
-      "Discovery & information architecture lock-in",
-      "Custom Next.js + TypeScript responsive build",
+      "Discovery workshop & sitemap planning",
+      "Custom mobile & desktop responsive build",
       "Technical SEO, schema, and 301 redirect setup",
-      "Playwright QA & post-launch handover walkthrough",
+      "Full device testing & post-launch handover walkthrough",
     ],
     ctaLabel: "Scope a Fixed Build",
     href: "/estimator",

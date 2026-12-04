@@ -42,8 +42,12 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   icons: {
-    icon: "/brand/logo.png",
-    apple: "/brand/logo.png",
+    icon: [
+      { url: "/favicon.ico?v=6", sizes: "48x48" },
+      { url: "/brand/logo.png?v=6", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: "/favicon.ico?v=6",
+    apple: "/brand/logo.png?v=6",
   },
   openGraph: {
     images: [

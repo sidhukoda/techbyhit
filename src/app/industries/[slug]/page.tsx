@@ -68,38 +68,40 @@ export default async function IndustryDetailPage({
               { label: industry.name },
             ]}
           />
-          <p className="text-xs font-medium text-xs uppercase text-[var(--color-accent)]">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0070f3]">
             Industry Solutions · India
           </p>
-          <h1 className="mt-3">Digital engineering for {industry.name}.</h1>
-          <p className="mt-5 text-lg leading-relaxed text-[var(--color-muted)]">
+          <h1 className="mt-3 text-[#0f172a]">
+            Websites, software &amp; digital growth for {industry.name}.
+          </h1>
+          <p className="mt-5 text-lg leading-relaxed text-[#475569]">
             {industry.summary}
           </p>
         </div>
       </section>
 
-      <section className="section-pad">
+      <section className="section-pad bg-[#eff5fc]/65">
         <div className="container-site space-y-12">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            <div className="border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
-              <h2 className="text-2xl">Challenges we address</h2>
-              <ul className="mt-5 space-y-3 text-base text-[var(--color-muted)]">
+            <div className="rounded-[22px] border border-[#dce6f2] bg-white p-8 shadow-[0_10px_28px_rgba(15,23,42,0.04)]">
+              <h2 className="text-2xl text-[#0f172a]">Challenges we help solve</h2>
+              <ul className="mt-5 space-y-3 text-base text-[#475569]">
                 {industry.challenges.map((c) => (
                   <li key={c} className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-[var(--color-ink)]" />
+                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#0070f3]" />
                     <span>{c}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="border border-[var(--color-border)] bg-[var(--color-surface)] p-8">
-              <h2 className="text-2xl">TechbyHIT approach</h2>
-              <ul className="mt-5 space-y-3 text-base text-[var(--color-ink)]">
+            <div className="rounded-[22px] border border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe] p-8 shadow-[0_10px_28px_rgba(0,112,243,0.05)]">
+              <h2 className="text-2xl text-[#0f172a]">Our approach for {industry.name}</h2>
+              <ul className="mt-5 space-y-3 text-base text-[#0f172a]">
                 {industry.approach.map((a) => (
                   <li key={a} className="flex items-start gap-3">
                     <Check
-                      className="mt-1 h-4 w-4 shrink-0 text-[var(--color-accent)]"
+                      className="mt-1 h-4 w-4 shrink-0 text-[#0070f3]"
                       aria-hidden="true"
                     />
                     <span>{a}</span>
@@ -110,16 +112,20 @@ export default async function IndustryDetailPage({
           </div>
 
           <div>
-            <h2 className="mb-6 text-2xl">Recommended services</h2>
+            <h2 className="mb-6 text-2xl text-[#0f172a]">Recommended services</h2>
             <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-              {matchedServices.map((svc) => (
+              {matchedServices.map((svc, idx) => (
                 <Link
                   key={svc.slug}
                   href={`/services/${svc.slug}`}
-                  className="border border-[var(--color-border)] bg-[var(--color-surface)] p-6 transition-colors hover:border-[var(--color-ink)]"
+                  className={`rounded-[22px] border p-6 shadow-[0_8px_24px_rgba(15,23,42,0.035)] transition-all hover:border-[#38bdf8] hover:shadow-[0_16px_36px_rgba(0,112,243,0.08)] ${
+                    idx % 2 === 0
+                      ? "border-[#d5e6f8] bg-white"
+                      : "border-[#dce5f0] bg-[#f8fbff]"
+                  }`}
                 >
-                  <h3 className="text-xl">{svc.title}</h3>
-                  <p className="mt-2 text-sm text-[var(--color-muted)]">
+                  <h3 className="text-xl text-[#0f172a]">{svc.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                     {svc.summary}
                   </p>
                 </Link>
@@ -127,10 +133,10 @@ export default async function IndustryDetailPage({
             </div>
           </div>
 
-          <div className="border-t border-[var(--color-border)] pt-8">
+          <div className="border-t border-[#dce6f2] pt-8">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-[var(--color-accent)] px-6 py-3.5 text-base font-medium text-white hover:bg-[var(--color-accent-hover)]"
+              className="btn-liquid-primary rounded-full px-7 py-3.5 text-base font-semibold"
             >
               <span>Start a Project for {industry.name}</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

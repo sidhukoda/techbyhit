@@ -7,9 +7,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { internalProducts } from "@/data/home";
 
 export const metadata = buildMetadata({
-  title: "Internal Products & Technical Experiments | TechbyHIT",
+  title: "Planning Tools & Interactive Showcases | TechbyHIT",
   description:
-    "Explore TechbyHIT's internal planning tools, design laboratory, and open WebGL + Next.js reference architecture, clearly separated from paid client work.",
+    "Explore TechbyHIT's interactive INR project scope planner, layout previewer, and business demo portals.",
   path: "/products",
 });
 
@@ -26,47 +26,51 @@ export default function ProductsPage() {
       <section className="border-b border-[var(--color-border)] py-16 md:py-24">
         <div className="container-site">
           <Breadcrumbs items={[{ label: "Products" }]} />
-          <p className="text-xs font-medium text-xs uppercase text-[var(--color-accent)]">
-            Internal Products & Experiments
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0070f3]">
+            Tools &amp; Interactive Previews
           </p>
           <h1 className="mt-3 max-w-4xl">
-            Tools and architecture experiments built in-house at TechbyHIT.
+            Interactive tools built to help businesses plan with confidence.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[var(--color-muted)]">
-            We build practical tools to make project estimation, UI/UX evaluation, and
-            fast WebGL + SEO engineering transparent for Indian businesses.
+            Try our project cost estimator, visual layout previews, and sample sector
+            demos to understand scope, timelines, and quality before starting.
           </p>
         </div>
       </section>
 
       <section className="section-pad">
         <div className="container-site grid grid-cols-1 gap-8 lg:grid-cols-3">
-          {internalProducts.map((prod) => (
+          {internalProducts.map((prod, idx) => (
             <article
               key={prod.title}
-              className="flex flex-col justify-between border border-[var(--color-border)] bg-[var(--color-surface)] p-8"
+              className={`flex flex-col justify-between rounded-[22px] border p-8 shadow-[0_10px_28px_rgba(15,23,42,0.04)] ${
+                idx % 2 === 0
+                  ? "border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe]"
+                  : "border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f4f7fc]"
+              }`}
             >
               <div>
-                <span className="inline-block bg-[var(--color-warm)] px-2.5 py-0.5 text-xs font-medium text-xs uppercase text-[var(--color-ink)]">
+                <span className="inline-block rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold uppercase text-[#0070f3]">
                   {prod.label}
                 </span>
-                <h2 className="mt-4 text-2xl">{prod.title}</h2>
-                <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
-                  <strong className="text-[var(--color-ink)]">Problem addressed:</strong>{" "}
+                <h2 className="mt-4 text-2xl text-[#0f172a]">{prod.title}</h2>
+                <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                  <strong className="text-[#0f172a]">Purpose:</strong>{" "}
                   {prod.whyCreated}
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
-                  <strong className="text-[var(--color-ink)]">How it works:</strong>{" "}
+                <p className="mt-3 text-sm leading-relaxed text-[#475569]">
+                  <strong className="text-[#0f172a]">How it helps:</strong>{" "}
                   {prod.howItWorks}
                 </p>
               </div>
-              <div className="mt-6 border-t border-[var(--color-border)] pt-5">
-                <p className="text-xs font-medium text-xs text-[var(--color-muted)]">
+              <div className="mt-6 border-t border-[#dce6f2] pt-5">
+                <p className="text-xs font-medium text-[#475569]">
                   {prod.availability} · {prod.technologies.join(" · ")}
                 </p>
                 <Link
                   href={prod.href}
-                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-[var(--color-accent)] hover:underline"
+                  className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#0070f3] hover:underline"
                 >
                   <span>{prod.ctaLabel}</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

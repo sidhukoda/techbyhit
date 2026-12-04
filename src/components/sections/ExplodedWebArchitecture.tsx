@@ -5,45 +5,45 @@ import { useState } from "react";
 const WEB_LAYERS = [
   {
     index: "01",
-    name: "User Interface",
-    tech: "Semantic HTML + Tailwind CSS",
+    name: "Clear Visual Layout",
+    tech: "Clean Mobile & Desktop Design",
     detail:
-      "Accessible headings, high-contrast typography, and responsive layouts tested across 320px to 1920px Indian devices.",
+      "Readable headings, comfortable spacing, and welcoming buttons tested from small smartphones to wide office monitors.",
   },
   {
     index: "02",
-    name: "React Components",
-    tech: "Server & Isolated Client Islands",
+    name: "Interactive Experience",
+    tech: "Instant Actions & Smooth Flow",
     detail:
-      "Static marketing copy stays on the server; only interactive forms, navigation menus, and 3D canvases ship client JavaScript.",
+      "Menus, sliders, service filters, and enquiry forms respond right away without slowing down the rest of your website.",
   },
   {
     index: "03",
-    name: "Next.js Rendering",
-    tech: "App Router (SSG & Dynamic SSR)",
+    name: "Fast Page Speed",
+    tech: "Lightweight Delivery on Mobile Data",
     detail:
-      "Pre-renders evergreen service and article pages into fast HTML so visitors and Googlebot never wait on blank client loaders.",
+      "Pages load cleanly even on everyday 4G networks so busy customers don't leave before seeing what you offer.",
   },
   {
     index: "04",
-    name: "Backend APIs",
-    tech: "Node.js Route Handlers + Zod",
+    name: "Verified Enquiry Forms",
+    tech: "Spam Protection & Instant Alerts",
     detail:
-      "Processes project enquiries, rate limiting, honeypot spam defense, and email delivery securely on the server.",
+      "Validates phone numbers and emails cleanly, blocks automated spam, and forwards leads straight to your inbox.",
   },
   {
     index: "05",
-    name: "Data Layer",
-    tech: "Typed Content Modules & Structured Data",
+    name: "Organized Content & SEO",
+    tech: "Search-Friendly Structure",
     detail:
-      "Manages services, case studies, and JSON-LD schemas directly in strict TypeScript without an exposed public admin panel.",
+      "Clear titles, helpful FAQs, and structured service details so Google easily understands and recommends your business.",
   },
   {
     index: "06",
-    name: "Hosting Infrastructure",
-    tech: "HTTPS, Security Headers & Caching",
+    name: "Reliable Cloud Hosting",
+    tech: "HTTPS Security & Automated Backups",
     detail:
-      "Serves AVIF/WebP imagery, CSP/HSTS headers, permanent 301 redirects, and clean XML sitemaps.",
+      "Crisp photos, safe encryption locks, clean links, and daily monitoring keep your business always open online.",
   },
 ];
 

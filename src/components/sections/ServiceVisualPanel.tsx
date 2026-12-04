@@ -65,28 +65,28 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
     return (
       <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
         <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
-          <span>Website &amp; Responsive Experience</span>
+          <span>Business Website Preview</span>
           <span className="text-[#475569]">Desktop + Mobile</span>
         </div>
-        <div className="border border-[#0f172a] bg-white shadow-sm">
+        <div className="overflow-hidden rounded-[14px] border border-[#cbd5e1] bg-white shadow-sm">
           <div className="flex items-center justify-between border-b border-[#dce6f2] bg-[#f8fbff] px-3 py-1.5 text-[10px] text-[#475569]">
-            <span>Fast Loading Business Website</span>
-            <span>techbyhit.com</span>
+            <span>Fast Customer-Focused Website</span>
+            <span>yourbusiness.in</span>
           </div>
           <div className="relative aspect-[16/10] w-full">
             <Image
-              src="/concepts/techbyhit-home-desktop.webp"
-              alt="Responsive desktop website visual built by TechbyHIT"
+              src="/images/tech-software-desk.webp"
+              alt="Clean modern laptop workspace creating fast business websites"
               fill
               sizes="(max-width: 1024px) 92vw, 460px"
-              className="object-cover object-top"
+              className="object-cover"
             />
           </div>
         </div>
-        <div className="mt-3 grid grid-cols-3 gap-2 text-center text-[11px] font-medium text-[#0f172a]">
-          <div className="border border-[#dce6f2] bg-white py-2">Mobile Ready</div>
-          <div className="border border-[#dce6f2] bg-white py-2">Clear Enquiry Path</div>
-          <div className="border border-[#dce6f2] bg-white py-2">Search Indexed</div>
+        <div className="mt-3 grid grid-cols-3 gap-2 text-center text-[11px] font-semibold text-[#0f172a]">
+          <div className="rounded-[10px] border border-[#dce6f2] bg-white py-2">Mobile Ready</div>
+          <div className="rounded-[10px] border border-[#dce6f2] bg-white py-2">Clear Enquiry Path</div>
+          <div className="rounded-[10px] border border-[#dce6f2] bg-white py-2">Search Ready</div>
         </div>
       </div>
     );
@@ -225,7 +225,7 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
                 ? "Custom Logo · Swatches · Packaging · Print Collateral"
                 : "Wireframes · Interface Hierarchy · Mobile Ergonomics"}
             </span>
-            <span className="font-bold text-[#0070f3]">TechbyHIT Studio</span>
+            <span className="font-bold text-[#0070f3]">Brand Ready</span>
           </div>
         </div>
       </div>
@@ -234,38 +234,38 @@ export function ServiceVisualPanel({ slug }: { slug: string }) {
 
   if (kind === "ecommerce-solutions" || kind === "social-media") {
     return (
-      <div className="rounded-[18px] border border-[#d9dade] bg-[#faf6f1] p-5">
-        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#9a5b3e]">
+      <div className="rounded-[20px] border border-[#dce6f2] bg-[#f1f7fe] p-5">
+        <div className="mb-3 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#0070f3]">
           <span>
             {kind === "ecommerce-solutions"
               ? "Online Store & Product Experience"
               : "Social Presence & Campaign Creative"}
           </span>
-          <span className="text-[#6a5b52]">Authentic Visuals</span>
+          <span className="text-[#475569]">Customer Focused</span>
         </div>
-        <div className="grid grid-cols-12 items-center border border-[#2c221e]/20 bg-white">
-          <div className="relative col-span-5 aspect-square bg-[#efe7dc]">
+        <div className="grid grid-cols-12 items-center overflow-hidden rounded-[14px] border border-[#cbd5e1] bg-white">
+          <div className="relative col-span-5 aspect-square bg-[#eff6ff]">
             <Image
               src="/concepts/skincare-product.webp"
-              alt="Minimalist botanical skincare retail display photography"
+              alt="Modern botanical product showcase photography"
               fill
               sizes="220px"
               className="object-cover"
             />
           </div>
-          <div className="col-span-7 space-y-2 p-3.5 text-[#2c221e]">
-            <p className="text-[10px] font-bold uppercase text-[#9a5b3e]">
-              {kind === "ecommerce-solutions" ? "Storefront Collection" : "Instagram & Meta Feed"}
+          <div className="col-span-7 space-y-2 p-3.5 text-[#0f172a]">
+            <p className="text-[10px] font-bold uppercase text-[#0070f3]">
+              {kind === "ecommerce-solutions" ? "Storefront Collection" : "Social Feed & Reels"}
             </p>
             <p className="text-sm font-bold leading-snug">
               {kind === "ecommerce-solutions"
-                ? "Botanical Care Range · Fast Mobile Checkout"
-                : "Consistent Brand Feed & Campaign Shoots"}
+                ? "Product Catalogue · Fast Mobile Checkout"
+                : "Consistent Brand Posts & Audience Growth"}
             </p>
-            <p className="text-xs text-[#6a5b52]">
+            <p className="text-xs text-[#475569]">
               {kind === "ecommerce-solutions"
                 ? "UPI, Card & COD checkout ready"
-                : "Weekly Reels, carousels & lead hooks"}
+                : "Weekly creatives, reels & direct lead hooks"}
             </p>
           </div>
         </div>

@@ -17,7 +17,7 @@ const categories = [
 ] as const;
 type Category = (typeof categories)[number];
 const projectCategories: Category[][] = [
-  ["Websites"],
+  ["Websites", "Business Solutions"],
   ["Websites"],
   ["Marketing", "Business Solutions"],
   ["Websites", "Branding"],

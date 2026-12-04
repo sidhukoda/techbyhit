@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { useFrame } from "@react-three/fiber";
 import { ContactShadows, Edges, Float, RoundedBox } from "@react-three/drei";
 import type * as THREE from "three";
@@ -188,12 +189,14 @@ function BrandKineticSculpture({
 function SculptureStaticFallback() {
   return (
     <div className="flex h-full w-full items-center justify-center p-6">
-      <svg viewBox="0 0 340 260" className="h-full w-full max-w-[340px]" aria-hidden="true">
-        <rect x="46" y="136" width="52" height="92" fill="#FFFFFF" stroke="#181817" strokeWidth="1.5" />
-        <rect x="128" y="96" width="56" height="132" fill="#181817" />
-        <rect x="212" y="48" width="56" height="180" fill="#1B49B8" />
-        <path d="M 32 162 L 288 42" stroke="#C98E14" strokeWidth="10" strokeLinecap="round" />
-      </svg>
+      <Image
+        src="/brand/logo.png"
+        alt="TechbyHIT emblem"
+        width={176}
+        height={176}
+        unoptimized
+        className="h-40 w-40 object-contain"
+      />
     </div>
   );
 }

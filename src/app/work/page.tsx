@@ -6,9 +6,9 @@ import { WorkGallery } from "@/components/sections/WorkGallery";
 import { projects } from "@/content/projects";
 
 export const metadata = buildMetadata({
-  title: "Our Work & Reference Architectures | TechbyHIT",
+  title: "Our Work & Industry Showcases | TechbyHIT",
   description:
-    "Explore TechbyHIT internal builds and concept demonstrations across Next.js web development, D2C e-commerce, B2B MSME portals, and local SEO.",
+    "Explore sample industry platforms designed by TechbyHIT across education portals, D2C e-commerce, B2B industrial portals, and local clinic growth.",
   path: "/work",
 });
 
@@ -25,16 +25,16 @@ export default function WorkPage() {
       <section className="border-b border-[var(--color-border)] py-16 md:py-24">
         <div className="container-site">
           <Breadcrumbs items={[{ label: "Our Work" }]} />
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0070f3]">
-            Our Portfolio &amp; Concept Showcases
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0070f3]">
+            Our Portfolio &amp; Industry Previews
           </p>
           <h1 className="mt-3 max-w-4xl">
-            Digital products and tailored experiences built around real business goals.
+            Digital websites and online solutions built around real business goals.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[var(--color-muted)]">
-            Every item is clearly labelled as an internal platform build, reference model,
-            or concept demonstration so you can review design quality across desktop and
-            mobile screens with complete transparency.
+            Preview sample solutions across education, e-commerce, manufacturing, and
+            healthcare to see how clean design and mobile usability help customers
+            connect with your business.
           </p>
         </div>
       </section>

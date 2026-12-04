@@ -7,9 +7,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { technologies } from "@/data/home";
 
 export const metadata = buildMetadata({
-  title: "Technologies We Use | Next.js, React, TypeScript & Node.js | TechbyHIT",
+  title: "Platforms & Capabilities | Speed, Security & Growth | TechbyHIT",
   description:
-    "Explore the modern web technologies TechbyHIT uses to build fast, search-friendly websites for Indian businesses: Next.js, React, TypeScript, Tailwind CSS, Zod, and Playwright.",
+    "Explore the reliable, modern web platforms and tools TechbyHIT uses to build fast, search-friendly websites and business systems.",
   path: "/technologies",
 });
 
@@ -79,9 +79,9 @@ export default function TechnologiesPage() {
         <div className="container-site mt-14">
           <Link
             href="/contact"
-            className="btn-liquid-primary px-6 py-3.5 text-base font-medium"
+            className="btn-liquid-primary rounded-full px-7 py-3.5 text-base font-semibold"
           >
-            <span>Discuss Your Technical Requirements</span>
+            <span>Discuss Your Requirements</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>

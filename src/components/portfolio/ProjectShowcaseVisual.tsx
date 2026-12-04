@@ -11,7 +11,7 @@ interface Props {
   variant?: "cover" | "detail";
 }
 
-function TechbyHITCover() {
+function CampusPortalCover() {
   return (
     <div className="relative flex w-full items-center justify-center">
       <div className={styles.desktopMonitor}>
@@ -21,12 +21,12 @@ function TechbyHITCover() {
             <i />
             <i />
           </span>
-          <span>techbyhit.com</span>
+          <span>vidyapath.edu.in</span>
         </div>
         <div className="relative aspect-[16/10] w-full bg-white">
           <Image
-            src="/concepts/techbyhit-home-desktop.webp"
-            alt="TechbyHIT desktop website showing interactive services and clear visual navigation"
+            src="/images/education-campus.webp"
+            alt="Campus admissions portal preview for educational institutes and coaching academies"
             fill
             loading="eager"
             sizes="(max-width: 768px) 92vw, 480px"
@@ -41,12 +41,12 @@ function TechbyHITCover() {
         </div>
         <div className="relative aspect-[9/17] w-full bg-white">
           <Image
-            src="/concepts/techbyhit-home-mobile.webp"
-            alt="TechbyHIT responsive mobile homepage navigation and hero preview"
+            src="/images/mobile-workspace.webp"
+            alt="Mobile student admissions schedule and enquiry flow"
             fill
             loading="eager"
             sizes="(max-width: 768px) 28vw, 150px"
-            className="object-cover object-top"
+            className="object-cover"
           />
         </div>
       </div>
@@ -252,15 +252,15 @@ function HealthcareClinicCover() {
 function ProjectDetailInteractive({ project }: { project: ProjectItem }) {
   const [tab, setTab] = useState<number>(0);
 
-  if (project.slug === "techbyhit-platform-rebuild") {
-    const tabs = ["Desktop Homepage", "Services Directory", "Mobile Experience"];
+  if (project.slug === "education-campus-portal") {
+    const tabs = ["Admissions Portal", "Course & Batch View", "Mobile Student Enquiry"];
     return (
       <div className={styles.detailWrap}>
         <div className={styles.detailBar}>
           <span className={styles.detailEyebrow}>
             {project.label} · {project.category}
           </span>
-          <div className={styles.detailTabs} role="tablist" aria-label="TechbyHIT screens">
+          <div className={styles.detailTabs} role="tablist" aria-label="Academy portal screens">
             {tabs.map((label, i) => (
               <button
                 key={label}
@@ -277,19 +277,19 @@ function ProjectDetailInteractive({ project }: { project: ProjectItem }) {
         </div>
         <div className={styles.detailCanvas}>
           {tab === 0 && (
-            <div className="mx-auto max-w-4xl border border-[#222329] bg-white shadow-lg">
+            <div className="mx-auto max-w-4xl overflow-hidden rounded-[14px] border border-[#cbd5e1] bg-white shadow-lg">
               <div className={styles.browserChrome}>
                 <span className={styles.chromeDots}>
                   <i />
                   <i />
                   <i />
                 </span>
-                <span>techbyhit.com — Homepage</span>
+                <span>vidyapath.edu.in — Admissions Portal</span>
               </div>
               <div className="relative aspect-[16/10] w-full">
                 <Image
-                  src="/concepts/techbyhit-home-desktop.webp"
-                  alt="Full desktop view of TechbyHIT homepage showing hero typography and Saturn service hub"
+                  src="/images/education-campus.webp"
+                  alt="Desktop campus portal showing student collaboration and admission links"
                   fill
                   sizes="(max-width: 1024px) 95vw, 900px"
                   className="object-cover object-top"
@@ -298,55 +298,52 @@ function ProjectDetailInteractive({ project }: { project: ProjectItem }) {
             </div>
           )}
           {tab === 1 && (
-            <div className="mx-auto max-w-4xl border border-[#222329] bg-white shadow-lg">
-              <div className={styles.browserChrome}>
-                <span className={styles.chromeDots}>
-                  <i />
-                  <i />
-                  <i />
-                </span>
-                <span>techbyhit.com/services</span>
+            <div className="mx-auto grid max-w-4xl grid-cols-1 gap-6 rounded-[18px] border border-[#dce6f2] bg-white p-6 md:grid-cols-3">
+              <div className="rounded-[14px] border border-[#e2ecf7] bg-[#f8fbff] p-4">
+                <p className="text-xs font-bold uppercase text-[#0070f3]">Batch Directory</p>
+                <p className="mt-2 text-base font-bold text-[#0f172a]">Morning &amp; Weekend</p>
+                <p className="mt-1 text-xs text-[#475569]">Readable course schedules and eligibility details without PDF clutter.</p>
               </div>
-              <div className="relative aspect-[16/10] w-full">
-                <Image
-                  src="/concepts/techbyhit-services.webp"
-                  alt="TechbyHIT Services architecture page showing Website Development and Digital Marketing groupings"
-                  fill
-                  sizes="(max-width: 1024px) 95vw, 900px"
-                  className="object-cover object-top"
-                />
+              <div className="rounded-[14px] border border-[#e2ecf7] bg-[#f8fbff] p-4">
+                <p className="text-xs font-bold uppercase text-[#0070f3]">Fee Overview</p>
+                <p className="mt-2 text-base font-bold text-[#0f172a]">Clear Semester Split</p>
+                <p className="mt-1 text-xs text-[#475569]">Transparent breakdown with counsellor callback requests.</p>
+              </div>
+              <div className="rounded-[14px] border border-[#e2ecf7] bg-[#f8fbff] p-4">
+                <p className="text-xs font-bold uppercase text-[#0070f3]">Campus Updates</p>
+                <p className="mt-2 text-base font-bold text-[#0f172a]">Entrance Alerts</p>
+                <p className="mt-1 text-xs text-[#475569]">Easy announcement notices for students and parents.</p>
               </div>
             </div>
           )}
           {tab === 2 && (
             <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
-              <div className="md:col-span-5 flex justify-center">
-                <div className="w-[260px] border-2 border-[#222329] bg-white shadow-xl">
+              <div className="flex justify-center md:col-span-5">
+                <div className="w-[260px] overflow-hidden rounded-[22px] border-2 border-[#0f172a] bg-white shadow-xl">
                   <div className={styles.phoneNotch}>
                     <span />
                   </div>
                   <div className="relative aspect-[9/17] w-full">
                     <Image
-                      src="/concepts/techbyhit-home-mobile.webp"
-                      alt="Responsive smartphone screen of TechbyHIT homepage"
+                      src="/images/mobile-workspace.webp"
+                      alt="Mobile student admissions screen on smartphone"
                       fill
                       sizes="260px"
-                      className="object-cover object-top"
+                      className="object-cover"
                     />
                   </div>
                 </div>
               </div>
               <div className="space-y-4 md:col-span-7">
                 <p className="text-xs font-bold uppercase tracking-widest text-[#0070f3]">
-                  Responsive Mobile Layout
+                  Mobile Student Journey
                 </p>
                 <h3 className="text-2xl text-[#0f172a]">
-                  Readable navigation and touch-friendly service discovery on 320px–430px screens.
+                  Built so parents and students can compare programmes easily on phones.
                 </h3>
-                <p className="text-sm leading-relaxed text-[#526075]">
-                  Every headline, service pathway, interactive showcase, and enquiry button stacks
-                  cleanly without sideways scrolling so Indian mobile visitors can reach the
-                  right team immediately.
+                <p className="text-sm leading-relaxed text-[#475569]">
+                  Every course list, admission date, and quick callback button stays easy to read
+                  on everyday Android and iOS screens without pinch-zooming.
                 </p>
               </div>
             </div>
@@ -828,7 +825,7 @@ export function ProjectShowcaseVisual({ project, variant = "cover" }: Props) {
   return (
     <div className={styles.coverRoot}>
       <div className={styles.coverInteractive}>
-        {project.slug === "techbyhit-platform-rebuild" && <TechbyHITCover />}
+        {project.slug === "education-campus-portal" && <CampusPortalCover />}
         {project.slug === "indian-d2c-storefront-blueprint" && <SkincareStoreCover />}
         {project.slug === "b2b-msme-lead-portal" && <IndustrialPortalCover />}
         {project.slug === "local-healthcare-clinic-web" && <HealthcareClinicCover />}

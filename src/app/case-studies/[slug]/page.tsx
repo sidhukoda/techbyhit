@@ -11,10 +11,10 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ProjectShowcaseVisual } from "@/components/portfolio/ProjectShowcaseVisual";
 
 const RELATED_SERVICE_SLUGS: Record<string, string[]> = {
-  "techbyhit-platform-rebuild": [
+  "education-campus-portal": [
     "website-development",
     "ui-ux-design",
-    "search-engine-optimization",
+    "local-seo",
   ],
   "indian-d2c-storefront-blueprint": [
     "ecommerce-development",

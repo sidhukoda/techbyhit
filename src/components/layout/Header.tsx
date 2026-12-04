@@ -152,24 +152,19 @@ export function Header() {
         <Link
           href="/"
           aria-label="TechbyHIT Home"
-          className="flex shrink-0 items-center gap-2.5"
+          className="flex shrink-0 items-center"
           onClick={closeAllMenus}
         >
           <Image
-            src="/brand/logo.png"
-            alt=""
-            width={40}
-            height={40}
+            src="/brand/logo-lockup-light.png"
+            alt="TechbyHIT"
+            width={152}
+            height={44}
             unoptimized
-            className="h-9 w-9 object-contain"
+            className="h-9 w-auto object-contain"
             priority
           />
-          <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
-            <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
-              Techby
-            </span>
-            <span className="text-[#475569]">HIT</span>
-          </span>
+          <span className="sr-only">TechbyHIT</span>
         </Link>
 
         <nav
@@ -331,22 +326,17 @@ export function Header() {
               href="/"
               aria-label="TechbyHIT Home"
               onClick={closeAllMenus}
-              className="flex items-center gap-2.5"
+              className="flex items-center"
             >
               <Image
-                src="/brand/logo.png"
-                alt=""
-                width={38}
-                height={38}
+                src="/brand/logo-lockup-light.png"
+                alt="TechbyHIT"
+                width={144}
+                height={42}
                 unoptimized
-                className="h-9 w-9 object-contain"
+                className="h-9 w-auto object-contain"
               />
-              <span className="font-[var(--font-heading)] text-[19px] font-extrabold tracking-tight">
-                <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
-                  Techby
-                </span>
-                <span className="text-[#475569]">HIT</span>
-              </span>
+              <span className="sr-only">TechbyHIT</span>
             </Link>
 
             <button

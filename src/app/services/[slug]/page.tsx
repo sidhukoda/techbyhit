@@ -70,11 +70,16 @@ export default async function ServiceDetailPage({
   const featuredProject =
     slug === "ecommerce-development"
       ? projects.find((p) => p.slug === "indian-d2c-storefront-blueprint") ?? projects[1]!
-      : slug.includes("seo")
+      : slug.includes("seo") || slug.includes("content") || slug.includes("social")
         ? projects.find((p) => p.slug === "local-healthcare-clinic-web") ?? projects[3]!
-        : slug === "digital-marketing" || slug === "google-ads" || slug === "meta-ads"
+        : slug === "digital-marketing" ||
+            slug === "google-ads" ||
+            slug === "meta-ads" ||
+            slug.includes("ppc") ||
+            slug.includes("automation") ||
+            slug.includes("conversion")
           ? projects.find((p) => p.slug === "b2b-msme-lead-portal") ?? projects[2]!
-          : projects[0]!;
+          : projects.find((p) => p.slug === "education-campus-portal") ?? projects[0]!;
   const isMobile = slug === "mobile-app-development";
   const isDesign = slug === "ui-ux-design" || slug === "branding-design";
   const isSeo = slug.includes("seo");
@@ -124,16 +129,16 @@ export default async function ServiceDetailPage({
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[var(--color-muted)]">
                 {service.heroSubheadline}
               </p>
-              <div className="mt-8 flex flex-wrap items-center gap-6">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
                   href={`/contact?service=${encodeURIComponent(service.shortTitle)}`}
-                  className="inline-flex items-center bg-[var(--color-accent)] px-6 py-3.5 text-base font-medium text-white transition-colors hover:bg-[var(--color-accent-hover)]"
+                  className="btn-liquid-primary rounded-full px-6 py-3.5 text-base font-semibold"
                 >
                   Start a project
                 </Link>
                 <Link
                   href="/estimator"
-                  className="border-b border-[var(--color-ink)] pb-0.5 text-base font-medium text-[var(--color-ink)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)]"
+                  className="inline-flex items-center rounded-full border border-[#cbd5e1] bg-white px-6 py-3.5 text-base font-semibold text-[#0f172a] transition-colors hover:border-[#0070f3] hover:text-[#0070f3]"
                 >
                   Estimate INR scope
                 </Link>
@@ -142,13 +147,15 @@ export default async function ServiceDetailPage({
 
             <div className="space-y-6 lg:col-span-5">
               <ServiceVisualPanel slug={service.slug} />
-              <div className="border-t border-[var(--color-border)] pt-5">
-                <p className="text-xs text-[var(--color-muted)]">Indicative INR investment</p>
-                <p className="mt-2 text-base leading-relaxed text-[var(--color-ink)]">
+              <div className="rounded-[18px] border border-[#dce6f2] bg-white p-5 shadow-[0_8px_20px_rgba(15,23,42,0.03)]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0070f3]">
+                  Indicative INR Investment
+                </p>
+                <p className="mt-2 text-base leading-relaxed text-[#0f172a]">
                   {service.pricingNote}
                 </p>
-                <p className="mt-4 text-xs text-[var(--color-muted)]">
-                  Core tools: {service.technologies.join(" · ")}
+                <p className="mt-3 text-xs leading-relaxed text-[#475569]">
+                  Designed for fast mobile speeds, reliable enquiries, and straightforward account ownership.
                 </p>
               </div>
             </div>
@@ -244,6 +251,63 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
+      {/* Key Business Value & Ideal Fit (Every Service Page) */}
+      <section className="section-pad border-b border-[var(--color-border)] bg-white">
+        <div className="container-site space-y-8">
+          <div className="max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#0070f3]">
+              Why Choose {service.shortTitle}
+            </p>
+            <h2 className="mt-2 text-2xl text-[#0f172a] md:text-4xl">
+              Practical business value, clear delivery, and steady support.
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div className="rounded-[22px] border border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe] p-7">
+              <span className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold text-[#0070f3]">
+                01 · Who It Fits
+              </span>
+              <h3 className="mt-4 text-xl text-[#0f172a]">
+                Tailored Around Real Buyer Habits
+              </h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
+                Ideal for Indian startups, growing SMEs, clinics, online brands, and
+                service teams looking for clarity, trust, and steady daily enquiries across
+                phones and desktops.
+              </p>
+            </div>
+
+            <div className="rounded-[22px] border border-[#dce5f0] bg-gradient-to-b from-[#ffffff] to-[#f4f7fc] p-7">
+              <span className="inline-flex rounded-full bg-[#e8eef7] px-3 py-1 text-xs font-bold text-[#0f172a]">
+                02 · Business Impact
+              </span>
+              <h3 className="mt-4 text-xl text-[#0f172a]">
+                Built for Speed &amp; Conversion
+              </h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
+                {service.heroHeadline} Every element focuses on helping visitors understand
+                your offer within seconds and take an easy next step.
+              </p>
+            </div>
+
+            <div className="rounded-[22px] border border-[#d5e6f8] bg-gradient-to-b from-[#ffffff] to-[#f1f7fe] p-7">
+              <span className="inline-flex rounded-full bg-[#e0f2fe] px-3 py-1 text-xs font-bold text-[#0070f3]">
+                03 · Ready to Begin
+              </span>
+              <h3 className="mt-4 text-xl text-[#0f172a]">
+                Clear Handover &amp; Full Ownership
+              </h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#475569]">
+                Share your goals, any existing website or product notes, and your target
+                timeline. Everything stays under your domain, accounts, and control from day
+                one.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Metrics Explained (where applicable) */}
       {service.metricsExplained && service.metricsExplained.length > 0 && (
         <section className="border-b border-[var(--color-border)] bg-[var(--color-dark-bg)] py-16 text-white">
@@ -281,14 +345,14 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
-      {/* Reference Builds & Visual Showcase */}
-      <section className="section-pad border-b border-[var(--color-border)] bg-[var(--color-warm)]">
+      {/* Industry Demonstration & Visual Showcase */}
+      <section className="section-pad border-b border-[var(--color-border)] bg-[#eff5fc]/75">
         <div className="container-site space-y-8">
           <div className="flex flex-wrap items-baseline justify-between gap-4">
-            <h2>See how this looks in real client work</h2>
+            <h2>Industry concept &amp; visual preview</h2>
             <Link
               href="/work"
-              className="text-sm font-medium text-[#0070f3] hover:underline"
+              className="text-sm font-semibold text-[#0070f3] hover:underline"
             >
               View all work
             </Link>

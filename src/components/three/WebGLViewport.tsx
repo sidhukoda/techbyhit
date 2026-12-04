@@ -113,7 +113,7 @@ export function WebGLViewport({
           shadow-mapSize-height={512}
         />
         <directionalLight position={[-5, 2, -3]} intensity={0.55} color="#E9EEF9" />
-        <directionalLight position={[0, -3, 4]} intensity={0.3} color="#C98E14" />
+        <directionalLight position={[0, -3, 4]} intensity={0.3} color="#38BDF8" />
         {children}
       </Canvas>
     </div>

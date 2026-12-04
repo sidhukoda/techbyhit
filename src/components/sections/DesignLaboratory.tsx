@@ -4,17 +4,17 @@ import { useState } from "react";
 
 export function DesignLaboratory() {
   const [viewMode, setViewMode] = useState<"wireframe" | "styled">("styled");
-  const [accentToken, setAccentToken] = useState<"#1B49B8" | "#C98E14" | "#181817">("#1B49B8");
+  const [accentToken, setAccentToken] = useState<"#0070f3" | "#0284c7" | "#0b1324">("#0070f3");
 
   return (
     <div id="design-lab" className="border-y border-[var(--color-border)] py-12">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h2 className="text-2xl md:text-3xl">
-            Interactive UI/UX design laboratory
+            How layout and design work together
           </h2>
           <p className="mt-1 text-sm text-[var(--color-muted)]">
-            Toggle between structural wireframe hierarchy and dark liquid-glass tokens.
+            Compare a clean page wireframe with the finished visual design.
           </p>
         </div>
 
@@ -62,7 +62,7 @@ export function DesignLaboratory() {
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">
             {viewMode === "wireframe"
               ? "[Body] Concise two-line explanation clarifying target audience, deliverable, and next step."
-              : "We verify spacing, Fustat + Inter scale, and contrast on mobile screens before writing production CSS."}
+              : "We verify clear spacing, modern Outfit + Plus Jakarta Sans typography, and readable contrast across screens before launch."}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <span
@@ -93,9 +93,9 @@ export function DesignLaboratory() {
             <p className="text-xs text-[var(--color-muted)]">Brand colour system</p>
             <div className="mt-3 flex flex-wrap gap-3">
               {[
-                { hex: "#1B49B8" as const, name: "Deep Cobalt" },
-                { hex: "#C98E14" as const, name: "Warm Amber" },
-                { hex: "#181817" as const, name: "Charcoal" },
+                { hex: "#0070f3" as const, name: "Electric Azure" },
+                { hex: "#0284c7" as const, name: "Cyber Cyan" },
+                { hex: "#0b1324" as const, name: "Midnight Slate" },
               ].map((tok) => (
                 <button
                   key={tok.hex}

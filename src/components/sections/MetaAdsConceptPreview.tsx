@@ -10,7 +10,7 @@ const FORMATS = [
     caption:
       "Fast D2C storefronts that load cleanly on everyday Android phones. Explore our blueprint.",
     cta: "Learn more",
-    trackingNote: "Meta Pixel ViewContent + Server CAPI deduplication via event_id.",
+    trackingNote: "Smart pixel and conversion tracking matching real enquiries cleanly.",
   },
   {
     id: "lead",

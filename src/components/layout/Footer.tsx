@@ -11,22 +11,17 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Link href="/" className="inline-flex items-center gap-3">
+            <Link href="/" className="inline-flex items-center">
               <Image
-                src="/brand/logo.png"
-                alt="TechbyHIT logo"
-                width={40}
-                height={40}
+                src="/brand/logo-lockup-light.png"
+                alt="TechbyHIT"
+                width={156}
+                height={45}
                 unoptimized
                 loading="eager"
-                className="h-9 w-9 object-contain"
+                className="h-10 w-auto object-contain"
               />
-              <span className="font-[var(--font-heading)] text-xl font-extrabold tracking-tight">
-                <span className="bg-gradient-to-r from-[#0070f3] to-[#00a6d6] bg-clip-text text-transparent">
-                  Techby
-                </span>
-                <span className="text-[#475569]">HIT</span>
-              </span>
+              <span className="sr-only">TechbyHIT</span>
             </Link>
             <p className="mt-4 font-[var(--font-heading)] text-base font-bold text-[#0f172a]">
               Everything Digital. Designed Around People.

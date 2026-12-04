@@ -76,6 +76,11 @@ const nextConfig = {
         destination: "/sitemap.xml",
         permanent: true,
       },
+      {
+        source: "/case-studies/techbyhit-platform-rebuild",
+        destination: "/work",
+        permanent: true,
+      },
     ];
   },
 };

@@ -128,7 +128,7 @@ export function ServiceArchitectureScene({ mode }: { mode: ServiceVisualMode }) 
         fov={35}
         ariaLabel={caption.title}
         fallback={
-          <div className="flex h-full items-center justify-center bg-[#f7f7f5] p-6 text-sm text-[#5c6068]">
+          <div className="flex h-full items-center justify-center bg-[#f1f7fe] p-6 text-sm text-[#475569]">
             {caption.title}
           </div>
         }

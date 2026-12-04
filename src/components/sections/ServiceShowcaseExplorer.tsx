@@ -11,7 +11,7 @@ const ALL_SERVICE_SHOWCASES = [
     label: "Website Development",
     title: "Credible Business Websites Built for Mobile & Desktop",
     summary:
-      "Fast server-rendered pages with clear navigation, structured enquiry forms, and clean search readiness.",
+      "Fast, mobile-friendly business pages with clear navigation, structured enquiry forms, and search readiness.",
     href: "/services/website-development",
   },
   {

@@ -165,7 +165,7 @@ export default function HomePage() {
             <h2 id="marketing-visuals-heading">
               Real Campaigns.
               <br />
-              <em>Studio Craft in Motion.</em>
+              <em>Growth in Motion.</em>
             </h2>
           </div>
           <p>

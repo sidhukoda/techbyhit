@@ -7,9 +7,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { siteConfig } from "@/config/site";
 
 export const metadata = buildMetadata({
-  title: "About TechbyHIT | Indian Web Development & Digital Growth Agency",
+  title: "About TechbyHIT | Websites, Apps & Digital Growth Partner in India",
   description:
-    "Learn about TechbyHIT, founded by Siddushines. We build fast Next.js websites and ethical organic SEO strategies for Indian businesses.",
+    "Learn about TechbyHIT. We build reliable websites, mobile apps, online stores, and organic SEO growth systems for Indian businesses.",
   path: "/about",
 });
 
@@ -51,7 +51,7 @@ export default function AboutPage() {
                 About TechbyHIT
               </p>
               <h1 className="mt-3">
-                A practical web engineering and digital growth studio built for Indian
+                A practical digital design, website, and growth partner built for Indian
                 businesses.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--color-muted)]">

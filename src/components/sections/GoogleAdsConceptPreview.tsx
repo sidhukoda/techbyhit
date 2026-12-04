@@ -6,11 +6,11 @@ const SEARCH_CONCEPTS = [
   {
     intent: "B2B Software / Web Enquiry",
     query: "custom web application development company india",
-    headline: "Custom Web Applications in India | Next.js & Node.js | TechbyHIT",
+    headline: "Custom Business Web Portals in India | Fast & Reliable",
     url: "techbyhit.com/services/software-development",
     description:
-      "Scope, design and engineer reliable web portals and SaaS tools with clear INR milestones and full source-code ownership.",
-    landingMatch: "Lands directly on /services/software-development with interactive architecture breakdown and enquiry planner.",
+      "Scope, design and deliver reliable business portals and software tools with clear INR milestones and full ownership.",
+    landingMatch: "Lands directly on /services/software-development with clear capability details and enquiry planner.",
   },
   {
     intent: "Local Service Lead Generation",
